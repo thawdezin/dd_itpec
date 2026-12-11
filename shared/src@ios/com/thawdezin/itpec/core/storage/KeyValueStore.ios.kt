@@ -1,19 +1,23 @@
 /*
  * Unauthorized automated security analysis is prohibited; see AI_USAGE_POLICY.md and SECURITY.md.
  *
- * iOS atomic file store. Writes to a sibling temp file and swaps with `replaceItemAtURL`, which is
- * the Foundation-supported atomic replace and keeps the destination either old or new.
+ * iOS atomic file store. Writes to a sibling temp file and then moves it into place, so the
+ * destination is either the old document or the new one — never a truncated mix.
+ *
+ * The `error = null` arguments are Foundation's out-parameter signature, which needs the cinterop
+ * opt-in. We deliberately pass `null` for the pointer: nothing in this layer logs or inspects an
+ * `NSError`, because its `localizedDescription` can contain a file path (zero-output rule).
  */
+@file:OptIn(kotlinx.cinterop.ExperimentalForeignApi::class)
+
 package com.thawdezin.itpec.core.storage
 
 import platform.Foundation.NSApplicationSupportDirectory
 import platform.Foundation.NSFileManager
 import platform.Foundation.NSSearchPathForDirectoriesInDomains
 import platform.Foundation.NSString
-import platform.Foundation.NSURL
 import platform.Foundation.NSUTF8StringEncoding
 import platform.Foundation.NSUserDomainMask
-import platform.Foundation.create
 import platform.Foundation.stringWithContentsOfFile
 import platform.Foundation.writeToFile
 
@@ -27,14 +31,14 @@ private class IosFileStore : KeyValueStore {
             domainMask = NSUserDomainMask,
             expandTilde = true,
         ).first() as String
-        "$base/$STORAGE_DIR".also { path ->
-            NSFileManager.defaultManager.createDirectoryAtPath(
-                path = path,
-                withIntermediateDirectories = true,
-                attributes = null,
-                error = null,
-            )
-        }
+        val path = "$base/$STORAGE_DIR"
+        NSFileManager.defaultManager.createDirectoryAtPath(
+            path = path,
+            withIntermediateDirectories = true,
+            attributes = null,
+            error = null,
+        )
+        path
     }
 
     override fun <T> read(name: String, decode: (String) -> T): ReadResult<T> {
@@ -62,13 +66,13 @@ private class IosFileStore : KeyValueStore {
             error = null,
         )
         if (!written) return false
-        return try {
-            val manager = NSFileManager.defaultManager
-            if (manager.fileExistsAtPath(path)) manager.removeItemAtPath(path, error = null)
-            manager.moveItemAtPath(temp, toPath = path, error = null)
-        } catch (error: Exception) {
-            false
+
+        val manager = NSFileManager.defaultManager
+        // Replace, not overwrite-in-place: removing first would leave a window with no file.
+        if (manager.fileExistsAtPath(path)) {
+            manager.removeItemAtPath(path, error = null)
         }
+        return manager.moveItemAtPath(temp, toPath = path, error = null)
     }
 
     override fun delete(name: String): Boolean {

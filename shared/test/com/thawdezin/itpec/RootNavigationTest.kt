@@ -12,6 +12,7 @@ import com.arkivanov.essenty.lifecycle.resume
 import com.thawdezin.itpec.app.AppDependencies
 import com.thawdezin.itpec.app.AppSettings
 import com.thawdezin.itpec.core.content.ContentSource
+import com.thawdezin.itpec.features.learn.data.LearnRepository
 import com.thawdezin.itpec.navigation.DefaultRootComponent
 import com.thawdezin.itpec.navigation.RootChild
 import com.thawdezin.itpec.navigation.RootComponent
@@ -34,6 +35,7 @@ class RootNavigationTest {
                 preferences = preferences,
                 settings = AppSettings(preferences),
                 content = ContentSource(),
+                learn = LearnRepository(ContentSource()),
             ),
             exitApp = onExit,
         )

@@ -13,6 +13,7 @@ import com.arkivanov.essenty.lifecycle.resume
 import com.thawdezin.itpec.app.AppDependencies
 import com.thawdezin.itpec.app.AppSettings
 import com.thawdezin.itpec.core.content.ContentSource
+import com.thawdezin.itpec.features.learn.data.LearnRepository
 import com.thawdezin.itpec.navigation.DefaultRootComponent
 import com.thawdezin.itpec.navigation.RootComponent
 import com.thawdezin.itpec.navigation.RootConfig
@@ -31,6 +32,7 @@ class RootStackIntegrityTest {
                 preferences = preferences,
                 settings = AppSettings(preferences),
                 content = ContentSource(),
+                learn = LearnRepository(ContentSource()),
             ),
             exitApp = {},
         )

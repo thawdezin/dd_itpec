@@ -28,8 +28,6 @@ import com.thawdezin.itpec.features.learn.domain.emptyReason
 import com.thawdezin.itpec.features.learn.domain.filterDomains
 import com.thawdezin.itpec.features.learn.domain.toSummary
 import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -66,7 +64,7 @@ class DefaultLearnComponent(
     /** UI language only — content stays Burmese (§8.2). */
     private val locale: () -> String,
     private val onOpenTopic: (String) -> Unit,
-    private val scope: CoroutineScope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate),
+    private val scope: CoroutineScope,
 ) : LearnComponent {
 
     private val _state = MutableStateFlow(LearnUiState())

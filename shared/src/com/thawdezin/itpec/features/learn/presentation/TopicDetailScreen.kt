@@ -33,12 +33,12 @@ import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.collectAsState
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.style.TextAlign
-import com.arkivanov.decompose.extensions.compose.subscribeAsState
 import com.thawdezin.itpec.core.i18n.UiStrings
 import com.thawdezin.itpec.core.ui.components.ErrorState
 import com.thawdezin.itpec.core.ui.UiError
@@ -55,7 +55,7 @@ fun TopicDetailScreen(
     strings: UiStrings,
     modifier: Modifier = Modifier,
 ) {
-    val state by component.state.subscribeAsState()
+    val state by component.state.collectAsState()
 
     Scaffold(
         modifier = modifier.fillMaxSize(),

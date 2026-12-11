@@ -57,6 +57,16 @@ interface UiStrings {
     val studySettings: String
     val studySettingsDesc: String
     val close: String
+    val shareApp: String
+    val moreApps: String
+    val aboutApp: String
+    val supportDiagnostics: String
+    val copyErrorLog: String
+    val donation: String
+    val contact: String
+    val resetProgressTitle: String
+    val resetProgressBody: String
+    val resetProgressConfirm: String
 
     // Learn tab
     val learnTitle: String
@@ -133,6 +143,17 @@ object EnglishStrings : UiStrings {
     override val studySettings = "Study settings"
     override val studySettingsDesc = "Daily goal, strict timer, reset progress"
     override val close = "Close"
+    override val shareApp = "Share App"
+    override val moreApps = "More apps"
+    override val aboutApp = "About App"
+    override val supportDiagnostics = "Support diagnostics"
+    override val copyErrorLog = "Copy error log"
+    override val donation = "Donation"
+    override val contact = "Contact"
+    override val resetProgressTitle = "Reset all progress?"
+    override val resetProgressBody =
+        "This deletes your answers, card progress and streak. Study content and settings are kept. This cannot be undone."
+    override val resetProgressConfirm = "Delete progress"
 
     override val learnTitle = "Topics"
     override val learnSearchPlaceholder = "Search topics"
@@ -194,19 +215,30 @@ object BurmeseStrings : UiStrings {
     override val exitConfirm = "ပိတ်မည်"
     override val cancel = "မလုပ်တော့ပါ"
 
-    override val theme = "ဆက်တင်ထားသော theme"
-    override val light = "Light"
-    override val dark = "Dark"
-    override val language = "Language"
-    override val english = "English"
+    override val theme = "အပြင်အဆင်"
+    override val light = "အလင်း"
+    override val dark = "အမှောင်"
+    override val language = "ဘာသာစကား"
+    override val english = "အင်္ဂလိပ်"
     override val burmese = "မြန်မာ (Burmese)"
-    override val shareFeedback = "Share / feedback"
-    override val updateNoticeIos = "iOS update available"
-    override val updateNoticeA11y = "iOS update available"
-    override val shareA11y = "Share"
-    override val studySettings = "Study settings"
-    override val studySettingsDesc = "Daily goal, strict timer, reset progress"
+    override val shareFeedback = "ဝေမျှ / အကြံပြု"
+    override val updateNoticeIos = "iOS ဗားရှင်း အသစ် ရနိုင်ပါသည်"
+    override val updateNoticeA11y = "iOS ဗားရှင်း အသစ် ရနိုင်ပါသည်"
+    override val shareA11y = "ဝေမျှ"
+    override val studySettings = "သင်ယူမှု ဆက်တင်"
+    override val studySettingsDesc = "နေ့စဉ် ပန်းတိုင်၊ အချိန်ကန့်သတ်၊ တိုးတက်မှု ရှင်းလင်း"
     override val close = "ပိတ်"
+    override val shareApp = "အက်ပ် ဝေမျှ"
+    override val moreApps = "အခြား အက်ပ်များ"
+    override val aboutApp = "အက်ပ် အကြောင်း"
+    override val supportDiagnostics = "ပံ့ပိုးမှု စစ်ဆေးချက်"
+    override val copyErrorLog = "အမှား မှတ်တမ်း ကူးယူ"
+    override val donation = "လှူဒါန်းမှု"
+    override val contact = "ဆက်သွယ်ရန်"
+    override val resetProgressTitle = "တိုးတက်မှု အားလုံး ရှင်းမလား?"
+    override val resetProgressBody =
+        "သင့်အဖြေများ၊ ကတ် တိုးတက်မှုနှင့် ဆက်တိုက် လုပ်ခဲ့မှု အားလုံး ပျက်သွားပါမည်။ သင်ခန်းစာ အကြောင်းအရာနှင့် ဆက်တင်များ ကျန်ပါမည်။ ပြန်လည် မရနိုင်ပါ။"
+    override val resetProgressConfirm = "တိုးတက်မှု ဖျက်မည်"
 
     override val learnTitle = "ခေါင်းစဉ်များ"
     override val learnSearchPlaceholder = "ခေါင်းစဉ် ရှာရန်"

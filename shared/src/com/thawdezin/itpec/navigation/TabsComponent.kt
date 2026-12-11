@@ -64,6 +64,7 @@ class DefaultTabsComponent(
                 repository = dependencies.learn,
                 locale = dependencies.settings::localeCode,
                 onOpenTopic = { topicId -> onNavigate(RootConfig.TopicDetail(topicId)) },
+                scope = dependencies.newScope(),
             ),
         )
 

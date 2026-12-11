@@ -129,7 +129,11 @@ class DefaultRootComponent(
         componentContext: ComponentContext,
     ): RootChild = when (configuration) {
         RootConfig.Tabs -> RootChild.Tabs(
-            DefaultTabsComponent(componentContext = componentContext),
+            DefaultTabsComponent(
+                componentContext = componentContext,
+                dependencies = dependencies,
+                onNavigate = ::push,
+            ),
         )
 
         else -> RootChild.Pending(configuration)

@@ -37,8 +37,8 @@ import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.collectAsState
 import androidx.compose.ui.Modifier
-import com.arkivanov.decompose.extensions.compose.subscribeAsState
 import com.thawdezin.itpec.core.i18n.UiStrings
 import com.thawdezin.itpec.core.ui.components.EmptyState
 import com.thawdezin.itpec.core.ui.components.ErrorState
@@ -55,7 +55,7 @@ fun CardReaderScreen(
     strings: UiStrings,
     modifier: Modifier = Modifier,
 ) {
-    val state by component.state.subscribeAsState()
+    val state by component.state.collectAsState()
     val total = state.cards.size
 
     Scaffold(

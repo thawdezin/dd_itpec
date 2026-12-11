@@ -16,8 +16,6 @@ import com.thawdezin.itpec.core.ui.UiError
 import com.thawdezin.itpec.core.ui.toUiError
 import com.thawdezin.itpec.features.learn.data.LearnRepository
 import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -68,7 +66,7 @@ class DefaultCardReaderComponent(
     private val startCardId: String?,
     private val locale: () -> String,
     private val onClose: () -> Unit,
-    private val scope: CoroutineScope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate),
+    private val scope: CoroutineScope,
 ) : CardReaderComponent {
 
     private val _state = MutableStateFlow(CardReaderUiState())

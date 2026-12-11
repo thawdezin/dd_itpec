@@ -20,8 +20,8 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.collectAsState
 import androidx.compose.ui.Modifier
-import com.arkivanov.decompose.extensions.compose.subscribeAsState
 import com.thawdezin.itpec.core.i18n.UiStrings
 import com.thawdezin.itpec.core.ui.components.DomainTile
 import com.thawdezin.itpec.core.ui.components.DomainTileTopic
@@ -41,7 +41,7 @@ fun LearnScreen(
     strings: UiStrings,
     modifier: Modifier = Modifier,
 ) {
-    val state by component.state.subscribeAsState()
+    val state by component.state.collectAsState()
 
     Column(modifier = modifier.fillMaxSize()) {
         Text(

@@ -1,8 +1,21 @@
 {
   "schemaVersion": 1,
   "contractVersion": 2,
-  "contentVersion": "2026.12.0-w0",
+  "contentVersion": "2026.12.1-w1",
   "contentLanguage": "my",
-  "domains": [],
+  "domains": [
+    {
+      "id": "db",
+      "paper": "A",
+      "order": 4,
+      "title": { "my": "ဒေတာဘေ့စ် (Database)" },
+      "blurb": { "my": "SQL မေးခွန်း၊ ပုံမှန်ဖြစ်စေခြင်း၊ သော့၊ ငွေလွှဲမှု တို့ကို လေ့လာရသည်။" },
+      "stars": 5,
+      "topicCount": 6,
+      "cardCount": 18,
+      "itemCount": 60,
+      "tracerCount": 0
+    }
+  ],
   "mocks": []
 }

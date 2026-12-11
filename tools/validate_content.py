@@ -366,6 +366,15 @@ class TextChecker:
                     f"Myanmar script is {ratio:.0%} of letters; check that this is exam terms, "
                     "not English prose",
                 )
+        elif budget_key == "title" and not any(is_myanmar(ch) for ch in text):
+            # Titles are labels, not prose, so the 40% ratio is wrong for them: §3.2 requires the
+            # exam's English term in the title ("ဒေတာဘေ့စ် (Database)") and a short glossed title
+            # can never clear 40%. A title must still *be* Burmese, not an English-only label.
+            self.report.error(
+                "language",
+                where,
+                f"title has no Myanmar script: {excerpt(text)!r}",
+            )
 
     def _banned(self, text: str, where: str) -> None:
         if HTML_TAG.search(text):
@@ -515,7 +524,7 @@ def validate_domain(path: Path, domain_id: str, quota: Quota, report: Report) ->
             if topic_id in seen:
                 report.error("id-unique", t_where, f"duplicate id {topic_id}")
             seen.add(topic_id)
-        checker.text_field(topic.get("title"), f"{t_where}.title", "title")
+        checker.text_field(topic.get("title"), f"{t_where}.title", "title", language=False)
         stars = topic.get("stars")
         if not isinstance(stars, int) or not 1 <= stars <= 5:
             report.error("schema", f"{t_where}.stars", f"must be an int 1-5, found {stars!r}")
@@ -951,7 +960,7 @@ def validate_formulas(path: Path, domain_id: str, report: Report) -> dict | None
             if gid in seen:
                 report.error("id-unique", g_where, f"duplicate id {gid}")
             seen.add(gid)
-        checker.text_field(group.get("title"), f"{g_where}.title", "title")
+        checker.text_field(group.get("title"), f"{g_where}.title", "title", language=False)
         entries = group.get("entries")
         if not isinstance(entries, list) or not entries:
             report.error("schema", f"{g_where}.entries", "must be a non-empty array")
@@ -1080,7 +1089,7 @@ def validate_manifest(path: Path, quotas: dict[str, Quota], actual: dict[str, di
             report.error("manifest", d_where, f"order is {dom.get('order')!r}, registry says {q.order}")
         if dom.get("stars") != q.stars:
             report.error("manifest", d_where, f"stars is {dom.get('stars')!r}, registry says {q.stars}")
-        checker.text_field(dom.get("title"), f"{d_where}.title", "title")
+        checker.text_field(dom.get("title"), f"{d_where}.title", "title", language=False)
         checker.text_field(dom.get("blurb"), f"{d_where}.blurb", "blurb")
         found = actual.get(did)
         for key, field_name in (("topicCount", "topics"), ("cardCount", "cards"),
@@ -1498,6 +1507,8 @@ DOMAIN_CASES = [
      lambda d: _card(d, 0, 0).__setitem__(
          "body", {"my": "This card explains normalization in English only. "
                          "A learner reading Burmese would not understand it."})),
+    ("english-only card title", "language",
+     lambda d: _card(d, 0, 0).__setitem__("title", {"my": "Normalization (1NF)"})),
     ("blank body", "my-missing",
      lambda d: _card(d, 0, 0).__setitem__("body", {"my": "   "})),
     ("english `en` field filled in", "en-blank",

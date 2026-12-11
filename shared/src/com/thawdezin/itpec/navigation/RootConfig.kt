@@ -27,6 +27,8 @@ sealed interface RootConfig {
         val domainId: String? = null,
         val mode: DrillMode = DrillMode.Quick,
         val count: Int = 10,
+        /** Set for [DrillMode.Topic]; null for quick, weak and review drills. */
+        val topicId: String? = null,
     ) : RootConfig
 
     @Serializable

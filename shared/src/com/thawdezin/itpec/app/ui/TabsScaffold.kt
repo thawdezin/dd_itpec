@@ -69,6 +69,7 @@ fun TabsScaffold(
                     strings = strings,
                     onNavigate = onNavigate,
                 )
+                else -> Unit
             }
         }
     }

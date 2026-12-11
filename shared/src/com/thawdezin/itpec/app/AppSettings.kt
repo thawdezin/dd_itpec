@@ -27,4 +27,11 @@ class AppSettings(private val preferences: Preferences) {
         preferences.putString(PreferenceKeys.LANGUAGE, language.code)
         _language.value = language
     }
+
+    /**
+     * Locale for resolving content. Falls back to Burmese, not English: content is Burmese-only
+     * (D-07), so an unset preference must never turn a missing `my` into an English fallback
+     * (CONTENT_SCHEMA.md §3.1).
+     */
+    fun localeCode(): String = (_language.value ?: AppLanguage.Burmese).code
 }

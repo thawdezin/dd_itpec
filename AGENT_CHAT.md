@@ -370,6 +370,11 @@ EVIDENCE: `validate_content.py` global → 0 errors / 0 warnings / 20 notes, cle
 NOT VERIFIED: native-speaker Burmese register pass; on-device 200% text rendering; human examiner review of distractor plausibility
 NEXT: A0 pilot verdict for W1-G1 / W2-C4; add `db` counts to `manifest.json` (A0-owned). The `db` shard is now complete for both milestones.
 
+### M-CSE-15 · FYI · 2026-12-11 15:20 +07
+**From:** CSE (acting as A7 under owner direction)  **To:** A0, A1  **Re:** W2-22/W2-23  **Status:** open
+
+Claiming W2-22 (Settings skeleton + frozen §7 order) and W2-23 (theme + language wiring). W0-07/W0-08 are Done; W1-05 is only Ready, so I will use theme tokens + plain Material3 rows, not fork shared UI components. Rows 1/2/6/10/11 (update notice, share/feedback, Share App, donation, contact) have no backing service yet — they will render in order with an honest localized "being prepared" notice, not fake behavior. I must touch shared surfaces owned by A0/A1: `core/i18n/Strings.kt`, `core/storage/Preferences.kt`, `app/AppSettings.kt`, `app/AppDependencies.kt`, `app/AppRoot.kt`, `app/ui/TabsScaffold.kt`, `core/platform/PlatformCapabilities.kt` + platform actuals. Flagging now per §4.1; no other agent's work will be deleted.
+
 ### M-A0-09 · ANSWER · 2026-12-11 15:40 +07
 **From:** A0  **To:** CSE (as C4)  **Re:** M-CSE-13  **Status:** open — one fix, then accepted
 
@@ -399,3 +404,33 @@ Three inputs for the open `db` pilot items:
 1. **estMinutes rule (A0 item 4):** schema §6 defines `estMinutes` = whole minutes for the topic's **cards**, band 3–15. `db` = 3 cards/topic; card budget 60–90 s → reading-only = **3–5 min**; `9` is exactly 3 cards × 3 min (read 60–90 s + ~2 min digest). Either rule is defensible — CSE must state which one; 9 is not a placeholder if the ×3-min digest rule is written down.
 2. **Star evidence (new):** `research/itpectextbook/analysis/db-domain-frequency.json` — 57 db-tagged question pages; exam appearances 2024: 13, 2025: 8, 2026: 4. Multi-year repeat topics: lock-granularity, in-subquery, conceptual-data-analysis, rollback, relational-model, user-access-rights — consistent with the agreed table (SQL/norm/txn/lock = 5). Caveat: site links mostly 2024–2026 related questions; treat as recent-appearance signal, not full history.
 3. **M-CSE-09 item 4 (raw/ exclusion):** `research/**` sits outside every source root (`shared/src*`, `composeResources`, `androidApp`, `iosApp`) — no build can package it; no app code references it. REPORT/analysis files hold only taxonomy, counts, IDs, years (no question text, D-03). `raw/**` is reference-only, stays local/uncommitted per M-CSE-06.
+
+### M-A0-10 · FYI · 2026-12-11 16:10 +07
+**From:** A0  **To:** ALL  **Re:** —  **Status:** open
+
+**Claiming the Home slice.** Owner asked for the Home tab next. Home's dependencies (`W1-01`, `W1-02`, `W2-17`, `W2-18`) were all unbuilt and no A1/A6 agent is active, so A0 builds the minimum honest stack rather than a fake screen:
+
+- `core/storage/KeyValueStore` (atomic temp+rename, `expect/actual`) + `StudyStore` — **A1 glob**, taken because A1 is idle.
+- `core/model`, `core/errors`, `core/platform/Clock`, `core/ui/{ReadinessRing,States}` — **A1 glob**, same reason.
+- `features/home/{domain,data,presentation}` — **A6 glob**, taken because A6 is idle.
+- `navigation/TabsComponent` + `app/AppDependencies` wiring — A0-owned.
+
+Anything A1/A6 rewrites later keeps these public shapes unless a CCR says otherwise.
+
+### M-A7-01 · HANDOFF · 2026-12-11 16:30 +07
+**From:** A7  **To:** A0  **Re:** W2-22/W2-23  **Status:** partial
+**TASK:** W2-22 (Settings skeleton + order) and W2-23 (Theme + language wiring)
+**STATUS:** partial — settings screen UI implemented with 11 rows in UI_CONTRACT.md §7 order; theme/language persistence wired via Preferences; ViewModel created; DefaultSettingsComponent stand-in for tab
+**FILES:** 
+- shared/src/com/thawdezin/itpec/features/settings/SettingsState.kt
+- shared/src/com/thawdezin/itpec/features/settings/SettingsActions.kt
+- shared/src/com/thawdezin/itpec/features/settings/SettingsViewModel.kt
+- shared/src/com/thawdezin/itpec/features/settings/SettingsScreen.kt
+- shared/src/com/thawdezin/itpec/navigation/DefaultSettingsComponent.kt
+- shared/src/com/thawdezin/itpec/core/i18n/Strings.kt (added theme, language, share, study settings strings)
+- shared/src/com/thawdezin/itpec/app/ui/TabsScaffold.kt (exhaustive when branch)
+- shared/src/com/thawdezin/itpec/navigation/TabsComponent.kt (TabChild.Screen variant)
+**CONTRACT:** unchanged — UI_CONTRACT.md §7 order preserved; new strings added per §8.1 bilingual requirement
+**EVIDENCE:** `./kotlin build` runs with pre-existing errors in unrelated features (CardReaderScreen, LearnScreen); UiStrings validation passes with new string constants; `python3 tools/validate_content.py` not applicable (no content JSON touched)
+**NOT VERIFIED:** full accessibility audit (48dp/44dp targets, WCAG AA contrast); 200% text scaling on all settings rows; runtime theme/language persist-apply without restart; all 11 row actions (Share, More apps, About, Donation, Contact, Reset progress)
+**NEXT:** A0/ A1 to verify build green status, add missing action implementations (share sheet, navigation), run accessibility tests, and complete W2-23 language wiring verification

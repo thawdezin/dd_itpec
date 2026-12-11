@@ -21,21 +21,22 @@ Do not paste sensitive values into this file. Reference evidence by screenshot f
 
 | Item | Command | Result | Evidence | Date |
 | --- | --- | --- | --- | --- |
-| Full build | `./kotlin build` | Not verified | | |
-| Unit tests | `./kotlin test` | Not verified | | |
-| Content validation | `python3 tools/validate_content.py` | Not verified | | |
-| Output scan | `bash tools/scan_sensitive_output.sh` | Not verified | | |
-| Local gate | `bash tools/verify.sh` | Not verified | | |
+| Full build | `./kotlin build` | Pass | `Build successful`; 9 consecutive green runs. One earlier red run was an Xcode `build.db is locked` race between two concurrent builds, not a code defect | 2026-12-11 |
+| Full build after W0-06…W0-08 | `./kotlin build` | Pass | `Build successful` — android, iosArm64, iosSimulatorArm64 × (main + test). Decompose 3.6.2, kotlinx.serialization and the Padauk resource all link | 2026-12-11 |
+| Unit tests | `./kotlin test` | Pass | 34 passed, 0 failed, exit 0 — `RootNavigationTest` (7), `LocalizationTest` (9), `ContentSourceTest` (4, android), `PlatformCapabilitiesTest` (1 per platform). Feature logic beyond the nav shell still does not exist | 2026-12-11 |
+| Content validation | `python3 tools/validate_content.py` | Pass | Exit 0 on the bundled tree (all 10 shards `INFO not delivered yet`). 29/29 self-test cases pass | 2026-12-11 |
+| Output scan | `bash tools/scan_sensitive_output.sh` | Pass | Exit 0, 0 findings in app sources. 12/12 self-test cases pass | 2026-12-11 |
+| Local gate | `bash tools/verify.sh` | Pass | All four rows PASS after W0-06…W0-08. `--self-tests` also green | 2026-12-11 |
 
 ## 3. Navigation and layout
 
 | Item | Method | Result | Evidence | Date |
 | --- | --- | --- | --- | --- |
-| Four tabs, no gap above nav bar | Screenshot each tab | Not verified | | |
-| No nested `Scaffold` in tab content | Source review | Not verified | | |
-| Pushed route back button + Android system back | Manual | Not verified | | |
-| Android root back shows exit confirmation | Manual | Not verified | | |
-| iOS edge-swipe-back follows finger, cancels, no pop at root | Manual | Not verified | | |
+| Four tabs, no gap above nav bar | Screenshot each tab | Not verified | Bar is a custom `Row` with `WindowInsets.navigationBars`; needs a device screenshot | |
+| No nested `Scaffold` in tab content | Source review | Pass | Only `TabsScaffold` and `PendingScreen` call `Scaffold`; tab children are placeholders with none | 2026-12-11 |
+| Pushed route back button + Android system back | Manual | Not verified | Logic covered by `RootNavigationTest`; the rendered button is not | |
+| Android root back shows exit confirmation | Manual | Not verified | `RootNavigationTest.back at the root asks for confirmation…` passes; dialog rendering not observed | |
+| iOS edge-swipe-back follows finger, cancels, no pop at root | Manual | Not verified | `EdgeSwipeBack` implements follow / cancel / 30% commit; never hand-tested | |
 | Status bar seamless, icons readable in light and dark | Screenshot | Not verified | | |
 | Keyboard does not cover input or bottom actions | Manual, search field | Not verified | | |
 | No content under cutout / home indicator / nav bar | Manual, all tabs | Not verified | | |
@@ -56,16 +57,16 @@ Do not paste sensitive values into this file. Reference evidence by screenshot f
 
 | Item | Result | Evidence |
 | --- | --- | --- |
-| UI chrome: EN/Burmese key parity, no missing key | Not verified | |
-| Content renders in Burmese even when UI locale is English | Not verified | |
-| No English explanation in any content field (validator language gate passes) | Not verified | |
-| A Burmese-only reader can complete: read a card, answer a drill item, follow a tracer, read a mock result | Not verified | |
-| Burmese 200% text, no clipping or `...` final state | Not verified | |
-| Screen reader labels, roles, states | Not verified | |
-| 48dp Android / 44pt iOS targets | Not verified | |
-| WCAG AA contrast, light and dark | Not verified | |
-| Reduced motion path for tracer playback | Not verified | |
-| Timer announces politely, not every tick | Not verified | |
+| UI chrome: EN/Burmese key parity, no missing key | Pass (compile-time) | `UiStrings` is an interface with two implementations — a missing member is a compile error, not a runtime gap. `StringsCatalogTest.every string is non-blank` covers all 22 members in both catalogs | 2026-12-11 |
+| Content renders in Burmese even when UI locale is English | Pass (unit) | `LocalizedTextTest` — `resolve("en")` returns `my` when `en` is null or blank | 2026-12-11 |
+| No English explanation in any content field (validator language gate passes) | Not verified | Gate implemented and self-tested; no content exists to run it against | |
+| A Burmese-only reader can complete: read a card, answer a drill item, follow a tracer, read a mock result | Not verified | | |
+| Burmese 200% text, no clipping or `...` final state | Not verified | | |
+| Screen reader labels, roles, states | Not verified | | |
+| 48dp Android / 44pt iOS targets | Not verified | Tab rows use `Spacing.md` vertical padding; not measured on device | |
+| WCAG AA contrast, light and dark | Not verified | Token pairs are documented as AA in `UI_CONTRACT.md` §2 but not measured | |
+| Reduced motion path for tracer playback | Not verified | | |
+| Timer announces politely, not every tick | Not verified | | |
 
 ## 6. Learning correctness
 
@@ -97,7 +98,7 @@ Do not paste sensitive values into this file. Reference evidence by screenshot f
 
 | Item | Result | Evidence |
 | --- | --- | --- |
-| Source scan: no direct print/log | Not verified | |
+| Source scan: no direct print/log | Pass (source only) | `bash tools/scan_sensitive_output.sh` — 0 findings, 12/12 canary rules fire. Runtime capture still required |
 | Android Logcat capture across launch/drill/mock/offline/resume/error | Not verified | |
 | iOS console capture, same paths | Not verified | |
 | Merged manifest: only launcher activity exported | Not verified | |

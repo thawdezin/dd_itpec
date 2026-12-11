@@ -1,0 +1,6669 @@
+{
+ "2022a-q001": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q001"
+  ]
+ },
+ "2022a-q002": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q002"
+  ]
+ },
+ "2022a-q005": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q005"
+  ]
+ },
+ "2022a-q009": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q009"
+  ]
+ },
+ "2022a-q010": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q010"
+  ]
+ },
+ "2022a-q014": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q014"
+  ]
+ },
+ "2022a-q015": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q015"
+  ]
+ },
+ "2022a-q016": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q016"
+  ]
+ },
+ "2022a-q019": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q019"
+  ]
+ },
+ "2022a-q020": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q020"
+  ]
+ },
+ "2022a-q022": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q022"
+  ]
+ },
+ "2022a-q023": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q023"
+  ]
+ },
+ "2022a-q030": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q030"
+  ]
+ },
+ "2022a-q034": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q034"
+  ]
+ },
+ "2022a-q035": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q035"
+  ]
+ },
+ "2022a-q036": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q036"
+  ]
+ },
+ "2022a-q038": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q038"
+  ]
+ },
+ "2022a-q040": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q040"
+  ]
+ },
+ "2022a-q042": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q042"
+  ]
+ },
+ "2022a-q058": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q058"
+  ]
+ },
+ "2022a-q059": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q059"
+  ]
+ },
+ "2022a-q066": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q066"
+  ]
+ },
+ "2022a-q067": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q067"
+  ]
+ },
+ "2022a-q071": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q071"
+  ]
+ },
+ "2022a-q075": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q075"
+  ]
+ },
+ "2022a-q076": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q076"
+  ]
+ },
+ "2022a-q077": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q077"
+  ]
+ },
+ "2022a-q078": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q078"
+  ]
+ },
+ "2022a-q079": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q079"
+  ]
+ },
+ "2022a-q080": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q080"
+  ]
+ },
+ "addressing-modes": {
+  "total": 12,
+  "exam_questions": 11,
+  "by_year": {
+   "2007": 1,
+   "2009": 1,
+   "2012": 1,
+   "2014": 1,
+   "2015": 1,
+   "2016": 2,
+   "2017": 2,
+   "2018": 2
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2016S-Q013",
+   "tb-v1-c1-q12",
+   "HIST-TECH01-2017A-Q010",
+   "HIST-TECH01-2017S-Q010",
+   "HIST-TECH01-2018A-Q011"
+  ]
+ },
+ "affiliate-result-reward-advertising": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c2-q14",
+   "2025S-A-Q055"
+  ]
+ },
+ "air-conditioner-feedback-diagram": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q004"
+  ]
+ },
+ "arithmetic-circuits": {
+  "total": 8,
+  "exam_questions": 8,
+  "by_year": {
+   "2007": 1,
+   "2010": 3,
+   "2012": 1,
+   "2013": 1,
+   "2018": 1,
+   "2021": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2013S-Q027",
+   "HIST-TECH01-2010A-Q002",
+   "HIST-TECH01-2012A-Q002",
+   "HIST-TECH01-2018S-Q022",
+   "HIST-TECH01-2021S-Q021"
+  ]
+ },
+ "audit-acquirer-design-review": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q045",
+   "2023S-AM-Q059"
+  ]
+ },
+ "audit-classification": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c7-q1"
+  ]
+ },
+ "bit-masks": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q001"
+  ]
+ },
+ "bluetooth-interface": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2009": 1,
+   "2014": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2009S-Q026",
+   "HIST-TECH01-2014A-Q012"
+  ]
+ },
+ "bnf-grammar-derivation": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q005"
+  ]
+ },
+ "boolean-algebra-laws": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q020"
+  ]
+ },
+ "bus-transfer": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2022": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q011",
+   "2026S-A-Q011"
+  ]
+ },
+ "business-benchmarking": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q049",
+   "2023A-AM-Q067"
+  ]
+ },
+ "business-e-marketplace": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q073"
+  ]
+ },
+ "business-erp-integrated-resources": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q051"
+  ]
+ },
+ "business-improvement-scoring-model": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c3-q6"
+  ]
+ },
+ "business-process-innovation": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q052"
+  ]
+ },
+ "business-process-outsourcing": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c3-q7"
+  ]
+ },
+ "business-relationship-marketing": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q050"
+  ]
+ },
+ "business-rfid-contactless-reading": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q074",
+   "2025A-A-Q054"
+  ]
+ },
+ "business-sensor-data-collection": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q053"
+  ]
+ },
+ "cache-memory": {
+  "total": 21,
+  "exam_questions": 20,
+  "by_year": {
+   "2007": 3,
+   "2008": 1,
+   "2009": 1,
+   "2011": 1,
+   "2014": 1,
+   "2015": 2,
+   "2016": 1,
+   "2018": 1,
+   "2019": 2,
+   "2020": 1,
+   "2021": 1,
+   "2022": 1,
+   "2023": 1,
+   "2024": 1,
+   "2025": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q009",
+   "HIST-TECH01-2019S-Q011",
+   "HIST-TECH01-2007A-Q026",
+   "tb-v1-c1-q14",
+   "HIST-TECH01-2009A-Q028"
+  ]
+ },
+ "cache-weighted-access-example": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q010"
+  ]
+ },
+ "cache-write-back": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q013"
+  ]
+ },
+ "cache-write-policies": {
+  "total": 4,
+  "exam_questions": 4,
+  "by_year": {
+   "2007": 1,
+   "2008": 1,
+   "2011": 1,
+   "2012": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2007S-Q022",
+   "HIST-TECH01-2011S-Q014",
+   "HIST-TECH01-2008S-Q022",
+   "HIST-TECH01-2012S-Q014"
+  ]
+ },
+ "cell-production-all-processes": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q055",
+   "tb-v2-c2-q11"
+  ]
+ },
+ "cloud-paas-platform": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q011"
+  ]
+ },
+ "cloud-saas-application": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q029"
+  ]
+ },
+ "cold-standby-recovery": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q016"
+  ]
+ },
+ "combination-counting": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q003"
+  ]
+ },
+ "computer-aided-design": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c2-q12",
+   "2023A-AM-Q072"
+  ]
+ },
+ "computer-assisted-audit": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c7-q6"
+  ]
+ },
+ "computerization-initiative-overall-image": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c3-q10"
+  ]
+ },
+ "computerization-investment-estimate": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2022": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q064",
+   "2025A-A-Q046",
+   "tb-v2-c3-q11"
+  ]
+ },
+ "computerization-return-on-investment": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c3-q4"
+  ]
+ },
+ "computerization-saas": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q063"
+  ]
+ },
+ "configuration-item-identification": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c6-q8"
+  ]
+ },
+ "core-competence-resources": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2024": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q050",
+   "tb-v2-c2-q1",
+   "2023S-AM-Q069"
+  ]
+ },
+ "corporate-governance-monitoring": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q076"
+  ]
+ },
+ "cpu-clock": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2008": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2008A-Q021"
+  ]
+ },
+ "cpu-internal-interrupt": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q012"
+  ]
+ },
+ "cpu-registers": {
+  "total": 8,
+  "exam_questions": 8,
+  "by_year": {
+   "2009": 1,
+   "2013": 1,
+   "2018": 1,
+   "2019": 1,
+   "2021": 2,
+   "2025": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2013S-Q011",
+   "HIST-TECH01-2021S-Q011",
+   "HIST-TECH01-2021A-Q011",
+   "2025S-A-Q009",
+   "HIST-TECH01-2018A-Q010"
+  ]
+ },
+ "critical-success-factor-objectives": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c2-q7"
+  ]
+ },
+ "crm-customer-retention": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c2-q8",
+   "2024A-A-Q051"
+  ]
+ },
+ "daisy-chain": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2012": 1,
+   "2021": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2021A-Q014",
+   "HIST-TECH01-2012S-Q015"
+  ]
+ },
+ "data-representation": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2009": 1,
+   "2014": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c1-q2",
+   "HIST-TECH01-2009A-Q019",
+   "HIST-TECH01-2014S-Q004"
+  ]
+ },
+ "database-aggregate-ordering": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q021"
+  ]
+ },
+ "database-conceptual-data-analysis": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2024": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q019",
+   "2024S-A-Q018"
+  ]
+ },
+ "database-correlated-exists": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c4-q10"
+  ]
+ },
+ "database-count-aggregation": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q021",
+   "tb-v1-c4-q8"
+  ]
+ },
+ "database-distributed-sites": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q020"
+  ]
+ },
+ "database-embedded-cursor": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c4-q11"
+  ]
+ },
+ "database-equijoin": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c4-q9"
+  ]
+ },
+ "database-er-arrow-example": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c4-q4"
+  ]
+ },
+ "database-er-cardinality": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2024": 2
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c4-q4",
+   "2024A-A-Q019",
+   "2024S-A-Q019"
+  ]
+ },
+ "database-exclusive-control": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c4-q6"
+  ]
+ },
+ "database-group-by-average": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q021"
+  ]
+ },
+ "database-having-groups": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q028"
+  ]
+ },
+ "database-in-subquery": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2024": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q021",
+   "2024A-A-Q020",
+   "tb-v1-c4-q10"
+  ]
+ },
+ "database-lock-granularity": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2024": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q022",
+   "2025S-A-Q022"
+  ]
+ },
+ "database-projection": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c4-q3",
+   "2024A-A-Q020"
+  ]
+ },
+ "database-redundancy": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c4-q1"
+  ]
+ },
+ "database-relational-model": {
+  "total": 5,
+  "exam_questions": 4,
+  "by_year": {
+   "2022": 1,
+   "2023": 1,
+   "2024": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q025",
+   "tb-v1-c4-q2",
+   "2024A-A-Q018",
+   "2023S-AM-Q025",
+   "2026S-A-Q019"
+  ]
+ },
+ "database-rollback": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2024": 2
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q022",
+   "2024A-A-Q021",
+   "tb-v1-c4-q7"
+  ]
+ },
+ "database-schema-definition": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q025"
+  ]
+ },
+ "database-search-index": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2022": 1,
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q030",
+   "2022A-AM-Q028"
+  ]
+ },
+ "database-second-normal-form": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q026",
+   "tb-v1-c4-q5",
+   "2026S-A-Q020"
+  ]
+ },
+ "database-transitive-normalization": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q019"
+  ]
+ },
+ "database-two-phase-commit": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c4-q12"
+  ]
+ },
+ "database-user-access-rights": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2025": 2
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q028",
+   "2025S-A-Q018"
+  ]
+ },
+ "database-warehouse-decision-support": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q064"
+  ]
+ },
+ "declining-metered-rate": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c6-q6"
+  ]
+ },
+ "defragmentation": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2017": 1,
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2017S-Q014",
+   "2024A-A-Q010"
+  ]
+ },
+ "development-acquirer-acceptance": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q037"
+  ]
+ },
+ "development-adaptive-maintenance": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2026": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q038",
+   "tb-v2-c4-q10"
+  ]
+ },
+ "development-boundary-value-analysis": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q037"
+  ]
+ },
+ "development-boundary-value-example": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q037"
+  ]
+ },
+ "development-branch-coverage": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2024": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q037",
+   "2023S-AM-Q049",
+   "tb-v2-c4-q7"
+  ]
+ },
+ "development-class-inheritance": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c4-q14",
+   "2025A-A-Q007"
+  ]
+ },
+ "development-code-auditor": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c4-q6"
+  ]
+ },
+ "development-configuration-versions": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c4-q17"
+  ]
+ },
+ "development-coupling-order": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c4-q5"
+  ]
+ },
+ "development-data-flow-diagram": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q048"
+  ]
+ },
+ "development-external-design-output": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q048"
+  ]
+ },
+ "development-extreme-programming": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q039",
+   "tb-v2-c4-q12",
+   "2023A-AM-Q049"
+  ]
+ },
+ "development-hipo-components": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c4-q13"
+  ]
+ },
+ "development-inspector-and-tracer": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c4-q16"
+  ]
+ },
+ "development-integration-specification": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c4-q3"
+  ]
+ },
+ "development-module-independence": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c4-q5"
+  ]
+ },
+ "development-refactoring-behavior": {
+  "total": 3,
+  "exam_questions": 3,
+  "by_year": {
+   "2022": 1,
+   "2023": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q039",
+   "2022A-AM-Q049",
+   "2023S-AM-Q051"
+  ]
+ },
+ "development-software-components": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q035"
+  ]
+ },
+ "development-software-reliability": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q047",
+   "tb-v2-c4-q2"
+  ]
+ },
+ "development-sts-diagrams": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c4-q4"
+  ]
+ },
+ "development-sts-partitioning": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c4-q4"
+  ]
+ },
+ "development-system-architecture": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c4-q1"
+  ]
+ },
+ "development-test-progress-curves": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c4-q8",
+   "2023A-AM-Q052"
+  ]
+ },
+ "development-top-down-testing": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c4-q9",
+   "2023A-AM-Q046"
+  ]
+ },
+ "development-uml-sequence": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c4-q15",
+   "2022A-AM-Q046"
+  ]
+ },
+ "development-waterfall-model": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c4-q11",
+   "2024S-A-Q040"
+  ]
+ },
+ "device-drivers": {
+  "total": 3,
+  "exam_questions": 3,
+  "by_year": {
+   "2017": 2,
+   "2020": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2020A-Q012",
+   "HIST-TECH01-2017A-Q012",
+   "HIST-TECH01-2017S-Q013"
+  ]
+ },
+ "dfd-process-symbols": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q046"
+  ]
+ },
+ "digitizer-tablet": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2007": 1,
+   "2009": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2009A-Q027",
+   "HIST-TECH01-2007S-Q032",
+   "tb-v1-c1-q19"
+  ]
+ },
+ "disk-access": {
+  "total": 8,
+  "exam_questions": 7,
+  "by_year": {
+   "2007": 1,
+   "2010": 2,
+   "2018": 1,
+   "2022": 1,
+   "2024": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q009",
+   "HIST-TECH01-2007S-Q025",
+   "HIST-TECH01-2010A-Q016",
+   "HIST-TECH01-2010A-Q015",
+   "HIST-TECH01-2018S-Q012"
+  ]
+ },
+ "disk-capacity": {
+  "total": 3,
+  "exam_questions": 3,
+  "by_year": {
+   "2009": 1,
+   "2015": 1,
+   "2022": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q013",
+   "HIST-TECH01-2015A-Q013",
+   "HIST-TECH01-2009S-Q023"
+  ]
+ },
+ "disk-recording": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2007": 1,
+   "2019": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2019S-Q012",
+   "HIST-TECH01-2007A-Q028"
+  ]
+ },
+ "display-memory": {
+  "total": 3,
+  "exam_questions": 3,
+  "by_year": {
+   "2010": 1,
+   "2011": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q015",
+   "HIST-TECH01-2011A-Q013",
+   "HIST-TECH01-2010A-Q013"
+  ]
+ },
+ "display-types": {
+  "total": 6,
+  "exam_questions": 5,
+  "by_year": {
+   "2007": 1,
+   "2011": 2,
+   "2013": 1,
+   "2014": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c1-q20",
+   "HIST-TECH01-2007S-Q033",
+   "HIST-TECH01-2011A-Q014",
+   "HIST-TECH01-2013A-Q016",
+   "HIST-TECH01-2011S-Q017"
+  ]
+ },
+ "dlna-home-lan": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c2-q17"
+  ]
+ },
+ "dns-cache-poisoning": {
+  "total": 3,
+  "exam_questions": 3,
+  "by_year": {
+   "2022": 1,
+   "2025": 2
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q029",
+   "2025S-A-Q027",
+   "2022A-AM-Q037"
+  ]
+ },
+ "edi-information-representation": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c2-q15"
+  ]
+ },
+ "embedded-actuator": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q016"
+  ]
+ },
+ "enterprise-architecture-technology": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c3-q2"
+  ]
+ },
+ "feedback-control-deviation": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2024": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c2-q16",
+   "2025S-A-Q004",
+   "2024S-A-Q004"
+  ]
+ },
+ "five-major-units": {
+  "total": 4,
+  "exam_questions": 3,
+  "by_year": {
+   "2007": 1,
+   "2008": 1,
+   "2011": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2008S-Q026",
+   "HIST-TECH01-2007S-Q031",
+   "tb-v1-c1-q1",
+   "HIST-TECH01-2011S-Q013"
+  ]
+ },
+ "flash-storage": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2007": 1,
+   "2014": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2007S-Q017",
+   "tb-v1-c1-q11",
+   "HIST-TECH01-2014S-Q016"
+  ]
+ },
+ "flip-flops": {
+  "total": 8,
+  "exam_questions": 8,
+  "by_year": {
+   "2007": 1,
+   "2008": 1,
+   "2011": 1,
+   "2013": 1,
+   "2015": 1,
+   "2016": 1,
+   "2019": 1,
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2016S-Q025",
+   "HIST-TECH01-2008S-Q019",
+   "HIST-TECH01-2019A-Q022",
+   "HIST-TECH01-2007S-Q018",
+   "HIST-TECH01-2013A-Q027"
+  ]
+ },
+ "floating-point": {
+  "total": 6,
+  "exam_questions": 5,
+  "by_year": {
+   "2007": 2,
+   "2008": 1,
+   "2009": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2009A-Q003",
+   "HIST-TECH01-2007S-Q003",
+   "tb-v1-c1-q9",
+   "HIST-TECH01-2007S-Q005",
+   "HIST-TECH01-2008A-Q004"
+  ]
+ },
+ "graph-depth-first-backtracking": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q006"
+  ]
+ },
+ "green-procurement-environment": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q065",
+   "2025S-A-Q049"
+  ]
+ },
+ "hardware-ascii": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c1-q6"
+  ]
+ },
+ "hardware-decimal-prefixes": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c1-q3"
+  ]
+ },
+ "hardware-packed-decimal": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c1-q7"
+  ]
+ },
+ "hardware-printer-performance": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c1-q21"
+  ]
+ },
+ "hardware-program-counter": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q011"
+  ]
+ },
+ "hardware-simd": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q013"
+  ]
+ },
+ "hash-division-remainder": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q009"
+  ]
+ },
+ "hash-sequential-collision-handling": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q007"
+  ]
+ },
+ "hosting-housing-asset-ownership": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c3-q9"
+  ]
+ },
+ "housing-service-ownership": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c3-q9"
+  ]
+ },
+ "image-pixels-gradation": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q024"
+  ]
+ },
+ "incident-service-request-management": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c6-q7",
+   "2024S-A-Q044"
+  ]
+ },
+ "incremental-backup-definition": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q019"
+  ]
+ },
+ "independent-probability-product": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q004"
+  ]
+ },
+ "information-strategy-alignment": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c3-q1"
+  ]
+ },
+ "information-strategy-pdca-cycle": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c3-q1"
+  ]
+ },
+ "input-logical-validity-check": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q023",
+   "2025S-A-Q017"
+  ]
+ },
+ "internal-control-limitations": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c7-q9"
+  ]
+ },
+ "internal-control-response-it": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c7-q8"
+  ]
+ },
+ "interrupts": {
+  "total": 10,
+  "exam_questions": 10,
+  "by_year": {
+   "2007": 2,
+   "2010": 1,
+   "2012": 1,
+   "2013": 1,
+   "2014": 1,
+   "2016": 1,
+   "2020": 2,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2016A-Q010",
+   "HIST-TECH01-2007S-Q021",
+   "HIST-TECH01-2012A-Q014",
+   "HIST-TECH01-2010S-Q015",
+   "HIST-TECH01-2013A-Q012"
+  ]
+ },
+ "io-completion-interrupt": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q017"
+  ]
+ },
+ "io-control": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2015": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2015A-Q012"
+  ]
+ },
+ "it-governance-cobit": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c3-q5"
+  ]
+ },
+ "it-investment-portfolio": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q046"
+  ]
+ },
+ "itsms-establishment": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c6-q2"
+  ]
+ },
+ "logic-gates": {
+  "total": 72,
+  "exam_questions": 71,
+  "by_year": {
+   "2007": 2,
+   "2008": 6,
+   "2009": 6,
+   "2010": 4,
+   "2011": 4,
+   "2012": 4,
+   "2013": 4,
+   "2014": 2,
+   "2015": 2,
+   "2016": 4,
+   "2017": 6,
+   "2018": 4,
+   "2019": 3,
+   "2020": 5,
+   "2021": 4,
+   "2022": 4,
+   "2023": 1,
+   "2024": 4,
+   "2025": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2012S-Q002",
+   "HIST-TECH01-2020A-Q004",
+   "HIST-TECH01-2012A-Q029",
+   "HIST-TECH01-2015A-Q022",
+   "HIST-TECH01-2016A-Q001"
+  ]
+ },
+ "logical-product-and": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q001"
+  ]
+ },
+ "logical-right-shift-diagram": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q002"
+  ]
+ },
+ "malware-bot-remote-control": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q036"
+  ]
+ },
+ "management-of-technology-innovation": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c2-q9"
+  ]
+ },
+ "marketing-cost-plus-pricing": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q051"
+  ]
+ },
+ "marketing-mix-four-ps": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c2-q5"
+  ]
+ },
+ "marketing-mix-target-market": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c2-q5"
+  ]
+ },
+ "mass-marketing-media": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c2-q6"
+  ]
+ },
+ "material-requirements-planning": {
+  "total": 3,
+  "exam_questions": 3,
+  "by_year": {
+   "2022": 1,
+   "2024": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q054",
+   "2025S-A-Q054",
+   "2022A-AM-Q070"
+  ]
+ },
+ "memory-addressing": {
+  "total": 5,
+  "exam_questions": 5,
+  "by_year": {
+   "2008": 1,
+   "2010": 2,
+   "2014": 1,
+   "2018": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2010S-Q016",
+   "HIST-TECH01-2010A-Q014",
+   "HIST-TECH01-2008S-Q017",
+   "HIST-TECH01-2014A-Q001",
+   "HIST-TECH01-2018A-Q012"
+  ]
+ },
+ "memory-devices": {
+  "total": 20,
+  "exam_questions": 19,
+  "by_year": {
+   "2009": 1,
+   "2010": 1,
+   "2011": 1,
+   "2012": 2,
+   "2013": 2,
+   "2014": 2,
+   "2015": 1,
+   "2016": 1,
+   "2017": 3,
+   "2019": 2,
+   "2020": 3
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2020A-Q020",
+   "HIST-TECH01-2014S-Q028",
+   "HIST-TECH01-2019A-Q023",
+   "HIST-TECH01-2020S-Q011",
+   "tb-v1-c1-q11"
+  ]
+ },
+ "memory-hierarchy": {
+  "total": 3,
+  "exam_questions": 3,
+  "by_year": {
+   "2008": 1,
+   "2013": 2
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2013A-Q014",
+   "HIST-TECH01-2013S-Q014",
+   "HIST-TECH01-2008A-Q026"
+  ]
+ },
+ "memory-interleaving": {
+  "total": 5,
+  "exam_questions": 5,
+  "by_year": {
+   "2007": 2,
+   "2012": 1,
+   "2014": 1,
+   "2017": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2012A-Q017",
+   "HIST-TECH01-2007S-Q024",
+   "HIST-TECH01-2014S-Q014",
+   "HIST-TECH01-2007A-Q027",
+   "HIST-TECH01-2017S-Q012"
+  ]
+ },
+ "network-10base5-properties": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c5-q12"
+  ]
+ },
+ "network-adsl-asymmetric-service": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c5-q8"
+  ]
+ },
+ "network-arp-address-resolution": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2022": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q025",
+   "2022A-AM-Q031"
+  ]
+ },
+ "network-ccu-serial-parallel": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c5-q2"
+  ]
+ },
+ "network-collision-stop-retransmit": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c5-q13"
+  ]
+ },
+ "network-contention-data-link": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c5-q6"
+  ]
+ },
+ "network-crc-polynomial": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q006"
+  ]
+ },
+ "network-csma-cd-collision": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c5-q13"
+  ]
+ },
+ "network-dhcp-dynamic-address": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c5-q17",
+   "2023A-AM-Q032"
+  ]
+ },
+ "network-ethernet-header-mac": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c5-q15"
+  ]
+ },
+ "network-even-parity-character": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c5-q3"
+  ]
+ },
+ "network-frame-relay-error-control": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c5-q4"
+  ]
+ },
+ "network-hamming-ecc": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q014"
+  ]
+ },
+ "network-hdlc-fcs-crc": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c5-q7"
+  ]
+ },
+ "network-huffman-source-coding": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q006"
+  ]
+ },
+ "network-intranet-internet-technologies": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c5-q20"
+  ]
+ },
+ "network-ipv4-host-reserved-addresses": {
+  "total": 6,
+  "exam_questions": 5,
+  "by_year": {
+   "2023": 3,
+   "2024": 2
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q033",
+   "2023A-AM-Q034",
+   "2023S-AM-Q032",
+   "tb-v1-c5-q16",
+   "2024A-A-Q024"
+  ]
+ },
+ "network-ntp-mime-protocols": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q034"
+  ]
+ },
+ "network-osi-network-layer": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q024",
+   "tb-v1-c5-q10"
+  ]
+ },
+ "network-ping-connection-status": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2024": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q026",
+   "2025S-A-Q026",
+   "tb-v1-c5-q21"
+  ]
+ },
+ "network-qos-priority-control": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q023"
+  ]
+ },
+ "network-radius-authentication": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c5-q18"
+  ]
+ },
+ "network-repeater-bridge-router": {
+  "total": 6,
+  "exam_questions": 5,
+  "by_year": {
+   "2023": 2,
+   "2024": 2,
+   "2025": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q023",
+   "2025S-A-Q023",
+   "tb-v1-c5-q14",
+   "2024A-A-Q023",
+   "2023A-AM-Q030"
+  ]
+ },
+ "network-smtp-mail-routing-diagram": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c5-q19"
+  ]
+ },
+ "network-smtp-mail-transfer": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q035",
+   "2025A-A-Q026",
+   "tb-v1-c5-q19"
+  ]
+ },
+ "network-start-stop-character-bits": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c5-q3"
+  ]
+ },
+ "network-subnet-cidr": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2022": 1,
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q032",
+   "2023S-AM-Q033"
+  ]
+ },
+ "network-tcp-ip-osi-layer-map": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c5-q11"
+  ]
+ },
+ "network-tdm-time-slots": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c5-q5"
+  ]
+ },
+ "network-transfer-time-utilization": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c5-q1"
+  ]
+ },
+ "network-transport-layer-gateway": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q025"
+  ]
+ },
+ "network-voip-packet-audio": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c5-q9"
+  ]
+ },
+ "non-functional-requirements": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q048",
+   "tb-v2-c3-q12"
+  ]
+ },
+ "numerical-errors": {
+  "total": 3,
+  "exam_questions": 3,
+  "by_year": {
+   "2009": 2,
+   "2011": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2009S-Q005",
+   "HIST-TECH01-2009A-Q007",
+   "HIST-TECH01-2011S-Q003"
+  ]
+ },
+ "oem-production-tie-up": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c2-q2"
+  ]
+ },
+ "on-job-training": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q075"
+  ]
+ },
+ "online-mall-b-to-c": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c2-q13"
+  ]
+ },
+ "optical-storage": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2007": 1,
+   "2010": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2010S-Q017",
+   "tb-v1-c1-q18",
+   "HIST-TECH01-2007A-Q031"
+  ]
+ },
+ "outline-font-scaling": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q023"
+  ]
+ },
+ "overall-optimization-to-be-model": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c3-q3"
+  ]
+ },
+ "p3-2026s-007": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2024": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q006",
+   "2026S-A-Q007"
+  ]
+ },
+ "p3-2026s-012": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q012"
+  ]
+ },
+ "p3-2026s-013": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2024": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q013",
+   "2024S-A-Q012"
+  ]
+ },
+ "p3-2026s-015": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q015",
+   "2023A-AM-Q018"
+  ]
+ },
+ "p3-2026s-022": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q022"
+  ]
+ },
+ "p3-2026s-023": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q029",
+   "2026S-A-Q023"
+  ]
+ },
+ "p3-2026s-024": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q024"
+  ]
+ },
+ "p3-2026s-025": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q025"
+  ]
+ },
+ "p3-2026s-026": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q031",
+   "2026S-A-Q026"
+  ]
+ },
+ "p3-2026s-027": {
+  "total": 3,
+  "exam_questions": 3,
+  "by_year": {
+   "2023": 1,
+   "2024": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q027",
+   "2023A-AM-Q033",
+   "2024S-A-Q025"
+  ]
+ },
+ "p3-2026s-030": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q030"
+  ]
+ },
+ "p3-2026s-032": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q032"
+  ]
+ },
+ "p3-2026s-035": {
+  "total": 3,
+  "exam_questions": 3,
+  "by_year": {
+   "2022": 1,
+   "2025": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q034",
+   "2026S-A-Q035",
+   "2022A-AM-Q045"
+  ]
+ },
+ "p3-2026s-037": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q037"
+  ]
+ },
+ "p3-2026s-040": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q040"
+  ]
+ },
+ "p3-2026s-041": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q041"
+  ]
+ },
+ "p3-2026s-043": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2022": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q043",
+   "2022A-AM-Q055"
+  ]
+ },
+ "p3-2026s-044": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q057",
+   "2026S-A-Q044"
+  ]
+ },
+ "p3-2026s-046": {
+  "total": 3,
+  "exam_questions": 3,
+  "by_year": {
+   "2022": 1,
+   "2023": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q062",
+   "2026S-A-Q046",
+   "2022A-AM-Q062"
+  ]
+ },
+ "p3-2026s-047": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q076",
+   "2026S-A-Q047"
+  ]
+ },
+ "p3-2026s-049": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q049"
+  ]
+ },
+ "p3-2026s-050": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q050"
+  ]
+ },
+ "p3-2026s-051": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q068",
+   "2026S-A-Q051"
+  ]
+ },
+ "p3-2026s-052": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2022": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q069",
+   "2026S-A-Q052"
+  ]
+ },
+ "p3-2026s-053": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q053",
+   "2023A-AM-Q071"
+  ]
+ },
+ "p3-2026s-054": {
+  "total": 3,
+  "exam_questions": 3,
+  "by_year": {
+   "2024": 1,
+   "2025": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q046",
+   "2026S-A-Q054",
+   "2025S-A-Q003"
+  ]
+ },
+ "p3-2026s-056": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2024": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q056",
+   "2024S-A-Q058"
+  ]
+ },
+ "p3-2026s-057": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q057"
+  ]
+ },
+ "p3-2026s-058": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q058"
+  ]
+ },
+ "p3-2026s-060": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q060",
+   "2023S-AM-Q080"
+  ]
+ },
+ "p3-2026s-operator-tree-grouping": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2026": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q001"
+  ]
+ },
+ "p3-semantic-automaton-diagram": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q004"
+  ]
+ },
+ "p3-semantic-bit-position-shift": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q022"
+  ]
+ },
+ "p3-semantic-finite-automaton": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q004"
+  ]
+ },
+ "p3-w2-2024a-004": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q004"
+  ]
+ },
+ "p3-w2-2024a-011": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q011"
+  ]
+ },
+ "p3-w2-2024a-013": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q017",
+   "2024A-A-Q013"
+  ]
+ },
+ "p3-w2-2024a-015": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q015"
+  ]
+ },
+ "p3-w2-2024a-017": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q017"
+  ]
+ },
+ "p3-w2-2024a-022": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q022"
+  ]
+ },
+ "p3-w2-2024a-025": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q025"
+  ]
+ },
+ "p3-w2-2024a-026": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q026"
+  ]
+ },
+ "p3-w2-2024a-027": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q027"
+  ]
+ },
+ "p3-w2-2024a-034": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q034"
+  ]
+ },
+ "p3-w2-2024a-035": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q035"
+  ]
+ },
+ "p3-w2-2024a-036": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q036"
+  ]
+ },
+ "p3-w2-2024a-038": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q038"
+  ]
+ },
+ "p3-w2-2024a-040": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2022": 1,
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q050",
+   "2024A-A-Q040"
+  ]
+ },
+ "p3-w2-2024a-042": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q053",
+   "2024A-A-Q042"
+  ]
+ },
+ "p3-w2-2024a-044": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2022": 1,
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q044",
+   "2022A-AM-Q057"
+  ]
+ },
+ "p3-w2-2024a-046": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q046"
+  ]
+ },
+ "p3-w2-2024a-050": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q050"
+  ]
+ },
+ "p3-w2-2024a-052": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q052"
+  ]
+ },
+ "p3-w2-2024a-056": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q056"
+  ]
+ },
+ "p3-w2-2024a-057": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q057"
+  ]
+ },
+ "p3-w2-2024a-060": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q060"
+  ]
+ },
+ "p3-w2-2024a-adjacency-example": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q004"
+  ]
+ },
+ "packet-filter-address-ports": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q044"
+  ]
+ },
+ "parallel-processing": {
+  "total": 4,
+  "exam_questions": 3,
+  "by_year": {
+   "2010": 1,
+   "2016": 1,
+   "2017": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2017S-Q011",
+   "HIST-TECH01-2016S-Q012",
+   "tb-v1-c1-q16",
+   "HIST-TECH01-2010S-Q014"
+  ]
+ },
+ "phase3d-2024s-brute-force-key-search": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q037",
+   "2024S-A-Q027"
+  ]
+ },
+ "phase3d-2024s-bubble-sort-exchanges": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q007"
+  ]
+ },
+ "phase3d-2024s-capacity-evaluation": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q012"
+  ]
+ },
+ "phase3d-2024s-capacity-planning": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q012"
+  ]
+ },
+ "phase3d-2024s-capacity-requirements": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q012"
+  ]
+ },
+ "phase3d-2024s-capacity-sizing": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q012"
+  ]
+ },
+ "phase3d-2024s-class-instance": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q035"
+  ]
+ },
+ "phase3d-2024s-consumer-generated-media": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q055"
+  ]
+ },
+ "phase3d-2024s-cost-performance-index": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q054",
+   "2024S-A-Q042"
+  ]
+ },
+ "phase3d-2024s-gpl-copyleft": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q060"
+  ]
+ },
+ "phase3d-2024s-hash-addressing": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q015"
+  ]
+ },
+ "phase3d-2024s-integration-test": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q038"
+  ]
+ },
+ "phase3d-2024s-knowledge-resource": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q047"
+  ]
+ },
+ "phase3d-2024s-knowledge-sharing": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q047"
+  ]
+ },
+ "phase3d-2024s-known-incident-check": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q044"
+  ]
+ },
+ "phase3d-2024s-linear-demand-model": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q059"
+  ]
+ },
+ "phase3d-2024s-marginal-profit": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q057"
+  ]
+ },
+ "phase3d-2024s-niche-strategy": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q049"
+  ]
+ },
+ "phase3d-2024s-pattern-learning": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q046"
+  ]
+ },
+ "phase3d-2024s-polymorphism": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q036",
+   "2023A-AM-Q047"
+  ]
+ },
+ "phase3d-2024s-relational-table-keys": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q020"
+  ]
+ },
+ "phase3d-2024s-uml-state-machine": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q034"
+  ]
+ },
+ "point-of-sale-information": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c2-q10"
+  ]
+ },
+ "ppm-star-investment": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c2-q3"
+  ]
+ },
+ "ppm-star-matrix": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c2-q3"
+  ]
+ },
+ "preventive-detective-controls": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q060",
+   "tb-v2-c7-q10"
+  ]
+ },
+ "printer": {
+  "total": 4,
+  "exam_questions": 4,
+  "by_year": {
+   "2007": 2,
+   "2009": 1,
+   "2018": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2009A-Q026",
+   "HIST-TECH01-2007S-Q029",
+   "HIST-TECH01-2018S-Q011",
+   "HIST-TECH01-2007S-Q028"
+  ]
+ },
+ "processor-pipeline": {
+  "total": 9,
+  "exam_questions": 8,
+  "by_year": {
+   "2007": 2,
+   "2008": 1,
+   "2009": 1,
+   "2011": 1,
+   "2014": 1,
+   "2016": 1,
+   "2021": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2021A-Q013",
+   "HIST-TECH01-2014S-Q013",
+   "HIST-TECH01-2007A-Q022",
+   "HIST-TECH01-2011A-Q010",
+   "HIST-TECH01-2009A-Q018"
+  ]
+ },
+ "procurement-evaluation-weighting": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q064"
+  ]
+ },
+ "procurement-request-for-proposal": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2026": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q048",
+   "tb-v2-c3-q13"
+  ]
+ },
+ "procurement-vendor-procedure": {
+  "total": 4,
+  "exam_questions": 3,
+  "by_year": {
+   "2022": 1,
+   "2023": 1,
+   "2024": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q048",
+   "2022A-AM-Q065",
+   "tb-v2-c3-q13",
+   "2023A-AM-Q065"
+  ]
+ },
+ "product-life-cycle-growth": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q050"
+  ]
+ },
+ "product-life-cycle-maturity": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 2
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q067",
+   "2023A-AM-Q066"
+  ]
+ },
+ "program-static-analysis": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q036"
+  ]
+ },
+ "project-charter-purpose": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c5-q2"
+  ]
+ },
+ "project-cocomo-size-estimation": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q042"
+  ]
+ },
+ "project-delphi-risk-identification": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c5-q8"
+  ]
+ },
+ "project-earned-value-definition": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q041"
+  ]
+ },
+ "project-evm-schedule-variance": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c5-q5"
+  ]
+ },
+ "project-function-point-types": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c5-q6"
+  ]
+ },
+ "project-function-points": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c5-q6",
+   "2026S-A-Q042",
+   "2023S-AM-Q055"
+  ]
+ },
+ "project-life-cycle-staffing": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c5-q1"
+  ]
+ },
+ "project-push-communication": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c5-q10"
+  ]
+ },
+ "project-quality-assurance": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c5-q7"
+  ]
+ },
+ "project-resource-duration-estimate": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q053",
+   "tb-v2-c5-q9"
+  ]
+ },
+ "project-scope-control": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q053"
+  ]
+ },
+ "project-spi-formula": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q054"
+  ]
+ },
+ "project-stakeholder-definition": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q052"
+  ]
+ },
+ "project-three-point-estimate": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c5-q4"
+  ]
+ },
+ "project-wbs-decomposition": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2022": 1,
+   "2024": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q041",
+   "tb-v2-c5-q3",
+   "2022A-AM-Q053"
+  ]
+ },
+ "public-digital-divide": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q063"
+  ]
+ },
+ "qc-fishbone-cause-effect": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q058"
+  ]
+ },
+ "qc-scatter-diagram": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q078"
+  ]
+ },
+ "queue-fifo": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q008"
+  ]
+ },
+ "radix-conversion": {
+  "total": 34,
+  "exam_questions": 32,
+  "by_year": {
+   "2007": 4,
+   "2008": 3,
+   "2009": 4,
+   "2010": 2,
+   "2011": 2,
+   "2012": 1,
+   "2013": 2,
+   "2014": 1,
+   "2015": 2,
+   "2016": 1,
+   "2017": 1,
+   "2018": 1,
+   "2020": 1,
+   "2021": 1,
+   "2023": 2,
+   "2024": 2,
+   "2025": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 2,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2010S-Q001",
+   "HIST-TECH01-2020A-Q001",
+   "HIST-TECH01-2017A-Q001",
+   "HIST-TECH01-2013A-Q028",
+   "HIST-TECH01-2009S-Q001"
+  ]
+ },
+ "raid-zero-striping": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q015"
+  ]
+ },
+ "relational-foreign-key": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2022": 1,
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q026",
+   "2023S-AM-Q027"
+  ]
+ },
+ "relational-functional-dependency": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q026"
+  ]
+ },
+ "relational-primary-key": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 2
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q027",
+   "2023S-AM-Q026"
+  ]
+ },
+ "request-for-change": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c6-q9"
+  ]
+ },
+ "residual-risk-treatment": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q042"
+  ]
+ },
+ "risc-cisc": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2020": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2020S-Q009"
+  ]
+ },
+ "serial-interface": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2008": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2008A-Q027"
+  ]
+ },
+ "service-availability-downtime": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q043"
+  ]
+ },
+ "service-continuity-availability": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q043",
+   "tb-v2-c6-q5"
+  ]
+ },
+ "service-desk-response": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c6-q10"
+  ]
+ },
+ "service-level-agreement": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c6-q1",
+   "2023A-AM-Q055",
+   "2025S-A-Q043"
+  ]
+ },
+ "service-life-cycle": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q043",
+   "tb-v2-c6-q3"
+  ]
+ },
+ "service-oriented-architecture": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2022": 1,
+   "2024": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q047",
+   "tb-v2-c3-q8",
+   "2022A-AM-Q061"
+  ]
+ },
+ "service-problem-prevention": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q057"
+  ]
+ },
+ "service-sla-monitor-improve": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2024": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q043",
+   "2025A-A-Q047"
+  ]
+ },
+ "set-operators-venn": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q001"
+  ]
+ },
+ "signed-integers": {
+  "total": 9,
+  "exam_questions": 8,
+  "by_year": {
+   "2007": 1,
+   "2008": 1,
+   "2009": 2,
+   "2012": 1,
+   "2015": 1,
+   "2016": 1,
+   "2020": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2020S-Q001",
+   "HIST-TECH01-2016A-Q002",
+   "HIST-TECH01-2008S-Q003",
+   "HIST-TECH01-2015S-Q001",
+   "tb-v1-c1-q8"
+  ]
+ },
+ "signed-shifts": {
+  "total": 10,
+  "exam_questions": 9,
+  "by_year": {
+   "2007": 2,
+   "2008": 1,
+   "2010": 1,
+   "2013": 1,
+   "2018": 1,
+   "2019": 1,
+   "2023": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2010A-Q001",
+   "HIST-TECH01-2007S-Q004",
+   "2023A-AM-Q002",
+   "tb-v1-c1-q10",
+   "HIST-TECH01-2018S-Q001"
+  ]
+ },
+ "smtp-auth-sender": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q045"
+  ]
+ },
+ "software-error-embedding": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q048"
+  ]
+ },
+ "software-integration-interface-test": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q038"
+  ]
+ },
+ "software-reverse-engineering": {
+  "total": 4,
+  "exam_questions": 4,
+  "by_year": {
+   "2023": 2,
+   "2024": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q039",
+   "2025S-A-Q039",
+   "2023A-AM-Q050",
+   "2023S-AM-Q050"
+  ]
+ },
+ "spf-sender-domain-authentication": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q033"
+  ]
+ },
+ "sql-data-types-constraints": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q029"
+  ]
+ },
+ "sql-insert-values": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q029"
+  ]
+ },
+ "stack-top-pointer": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q009",
+   "2023S-AM-Q011"
+  ]
+ },
+ "state-transition-event-model": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q062"
+  ]
+ },
+ "stored-program": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2021": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2021S-Q013"
+  ]
+ },
+ "superscalar": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2009": 1,
+   "2014": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2014A-Q009",
+   "HIST-TECH01-2009A-Q020"
+  ]
+ },
+ "supply-chain-manufacturing-diagram": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q052",
+   "2023A-AM-Q069"
+  ]
+ },
+ "supply-chain-total-optimization": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q052"
+  ]
+ },
+ "switch-chattering": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2012": 1,
+   "2016": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2012S-Q028",
+   "HIST-TECH01-2016A-Q023"
+  ]
+ },
+ "swot-internal-external-factors": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c2-q4"
+  ]
+ },
+ "system-audit-evidence": {
+  "total": 6,
+  "exam_questions": 4,
+  "by_year": {
+   "2023": 1,
+   "2024": 2,
+   "2025": 1
+  },
+  "textbook_exercises": 2,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q059",
+   "2024S-A-Q045",
+   "2025S-A-Q045",
+   "2024A-A-Q045",
+   "tb-v2-c7-q4"
+  ]
+ },
+ "system-audit-report-requester": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q060"
+  ]
+ },
+ "system-audit-risk-control": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2025": 2
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c7-q7",
+   "2025A-A-Q045",
+   "2025S-A-Q045"
+  ]
+ },
+ "system-auditor-independence": {
+  "total": 3,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 2,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q060",
+   "tb-v2-c7-q2",
+   "tb-v2-c7-q3"
+  ]
+ },
+ "system-fail-soft": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q058"
+  ]
+ },
+ "system-transition-methods": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q056",
+   "tb-v2-c6-q4"
+  ]
+ },
+ "task-preemptive-priority-scheduling": {
+  "total": 4,
+  "exam_questions": 4,
+  "by_year": {
+   "2022": 1,
+   "2023": 1,
+   "2024": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q014",
+   "2024S-A-Q013",
+   "2022A-AM-Q018",
+   "2023S-AM-Q018"
+  ]
+ },
+ "technology-product-innovation": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q053"
+  ]
+ },
+ "testing-coverage-criteria-table": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q037"
+  ]
+ },
+ "testing-multiple-condition-coverage": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q037"
+  ]
+ },
+ "three-dimensional-printing": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q010"
+  ]
+ },
+ "touch-panels": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2012": 1,
+   "2015": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2015S-Q014",
+   "HIST-TECH01-2012A-Q019"
+  ]
+ },
+ "tree-preorder-rule-start": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q007"
+  ]
+ },
+ "tree-traversal-order-rules": {
+  "total": 4,
+  "exam_questions": 4,
+  "by_year": {
+   "2023": 1,
+   "2024": 2,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q007",
+   "2024S-A-Q005",
+   "2025S-A-Q005",
+   "2024A-A-Q005"
+  ]
+ },
+ "uml-class-notation": {
+  "total": 3,
+  "exam_questions": 3,
+  "by_year": {
+   "2023": 1,
+   "2025": 2
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025S-A-Q035",
+   "2025S-A-Q020",
+   "2023S-AM-Q028"
+  ]
+ },
+ "uml-standardized-modeling": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2022": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q063",
+   "2025S-A-Q047"
+  ]
+ },
+ "uninterruptible-power-supply": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c6-q11"
+  ]
+ },
+ "usb-interface": {
+  "total": 7,
+  "exam_questions": 6,
+  "by_year": {
+   "2008": 1,
+   "2009": 1,
+   "2013": 1,
+   "2018": 1,
+   "2021": 1,
+   "2024": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "HIST-TECH01-2018A-Q013",
+   "HIST-TECH01-2009S-Q025",
+   "HIST-TECH01-2013A-Q015",
+   "2024S-A-Q010",
+   "tb-v1-c1-q22"
+  ]
+ },
+ "v1-c2-anti-aliasing": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q017"
+  ]
+ },
+ "v1-c2-client-server": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c2-q1"
+  ]
+ },
+ "v1-c2-code-checking": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2026": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c2-q9",
+   "2026S-A-Q018"
+  ]
+ },
+ "v1-c2-duplex-standby": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q016",
+   "tb-v1-c2-q2"
+  ]
+ },
+ "v1-c2-fault-tolerance": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c2-q3"
+  ]
+ },
+ "v1-c2-foolproof": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q011"
+  ]
+ },
+ "v1-c2-grid-computing": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q015"
+  ]
+ },
+ "v1-c2-gui-single-selection": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c2-q8"
+  ]
+ },
+ "v1-c2-instruction-mix": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2024": 2
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q008",
+   "2024A-A-Q008",
+   "tb-v1-c2-q5"
+  ]
+ },
+ "v1-c2-jpeg-full-color": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c2-q10"
+  ]
+ },
+ "v1-c2-mips-conversion": {
+  "total": 3,
+  "exam_questions": 3,
+  "by_year": {
+   "2022": 1,
+   "2024": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q008",
+   "2025S-A-Q008",
+   "2022A-AM-Q012"
+  ]
+ },
+ "v1-c2-mixed-availability": {
+  "total": 4,
+  "exam_questions": 3,
+  "by_year": {
+   "2024": 1,
+   "2025": 2
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q012",
+   "2024A-A-Q012",
+   "tb-v1-c2-q7",
+   "2025S-A-Q012"
+  ]
+ },
+ "v1-c2-motion-capture": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q017"
+  ]
+ },
+ "v1-c2-pcm-sampling": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q024"
+  ]
+ },
+ "v1-c2-raid6-dual-parity": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q016"
+  ]
+ },
+ "v1-c2-rasis-availability": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c2-q6"
+  ]
+ },
+ "v1-c2-system-throughput": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c2-q4"
+  ]
+ },
+ "v1-c2-transaction-isolation": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q022"
+  ]
+ },
+ "v1-c2-turnaround-time-definition": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q013"
+  ]
+ },
+ "v1-c2-virtual-reality": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q024",
+   "tb-v1-c2-q11"
+  ]
+ },
+ "v1-c3-backup-recovery": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c3-q16"
+  ]
+ },
+ "v1-c3-compiler-optimization": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c3-q11"
+  ]
+ },
+ "v1-c3-control-program": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c3-q1"
+  ]
+ },
+ "v1-c3-directory-path": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c3-q15"
+  ]
+ },
+ "v1-c3-dynamic-linking": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2026": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q016",
+   "tb-v1-c3-q12"
+  ]
+ },
+ "v1-c3-fcfs-arrival-order": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q013"
+  ]
+ },
+ "v1-c3-folding-hash-address": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q014"
+  ]
+ },
+ "v1-c3-fragmentation": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c3-q6"
+  ]
+ },
+ "v1-c3-java-servlet": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c3-q9",
+   "2023S-AM-Q010"
+  ]
+ },
+ "v1-c3-language-processor": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c3-q1"
+  ]
+ },
+ "v1-c3-oss-nondiscrimination": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c3-q3"
+  ]
+ },
+ "v1-c3-oss-redistribution": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q060",
+   "tb-v1-c3-q3"
+  ]
+ },
+ "v1-c3-page-replacement": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2022": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q017",
+   "tb-v1-c3-q8",
+   "2025A-A-Q015"
+  ]
+ },
+ "v1-c3-paging": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c3-q7",
+   "2025S-A-Q013"
+  ]
+ },
+ "v1-c3-partitioned-library": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c3-q14"
+  ]
+ },
+ "v1-c3-reentrant-program": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c3-q13"
+  ]
+ },
+ "v1-c3-sgml": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c3-q10"
+  ]
+ },
+ "v1-c3-shareware": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c3-q2"
+  ]
+ },
+ "v1-c3-spooling": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c3-q4",
+   "2024S-A-Q014"
+  ]
+ },
+ "v1-c3-task-ready-state": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2024": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q014",
+   "2026S-A-Q014",
+   "tb-v1-c3-q5"
+  ]
+ },
+ "v1-c3-utility-program": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c3-q1",
+   "2023A-AM-Q019"
+  ]
+ },
+ "v1-c3-xml-user-tags": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q010"
+  ]
+ },
+ "v1-c6-antivirus-signatures": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c6-q15"
+  ]
+ },
+ "v1-c6-availability": {
+  "total": 4,
+  "exam_questions": 3,
+  "by_year": {
+   "2023": 1,
+   "2026": 2
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q037",
+   "tb-v1-c6-q1",
+   "2026S-A-Q045",
+   "2026S-A-Q029"
+  ]
+ },
+ "v1-c6-certificate-contents": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q044"
+  ]
+ },
+ "v1-c6-certification-authority": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q040"
+  ]
+ },
+ "v1-c6-ciso-responsibility": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q075"
+  ]
+ },
+ "v1-c6-digital-signature": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q038",
+   "tb-v1-c6-q10"
+  ]
+ },
+ "v1-c6-digital-signature-procedure": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c6-q10",
+   "2025A-A-Q028"
+  ]
+ },
+ "v1-c6-email-confidentiality": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q041",
+   "tb-v1-c6-q4"
+  ]
+ },
+ "v1-c6-hybrid-cryptography": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c6-q6"
+  ]
+ },
+ "v1-c6-hybrid-cryptography-procedure": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c6-q6"
+  ]
+ },
+ "v1-c6-intrusion-detection": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q031"
+  ]
+ },
+ "v1-c6-iris-authentication": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c6-q8"
+  ]
+ },
+ "v1-c6-isms-plan": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c6-q12"
+  ]
+ },
+ "v1-c6-jpcert-coordination": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2026": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c6-q14",
+   "2026S-A-Q033"
+  ]
+ },
+ "v1-c6-keylogger": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q039"
+  ]
+ },
+ "v1-c6-message-digest": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2022": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q043",
+   "2025S-A-Q031",
+   "tb-v1-c6-q9"
+  ]
+ },
+ "v1-c6-message-digest-procedure": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c6-q9"
+  ]
+ },
+ "v1-c6-op25b": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c6-q16"
+  ]
+ },
+ "v1-c6-password-reset": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c6-q7"
+  ]
+ },
+ "v1-c6-port-scan-reconnaissance": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q032"
+  ]
+ },
+ "v1-c6-recipient-public-key": {
+  "total": 4,
+  "exam_questions": 3,
+  "by_year": {
+   "2023": 2,
+   "2024": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q038",
+   "2024A-A-Q029",
+   "tb-v1-c6-q5",
+   "2023A-AM-Q036"
+  ]
+ },
+ "v1-c6-recipient-public-key-procedure": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q029"
+  ]
+ },
+ "v1-c6-reverse-proxy": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c6-q18"
+  ]
+ },
+ "v1-c6-risk-assessment": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c6-q13"
+  ]
+ },
+ "v1-c6-security-policy": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c6-q11"
+  ]
+ },
+ "v1-c6-social-engineering": {
+  "total": 5,
+  "exam_questions": 4,
+  "by_year": {
+   "2022": 1,
+   "2023": 2,
+   "2024": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q028",
+   "tb-v1-c6-q2",
+   "2023S-AM-Q040",
+   "2022A-AM-Q041",
+   "2023S-AM-Q039"
+  ]
+ },
+ "v1-c6-ssl-protocol": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2022": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c6-q17",
+   "2022A-AM-Q039"
+  ]
+ },
+ "v1-c6-timestamp-authentication": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q031"
+  ]
+ },
+ "v1-c6-timestamp-procedure": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q031"
+  ]
+ },
+ "v1-c6-vpn-secure-network": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 2
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q043",
+   "2023A-AM-Q042"
+  ]
+ },
+ "v1-c6-wpa-wireless": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c6-q19"
+  ]
+ },
+ "v1-c6-xss": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q035",
+   "tb-v1-c6-q3"
+  ]
+ },
+ "v1-c7-decision-table": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q045"
+  ]
+ },
+ "v1-c7-doubly-linked-list": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q005"
+  ]
+ },
+ "v1-c7-list-insertion-links": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q005"
+  ]
+ },
+ "v1c7-review-binary-search-sorted": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c7-q8"
+  ]
+ },
+ "v1c7-review-binary-search-tree-order": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q008",
+   "tb-v1-c7-q4",
+   "2026S-A-Q006"
+  ]
+ },
+ "v1c7-review-boyer-moore-shift": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c7-q12"
+  ]
+ },
+ "v1c7-review-heap-sort-root-extraction": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c7-q11",
+   "2024A-A-Q003"
+  ]
+ },
+ "v1c7-review-iteration-test-position": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2024": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q006",
+   "2024S-A-Q006",
+   "tb-v1-c7-q6"
+  ]
+ },
+ "v1c7-review-list-insertion": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c7-q1"
+  ]
+ },
+ "v1c7-review-reverse-polish-postorder": {
+  "total": 7,
+  "exam_questions": 6,
+  "by_year": {
+   "2022": 1,
+   "2023": 1,
+   "2024": 2,
+   "2026": 2
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q003",
+   "2026S-A-Q001",
+   "tb-v1-c7-q3",
+   "2023A-AM-Q005",
+   "2024A-A-Q002"
+  ]
+ },
+ "v1c7-review-search-time-orders": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c7-q9"
+  ]
+ },
+ "v1c7-review-selection-sort-comparisons": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q007",
+   "tb-v1-c7-q10"
+  ]
+ },
+ "v1c7-review-stack-lifo": {
+  "total": 4,
+  "exam_questions": 3,
+  "by_year": {
+   "2022": 1,
+   "2023": 1,
+   "2024": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q007",
+   "tb-v1-c7-q2",
+   "2024A-A-Q002",
+   "2023A-AM-Q007"
+  ]
+ },
+ "v1c7-review-structured-programming": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c7-q5"
+  ]
+ },
+ "v1c7-review-terminating-condition": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v1-c7-q7"
+  ]
+ },
+ "v2-c1-abc-analysis": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q077",
+   "tb-v2-c1-q23"
+  ]
+ },
+ "v2-c1-acceptance-sampling": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q058"
+  ]
+ },
+ "v2-c1-balance-sheet": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q059",
+   "tb-v2-c1-q3",
+   "2023A-AM-Q079"
+  ]
+ },
+ "v2-c1-balance-sheet-structure": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q059"
+  ]
+ },
+ "v2-c1-brainstorming-rules": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c1-q20"
+  ]
+ },
+ "v2-c1-break-even-sales": {
+  "total": 4,
+  "exam_questions": 3,
+  "by_year": {
+   "2023": 1,
+   "2024": 1,
+   "2026": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q059",
+   "tb-v2-c1-q7",
+   "2026S-A-Q059",
+   "2023S-AM-Q079"
+  ]
+ },
+ "v2-c1-cio-information-strategy": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q057"
+  ]
+ },
+ "v2-c1-control-chart": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c1-q19"
+  ]
+ },
+ "v2-c1-critical-path-zero-slack": {
+  "total": 3,
+  "exam_questions": 3,
+  "by_year": {
+   "2022": 1,
+   "2023": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q054",
+   "2025A-A-Q041",
+   "2022A-AM-Q051"
+  ]
+ },
+ "v2-c1-divisional-organization": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c1-q2"
+  ]
+ },
+ "v2-c1-earliest-node-time": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c1-q14",
+   "2024S-A-Q041"
+  ]
+ },
+ "v2-c1-economic-order-quantity": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c1-q15"
+  ]
+ },
+ "v2-c1-equally-likely-probability": {
+  "total": 5,
+  "exam_questions": 5,
+  "by_year": {
+   "2022": 1,
+   "2023": 3,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q003",
+   "2023A-AM-Q003",
+   "2023S-AM-Q004",
+   "2022A-AM-Q003",
+   "2025A-A-Q003"
+  ]
+ },
+ "v2-c1-expected-monetary-value": {
+  "total": 2,
+  "exam_questions": 2,
+  "by_year": {
+   "2023": 1,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q038",
+   "2023A-AM-Q077"
+  ]
+ },
+ "v2-c1-fixed-rate-depreciation": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c1-q4",
+   "2025S-A-Q060"
+  ]
+ },
+ "v2-c1-going-concern": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c1-q1"
+  ]
+ },
+ "v2-c1-green-it-resources": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q056"
+  ]
+ },
+ "v2-c1-inventory-fifo": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q078"
+  ]
+ },
+ "v2-c1-kj-grouping": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c1-q21"
+  ]
+ },
+ "v2-c1-kj-method": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c1-q21"
+  ]
+ },
+ "v2-c1-latest-node-time": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c1-q14"
+  ]
+ },
+ "v2-c1-linear-programming": {
+  "total": 6,
+  "exam_questions": 5,
+  "by_year": {
+   "2023": 2,
+   "2024": 3
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q054",
+   "2023A-AM-Q009",
+   "2024S-A-Q056",
+   "tb-v2-c1-q13",
+   "2024A-A-Q058"
+  ]
+ },
+ "v2-c1-linear-programming-example": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2024": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024A-A-Q058"
+  ]
+ },
+ "v2-c1-maxi-min": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c1-q16"
+  ]
+ },
+ "v2-c1-oc-curve": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c1-q18"
+  ]
+ },
+ "v2-c1-oc-curve-probability": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q058",
+   "tb-v2-c1-q18"
+  ]
+ },
+ "v2-c1-operating-profit": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c1-q5"
+  ]
+ },
+ "v2-c1-operating-profit-example": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c1-q5"
+  ]
+ },
+ "v2-c1-overlapping-event-addition": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q001"
+  ]
+ },
+ "v2-c1-patent-cross-licensing": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q040"
+  ]
+ },
+ "v2-c1-payback-period": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q061"
+  ]
+ },
+ "v2-c1-permutation-counting": {
+  "total": 3,
+  "exam_questions": 3,
+  "by_year": {
+   "2023": 2,
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q051",
+   "2025A-A-Q003",
+   "2023A-AM-Q003"
+  ]
+ },
+ "v2-c1-program-backup-limits": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023A-AM-Q080"
+  ]
+ },
+ "v2-c1-propositional-logic": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c1-q9"
+  ]
+ },
+ "v2-c1-queueing-theory": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2026": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2026S-A-Q003",
+   "tb-v2-c1-q12"
+  ]
+ },
+ "v2-c1-radar-chart": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c1-q22"
+  ]
+ },
+ "v2-c1-roe": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c1-q6"
+  ]
+ },
+ "v2-c1-set-difference": {
+  "total": 2,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c1-q8",
+   "2023A-AM-Q001"
+  ]
+ },
+ "v2-c1-shrink-wrap-consent": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2025": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2025A-A-Q060"
+  ]
+ },
+ "v2-c1-site-license": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c1-q31"
+  ]
+ },
+ "v2-c1-standard-normal": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c1-q11"
+  ]
+ },
+ "v2-c1-without-replacement": {
+  "total": 3,
+  "exam_questions": 2,
+  "by_year": {
+   "2022": 1,
+   "2024": 1
+  },
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "2024S-A-Q002",
+   "tb-v2-c1-q10",
+   "2022A-AM-Q006"
+  ]
+ },
+ "v2-c1-work-sampling": {
+  "total": 1,
+  "exam_questions": 0,
+  "by_year": {},
+  "textbook_exercises": 1,
+  "other_ids": 0,
+  "sample_ids": [
+   "tb-v2-c1-q17"
+  ]
+ },
+ "video-frame-rate": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q024"
+  ]
+ },
+ "web-application-firewall": {
+  "total": 3,
+  "exam_questions": 3,
+  "by_year": {
+   "2022": 1,
+   "2025": 2
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2022A-AM-Q044",
+   "2025A-A-Q033",
+   "2025S-A-Q032"
+  ]
+ },
+ "xor-truth-table-symbol": {
+  "total": 1,
+  "exam_questions": 1,
+  "by_year": {
+   "2023": 1
+  },
+  "textbook_exercises": 0,
+  "other_ids": 0,
+  "sample_ids": [
+   "2023S-AM-Q021"
+  ]
+ }
+}

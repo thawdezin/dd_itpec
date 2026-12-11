@@ -16,7 +16,7 @@ Work plan: `ROADMAP.md`. Contracts: `docs/UI_CONTRACT.md`, `docs/CONTENT_SCHEMA.
 - Remote `apps.json` stable record ID: `dditpec` — *record does not exist yet; adding it is an unauthorized external mutation (see § Authorized external actions)*
 - Android application ID: `com.thawdezin.itpec` (discovered in `androidApp/module.yaml`)
 - Android namespace: `com.thawdezin.itpec`
-- iOS bundle ID: `com.thawdezin.itpec.DDITPEC` (discovered in `iosApp/module.xcodeproj/project.pbxproj`) — *recommend normalizing to `com.thawdezin.itpec` before first store record exists*
+- iOS bundle ID: `com.thawdezin.itpec` (in `iosApp/module.xcodeproj/project.pbxproj`) — normalized from `com.thawdezin.itpec.DDITPEC` on 2026-12-11 by owner decision; matches the Android application ID exactly. No store record exists yet.
 - Copyright/developer display name: `Thaw De Zin`
 
 ## Supported targets and versions

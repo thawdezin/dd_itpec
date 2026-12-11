@@ -1,0 +1,303 @@
+{
+ "slugs": [
+  "2022a-q019",
+  "2022a-q076",
+  "database-aggregate-ordering",
+  "database-conceptual-data-analysis",
+  "database-correlated-exists",
+  "database-count-aggregation",
+  "database-distributed-sites",
+  "database-embedded-cursor",
+  "database-equijoin",
+  "database-er-arrow-example",
+  "database-er-cardinality",
+  "database-exclusive-control",
+  "database-group-by-average",
+  "database-having-groups",
+  "database-in-subquery",
+  "database-lock-granularity",
+  "database-projection",
+  "database-redundancy",
+  "database-relational-model",
+  "database-rollback",
+  "database-schema-definition",
+  "database-search-index",
+  "database-second-normal-form",
+  "database-transitive-normalization",
+  "database-two-phase-commit",
+  "database-user-access-rights",
+  "database-warehouse-decision-support",
+  "p3-2026s-022",
+  "p3-2026s-023",
+  "p3-w2-2024a-022",
+  "phase3d-2024s-relational-table-keys",
+  "relational-foreign-key",
+  "relational-functional-dependency",
+  "relational-primary-key",
+  "sql-data-types-constraints",
+  "sql-insert-values"
+ ],
+ "per_slug": {
+  "2022a-q019": {
+   "total": 1,
+   "exam": 0,
+   "textbook": 0,
+   "by_year": {}
+  },
+  "2022a-q076": {
+   "total": 1,
+   "exam": 0,
+   "textbook": 0,
+   "by_year": {}
+  },
+  "database-aggregate-ordering": {
+   "total": 1,
+   "exam": 1,
+   "textbook": 0,
+   "by_year": {
+    "2024": 1
+   }
+  },
+  "database-conceptual-data-analysis": {
+   "total": 2,
+   "exam": 2,
+   "textbook": 0,
+   "by_year": {
+    "2024": 1,
+    "2025": 1
+   }
+  },
+  "database-correlated-exists": {
+   "total": 1,
+   "exam": 0,
+   "textbook": 1,
+   "by_year": {}
+  },
+  "database-count-aggregation": {
+   "total": 2,
+   "exam": 1,
+   "textbook": 1,
+   "by_year": {
+    "2025": 1
+   }
+  },
+  "database-distributed-sites": {
+   "total": 1,
+   "exam": 1,
+   "textbook": 0,
+   "by_year": {
+    "2025": 1
+   }
+  },
+  "database-embedded-cursor": {
+   "total": 1,
+   "exam": 0,
+   "textbook": 1,
+   "by_year": {}
+  },
+  "database-equijoin": {
+   "total": 1,
+   "exam": 0,
+   "textbook": 1,
+   "by_year": {}
+  },
+  "database-er-arrow-example": {
+   "total": 1,
+   "exam": 0,
+   "textbook": 1,
+   "by_year": {}
+  },
+  "database-er-cardinality": {
+   "total": 3,
+   "exam": 2,
+   "textbook": 1,
+   "by_year": {
+    "2024": 2
+   }
+  },
+  "database-exclusive-control": {
+   "total": 1,
+   "exam": 0,
+   "textbook": 1,
+   "by_year": {}
+  },
+  "database-group-by-average": {
+   "total": 1,
+   "exam": 1,
+   "textbook": 0,
+   "by_year": {
+    "2024": 1
+   }
+  },
+  "database-having-groups": {
+   "total": 1,
+   "exam": 0,
+   "textbook": 0,
+   "by_year": {}
+  },
+  "database-in-subquery": {
+   "total": 3,
+   "exam": 2,
+   "textbook": 1,
+   "by_year": {
+    "2024": 1,
+    "2025": 1
+   }
+  },
+  "database-lock-granularity": {
+   "total": 2,
+   "exam": 2,
+   "textbook": 0,
+   "by_year": {
+    "2024": 1,
+    "2025": 1
+   }
+  },
+  "database-projection": {
+   "total": 2,
+   "exam": 1,
+   "textbook": 1,
+   "by_year": {
+    "2024": 1
+   }
+  },
+  "database-redundancy": {
+   "total": 1,
+   "exam": 0,
+   "textbook": 1,
+   "by_year": {}
+  },
+  "database-relational-model": {
+   "total": 5,
+   "exam": 2,
+   "textbook": 1,
+   "by_year": {
+    "2024": 1,
+    "2026": 1
+   }
+  },
+  "database-rollback": {
+   "total": 3,
+   "exam": 2,
+   "textbook": 1,
+   "by_year": {
+    "2024": 2
+   }
+  },
+  "database-schema-definition": {
+   "total": 1,
+   "exam": 0,
+   "textbook": 0,
+   "by_year": {}
+  },
+  "database-search-index": {
+   "total": 2,
+   "exam": 0,
+   "textbook": 0,
+   "by_year": {}
+  },
+  "database-second-normal-form": {
+   "total": 3,
+   "exam": 1,
+   "textbook": 1,
+   "by_year": {
+    "2026": 1
+   }
+  },
+  "database-transitive-normalization": {
+   "total": 1,
+   "exam": 1,
+   "textbook": 0,
+   "by_year": {
+    "2025": 1
+   }
+  },
+  "database-two-phase-commit": {
+   "total": 1,
+   "exam": 0,
+   "textbook": 1,
+   "by_year": {}
+  },
+  "database-user-access-rights": {
+   "total": 2,
+   "exam": 2,
+   "textbook": 0,
+   "by_year": {
+    "2025": 2
+   }
+  },
+  "database-warehouse-decision-support": {
+   "total": 1,
+   "exam": 0,
+   "textbook": 0,
+   "by_year": {}
+  },
+  "p3-2026s-022": {
+   "total": 1,
+   "exam": 1,
+   "textbook": 0,
+   "by_year": {
+    "2026": 1
+   }
+  },
+  "p3-2026s-023": {
+   "total": 2,
+   "exam": 1,
+   "textbook": 0,
+   "by_year": {
+    "2026": 1
+   }
+  },
+  "p3-w2-2024a-022": {
+   "total": 1,
+   "exam": 1,
+   "textbook": 0,
+   "by_year": {
+    "2024": 1
+   }
+  },
+  "phase3d-2024s-relational-table-keys": {
+   "total": 1,
+   "exam": 1,
+   "textbook": 0,
+   "by_year": {
+    "2024": 1
+   }
+  },
+  "relational-foreign-key": {
+   "total": 2,
+   "exam": 0,
+   "textbook": 0,
+   "by_year": {}
+  },
+  "relational-functional-dependency": {
+   "total": 1,
+   "exam": 0,
+   "textbook": 0,
+   "by_year": {}
+  },
+  "relational-primary-key": {
+   "total": 2,
+   "exam": 0,
+   "textbook": 0,
+   "by_year": {}
+  },
+  "sql-data-types-constraints": {
+   "total": 1,
+   "exam": 0,
+   "textbook": 0,
+   "by_year": {}
+  },
+  "sql-insert-values": {
+   "total": 1,
+   "exam": 0,
+   "textbook": 0,
+   "by_year": {}
+  }
+ },
+ "per_year": {
+  "2024": 13,
+  "2025": 8,
+  "2026": 4
+ }
+}

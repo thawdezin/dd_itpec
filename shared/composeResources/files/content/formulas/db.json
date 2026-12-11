@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "domainId": "db",
+  "groups": [
+    {
+      "id": "db.sql",
+      "order": 1,
+      "title": { "my": "မေးမြန်းဖတ်ရှုတဲ့ စာကြောင်းများ" },
+      "entries": [
+        {
+          "id": "db.sql.select",
+          "expr": "SELECT cols FROM table WHERE cond",
+          "note": { "my": "မှတ်တမ်းကို အရင်စစ်ထုတ်ပြီးမှ အုပ်စုခွဲပါ။" },
+          "tags": ["sql", "where"]
+        },
+        {
+          "id": "db.sql.group",
+          "expr": "GROUP BY col HAVING agg > n",
+          "note": { "my": "အုပ်စုခွဲပြီးနောက် အုပ်စုကို စစ်ထုတ်ရင် HAVING ပါ။" },
+          "tags": ["sql", "having"]
+        }
+      ]
+    },
+    {
+      "id": "db.norm",
+      "order": 2,
+      "title": { "my": "ပုံမှန်ဖြစ်စေတဲ့ အဆင့်များ" },
+      "entries": [
+        {
+          "id": "db.norm.levels",
+          "expr": "1NF atomic / 2NF no partial / 3NF no transitive",
+          "note": { "my": "အစဉ်လိုက် စစ်ပါ — 1NF မပြည့်ရင် 2NF ကို မကြည့်ပါ။" },
+          "tags": ["normalization", "1nf", "2nf", "3nf"]
+        },
+        {
+          "id": "db.norm.det",
+          "expr": "X -> Y means X determines Y",
+          "note": { "my": "ဆုံးဖြတ်သူက ကီးဖြစ်ရင် BCNF ပြည့်တယ်။" },
+          "tags": ["normalization", "bcnf"]
+        }
+      ]
+    },
+    {
+      "id": "db.key",
+      "order": 3,
+      "title": { "my": "ကီးနှင့် မူတည်မှု" },
+      "entries": [
+        {
+          "id": "db.key.pk",
+          "expr": "PK = unique + not null",
+          "note": { "my": "မူလကီးက မှတ်တမ်းကို ထူးခြားစွာ ဖော်ထုတ်တယ်။" },
+          "tags": ["key", "primary-key"]
+        },
+        {
+          "id": "db.key.closure",
+          "expr": "closure = F+ until no new FD",
+          "note": { "my": "ဆင့်ပွား ထပ်ထည့်ပြီးမှ ကီးကို ဆုံးဖြတ်ပါ။" },
+          "tags": ["key", "closure"]
+        }
+      ]
+    },
+    {
+      "id": "db.txn",
+      "order": 4,
+      "title": { "my": "ငွေလွှဲ လုပ်ဆောင်ချက် စည်းမျဉ်း" },
+      "entries": [
+        {
+          "id": "db.txn.acid",
+          "expr": "ACID = A + C + I + D",
+          "note": { "my": "အားလုံးပြီးမှ ကျန်တာက အတည်တည်ငြိမ်မှု ဖြစ်တယ်။" },
+          "tags": ["acid", "transaction"]
+        },
+        {
+          "id": "db.txn.end",
+          "expr": "commit = permanent / rollback = undo",
+          "note": { "my": "အောင်မြင်ရင် အတည်ပြုသိမ်းဆည်းပြီး မှားရင် ပြန်ဖျက်ပါ။" },
+          "tags": ["commit", "rollback"]
+        }
+      ]
+    },
+    {
+      "id": "db.lock",
+      "order": 5,
+      "title": { "my": "လော့ချ အမျိုးအစားများ" },
+      "entries": [
+        {
+          "id": "db.lock.types",
+          "expr": "read = shared / write = exclusive",
+          "note": { "my": "ဖတ်ရုံဆို အတူယူနိုင်၊ ရေးမယ်ဆို တစ်ဦးတည်း။" },
+          "tags": ["locking", "shared", "exclusive"]
+        },
+        {
+          "id": "db.lock.granularity",
+          "expr": "smaller lock = more concurrency + more overhead",
+          "note": { "my": "လော့ချငယ်ရင် စောင့်မှုလျော့ပေမယ့် စီမံစရိတ်တက်တယ်။" },
+          "tags": ["locking", "granularity"]
+        }
+      ]
+    },
+    {
+      "id": "db.log",
+      "order": 6,
+      "title": { "my": "မှတ်တမ်းနှင့် ပြန်လည်ရယ်ရေး" },
+      "entries": [
+        {
+          "id": "db.log.wal",
+          "expr": "log before data = WAL",
+          "note": { "my": "ဒေတာမပြင်ခင် မှတ်တမ်းကို အရင်ရေးပါ။" },
+          "tags": ["log", "wal"]
+        },
+        {
+          "id": "db.log.recovery",
+          "expr": "uncommitted = undo / committed = redo",
+          "note": { "my": "မပြီးတာ ပြန်ဖျက်၊ အတည်ပြုပြီးသား ပြန်လုပ်။" },
+          "tags": ["log", "undo", "redo"]
+        }
+      ]
+    }
+  ]
+}

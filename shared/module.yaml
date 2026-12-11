@@ -12,11 +12,17 @@ dependencies:
   - $compose.hotReload.runtimeApi
   - $libs.androidx.lifecycle.viewmodel.compose
   - $libs.androidx.lifecycle.runtime.compose
+  - $kotlin.serialization.json
+  # Navigation — pinned. Verified against Maven Central on 2026-12-11, not guessed.
+  - com.arkivanov.decompose:decompose:3.6.2
+  - com.arkivanov.decompose:extensions-compose:3.6.2
 
 dependencies@android:
   - $compose.uiTooling
 
 settings:
+  kotlin:
+    serialization: enabled
   compose:
     enabled: true
     resources:

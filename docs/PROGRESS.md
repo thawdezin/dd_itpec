@@ -6,7 +6,7 @@ Status values: `Not started` · `Ready` (deps met, claimable) · `In progress` �
 
 Contracts are at `contractVersion: 2` (Burmese-first content). Coordination messages live in `AGENT_CHAT.md`, not here.
 
-Last updated: 2026-12-11 (plan authoring)
+Last updated: 2026-12-11 (W0-05…W0-08 skeleton landed)
 
 ---
 
@@ -14,43 +14,43 @@ Last updated: 2026-12-11 (plan authoring)
 
 | ID | Task | Owner | Status | Evidence / note |
 | --- | --- | --- | --- | --- |
-| W0-01 | Project decisions recorded | A0 | **Done** | `PROJECT.md` — D-01…D-06 + 8 open questions |
+| W0-01 | Project decisions recorded | A0 | **Done** | `PROJECT.md` — D-01…D-07 + 8 open questions |
 | W0-02 | Studio policy blocks merged | A0 | **Done** | `AGENTS.md` §9 — 5 blocks verbatim |
 | W0-03 | AI notice + security policy | A0 | **Done** | `AI_USAGE_POLICY.md`, `SECURITY.md` |
 | W0-04 | Contracts frozen | A0 | **Done** | `docs/UI_CONTRACT.md`, `docs/CONTENT_SCHEMA.md` — `contractVersion: 2` |
-| W0-05 | Toolchain spike | A0 | **Ready** | Critical path. Serialization + Decompose + resource read on both platforms |
-| W0-06 | Package restructure + DI | A0 | Not started | Blocked by W0-05 |
-| W0-07 | Navigation skeleton | A0 | Not started | Blocked by W0-06 |
-| W0-08 | Theme + font + i18n + language chooser | A0 | Not started | Blocked by W0-06 |
-| W0-09 | Tooling scripts | A0 | **Ready** | Independent of W0-05 |
+| W0-05 | Toolchain spike | A0 | **Done (build)** / **Not verified (runtime)** | Serialization + Decompose 3.6.2 + Padauk resource compile and link on all 9 targets; `./kotlin build` green. Emulator/simulator launch not yet observed — see `docs/VERIFICATION.md` |
+| W0-06 | Package restructure + DI | A0 | **Done** | `app/AppDependencies.kt`, `app/AppRoot.kt`; demo `Greeting`/`Platform`/`App.kt` deleted; `AppDependencies` built once per process in `MainActivity` and `ViewController`, never inside a composable |
+| W0-07 | Navigation skeleton | A0 | **Done** | `navigation/RootComponent.kt`, `navigation/TabsComponent.kt`, `core/ui/EdgeSwipeBack.kt`; 4 placeholder tabs; visible back in every pushed route; iOS edge swipe; Android root back → exit dialog. 7 tests in `shared/test/.../RootNavigationTest.kt` |
+| W0-08 | Theme + font + i18n + language chooser | A0 | **Done** | `ui/theme/*`, `core/i18n/Strings.kt`, `app/ui/LanguageChooser.kt`; blocking chooser writes the preference before anything renders. 5 tests in `LocalizationTest.kt` |
+| W0-09 | Tooling scripts | A0 | **Done** | `tools/validate_content.py`, `tools/scan_sensitive_output.sh`, `tools/verify.sh` — validator 29/29 self-test cases, scanner 12/12, full gate green |
 | W0-10 | Progress + verification docs | A0 | **Done** | This file + `docs/VERIFICATION.md` |
 
 ## W1 — Infrastructure + content milestone 1
 
 | ID | Task | Owner | Status | Depends |
 | --- | --- | --- | --- | --- |
-| W1-01 | `KeyValueStore` + atomic file store | A1 | Not started | W0-06 |
+| W1-01 | `KeyValueStore` + atomic file store | A1 | **Ready** | W0-06 ✅ |
 | W1-02 | `StudyStore` repository | A1 | Not started | W1-01 |
 | W1-03 | Logger + error journal core | A1 | Not started | W1-01 |
 | W1-04 | AEAD + export envelope | A1 | Not started | W1-03 |
-| W1-05 | Shared UI batch 1 | A1 | Not started | W0-08 |
-| W1-06 | Insets, system bars, dark mode | A1 | Not started | W0-08 |
+| W1-05 | Shared UI batch 1 | A1 | **Ready** | W0-08 ✅ |
+| W1-06 | Insets, system bars, dark mode | A1 | **Ready** | W0-08 ✅ |
 | W1-07 | AI notice resource + pointers | A1 | Not started | W0-03 |
-| W1-08 | Ktor client | A2 | Not started | W0-05 |
+| W1-08 | Ktor client | A2 | **Ready** | W0-05 ✅ |
 | W1-09 | `apps.json` DTO + policy | A2 | Not started | W1-08 |
 | W1-10 | Remote config repository | A2 | Not started | W1-09 |
 | W1-11 | App config wiring | A2 | Not started | W1-10 |
 | W1-C1 | `math` cards | C1 | **Ready** | W0-04, W0-09 |
 | W1-C2 | `algo` cards | C2 | **Ready** | W0-04, W0-09 |
 | W1-C3 | `arch` cards | C3 | **Ready** | W0-04, W0-09 |
-| W1-C4 | `db` cards | C4 | **Ready** | W0-04, W0-09 |
+| W1-C4 | `db` cards | C4 (CSE) | **Delivered — 1 fix requested** | `domains/db.json` 6 topics / 18 cards. A0 pilot review in `AGENT_CHAT.md` M-A0-09: register and depth accepted; `db.log.c2` is 435 chars (under the 440 band), topic titles need English glosses, `estMinutes` needs a stated rule |
 | W1-C5 | `net` cards | C5 | **Ready** | W0-04, W0-09 |
 | W1-C6 | `sec` cards | C6 | **Ready** | W0-04, W0-09 |
 | W1-C7 | `se` cards | C7 | **Ready** | W0-04, W0-09 |
 | W1-C8 | `mgmt` cards | C8 | **Ready** | W0-04, W0-09 |
 | W1-C9 | `pcode` cards | C9 | **Ready** | W0-04, W0-09 |
 | W1-C10 | `secb` cards | C10 | **Ready** | W0-04, W0-09 |
-| W1-G1 | Pilot shard review (`db`) | A0 → OWNER | **Blocked** | Needs W1-C4 delivered; gates W2-C* |
+| W1-G1 | Pilot shard review (`db`) | A0 | **Done (verdict issued)** | M-A0-09. Content fixes are the owner's; `manifest.json` gets `db` only after they land |
 
 ## W2 — Features + content milestone 2
 
@@ -135,3 +135,48 @@ EVIDENCE:
 NOT VERIFIED:
 NEXT:
 ```
+
+---
+
+TASK: W0-06 + W0-07 + W0-08
+STATUS: Done (build + tests). W0-05 runtime launch still Not verified.
+FILES:
+  shared/src/com/thawdezin/itpec/app/AppRoot.kt
+  shared/src/com/thawdezin/itpec/app/ui/LanguageChooser.kt
+  shared/src/com/thawdezin/itpec/app/ui/TabsScaffold.kt
+  shared/src/com/thawdezin/itpec/app/ui/Placeholders.kt
+  shared/src/com/thawdezin/itpec/navigation/RootComponent.kt
+  shared/src/com/thawdezin/itpec/navigation/TabsComponent.kt
+  shared/src/com/thawdezin/itpec/core/ui/EdgeSwipeBack.kt
+  shared/src/com/thawdezin/itpec/core/platform/PlatformCapabilities.kt (+2 actuals)
+  shared/src/com/thawdezin/itpec/core/i18n/Strings.kt      (4 members added)
+  androidApp/src/MainActivity.kt, iosApp/src/ViewController.kt
+  deleted: shared/src/{App,Greeting,Platform}.kt, shared/src@android/Platform.android.kt,
+           shared/src@ios/Platform.ios.kt, shared/test/**/Platform*Test.kt
+CONTRACT: UI_CONTRACT.md §4 (navigation + back), §7 (every pushed route shows back), §8.1 (blocking
+  chooser). No contract change was needed, so no CCR.
+EVIDENCE:
+  ./kotlin build -> Build successful, 9 targets (android + iosArm64 + iosSimulatorArm64, main + test)
+  ./kotlin test  -> 34 passed, 0 failed, exit 0
+  ./tools/verify.sh -> see docs/VERIFICATION.md
+NOT VERIFIED:
+  - App launch on a booted emulator/simulator (W0-05 runtime half). Compilation and linkage are
+    proven; the first frame is not.
+  - iOS edge swipe felt on a device (logic + unit-level contract proven, gesture not yet hand-tested).
+  - Rotation / process-death restore of the nav stack (deferred to W3-10).
+NEXT:
+  A1: W1-01 KeyValueStore + atomic file store (deps met). A2: W1-08 Ktor client (deps met).
+  A0: delete the `NavigationProbe` in app/ui/Placeholders.kt when the first real screen lands (W1).
+```
+
+## W0-07 decisions worth knowing
+
+- **Tab stack is not part of the back chain.** Tapping tabs calls `bringToFront`, so the root stack
+  never grows; back at the root therefore always means "leave". This is the reading of §4 that makes
+  "back at the root shows an exit confirmation" true rather than "back walks through visited tabs".
+- **Back is owned by `RootComponent`, not by the composable tree.** One `BackCallback` is registered
+  in an `init` block, so its priority cannot drift with recomposition order.
+- **`RootChild.Pending` is deliberate debt.** Every route whose feature has not shipped renders the
+  same placeholder. It is replaced route by route as W2 lands, and the branch is deleted at the end.
+- **`NavigationProbe` is temporary UI.** Two buttons on Home that push `About` and `FormulaSheet`, so
+  the back contract is testable by hand before any feature screen exists. Delete in W1.

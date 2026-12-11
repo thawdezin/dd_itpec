@@ -1,0 +1,108 @@
+<!DOCTYPE html><html lang="my" data-theme="sepia"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="itpec-google-client-id" content="959099491967-pd0q6mdvhhhf4lk3b5ni0qmkbbcs4o3s.apps.googleusercontent.com"><meta name="theme-color" content="#f8f1e6"><script>
+      // Apply device preferences before paint. No progress or source data is changed.
+      try {
+        const p=JSON.parse(localStorage.getItem('itpecTextbook:reader-preferences:v1')||'null');
+        if(p&&typeof p==='object'){
+          const root=document.documentElement;
+          if(['light','sepia','dark'].includes(p.theme))root.dataset.theme=p.theme;
+          if(Number.isFinite(p.fontSize))root.style.setProperty('--reader-font-size',Math.round(Math.max(16,Math.min(28,p.fontSize)))+'px');
+          if(Number.isFinite(p.lineHeight))root.style.setProperty('--reader-line-height',String(Math.max(1.5,Math.min(2,p.lineHeight))));
+          if(p.focus===true&&root.hasAttribute('data-reading-view'))root.setAttribute('data-focus-mode','');
+        }
+      } catch { /* The sepia defaults remain available. */ }
+    </script><title>ITPEC FE Full Course အတွက် သင်တန်းသားလက်ခံနေပါပြီ · ITPEC FE Textbook</title><meta name="description" content="Notes from Haru’s desk."><link rel="canonical" href="https://itpectextbook.com/notes/fe-full-course-enrollment/"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta name="robots" content="index,follow"><meta property="og:title" content="ITPEC FE Full Course အတွက် သင်တန်းသားလက်ခံနေပါပြီ · ITPEC FE Textbook"><meta property="og:description" content="Notes from Haru’s desk."><meta property="og:type" content="website"><meta property="og:url" content="https://itpectextbook.com/notes/fe-full-course-enrollment/"><link rel="stylesheet" href="/_astro/SiteLayout.AIvBUKa6.css"><link rel="stylesheet" href="/_astro/_slug_.DkaY9i0N.css"><link rel="stylesheet" href="/_astro/courses.IuZRTGxn.css"></head><body><a lang="en" class="skip-link" href="#main">Skip to content</a><header lang="en" class="site-header"><a class="wordmark" href="/" aria-label="ITPEC FE Textbook home"><svg class="book-logo" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 5c-3-2-6-2-10-1v15c4-1 7-1 10 1 3-2 6-2 10-1V4c-4-1-7-1-10 1Zm0 0v15"></path></svg><span>ITPEC <strong>Textbook</strong></span></a><nav class="site-navigation" aria-label="Main navigation"><a href="/">Library</a><a href="/#chapters">Chapters</a><a href="/practice/">Practice</a><a href="/video/">Videos</a><a href="/feedback/">Feedback</a><a href="/courses/">Courses</a><a href="/my-courses/">Study</a><a href="/notes/" aria-current="location">Notes</a></nav><div class="header-actions"><div class="reading-controls" aria-label="Reading controls"><button class="icon-control theme-toggle" type="button" data-cycle-theme aria-label="Change reading theme" title="Change reading theme"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20.8 13A9 9 0 0 1 11 3.2 9 9 0 1 0 20.8 13Z"></path></svg></button><details class="reading-settings" data-reading-settings><summary class="icon-control" aria-label="Reading settings" title="Reading settings"><span aria-hidden="true">Aa</span></summary><div class="settings-panel"><div class="settings-heading"><strong>Reading settings</strong><button type="button" class="icon-control" data-close-settings aria-label="Close reading settings">×</button></div><label for="reading-font-size">Text size <output id="font-size-value" for="reading-font-size">20 px</output></label><div class="range-row"><button type="button" class="icon-control" data-font-step="-1" aria-label="Decrease text size">A<span class="sr-only">−</span></button><input id="reading-font-size" type="range" min="16" max="28" step="1" value="20"><button type="button" class="icon-control large-a" data-font-step="1" aria-label="Increase text size">A<span class="sr-only">+</span></button></div><label for="reading-line-height">Line spacing <output id="line-height-value" for="reading-line-height">1.75</output></label><div class="range-row"><span aria-hidden="true">≡</span><input id="reading-line-height" type="range" min="1.5" max="2" step="0.05" value="1.75"><span aria-hidden="true">☰</span></div><fieldset class="theme-options"><legend>Theme</legend><div><button type="button" data-theme-option="light" aria-pressed="false"><span class="theme-swatch light-swatch" aria-hidden="true"></span>Light</button><button type="button" data-theme-option="sepia" aria-pressed="true"><span class="theme-swatch sepia-swatch" aria-hidden="true"></span>Sepia</button><button type="button" data-theme-option="dark" aria-pressed="false"><span class="theme-swatch dark-swatch" aria-hidden="true"></span>Dark</button></div></fieldset><p class="settings-note" role="status" data-preference-status>Guest settings stay on this device. Sign in to sync reader settings.</p></div></details></div><style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(function(){let e=async e=>{await(await e())()};(self.Astro||(self.Astro={})).load=e,window.dispatchEvent(new Event(`astro:load`))})();</script><script>(function(){function e(t){"@babel/helpers - typeof";return e=typeof Symbol==`function`&&typeof Symbol.iterator==`symbol`?function(e){return typeof e}:function(e){return e&&typeof Symbol==`function`&&e.constructor===Symbol&&e!==Symbol.prototype?`symbol`:typeof e},e(t)}function t(t,n){if(e(t)!=`object`||!t)return t;var r=t[Symbol.toPrimitive];if(r!==void 0){var i=r.call(t,n||`default`);if(e(i)!=`object`)return i;throw TypeError(`@@toPrimitive must return a primitive value.`)}return(n===`string`?String:Number)(t)}function n(n){var r=t(n,`string`);return e(r)==`symbol`?r:r+``}function r(e,t,r){return(t=n(t))in e?Object.defineProperty(e,t,{value:r,enumerable:!0,configurable:!0,writable:!0}):e[t]=r,e}let i=/* @__PURE__ */ new Set([`__proto__`,`constructor`,`prototype`]);{let e={0:e=>a(e),1:e=>n(e),2:e=>new RegExp(e),3:e=>new Date(e),4:e=>new Map(n(e)),5:e=>new Set(n(e)),6:e=>BigInt(e),7:e=>new URL(e),8:e=>new Uint8Array(e),9:e=>new Uint16Array(e),10:e=>new Uint32Array(e),11:e=>1/0*e},t=t=>{let[n,r]=t;return n in e?e[n](r):void 0},n=e=>e.map(t),a=e=>typeof e!=`object`||!e?e:Object.fromEntries(Object.entries(e).map(([e,n])=>[e,t(n)]));class o extends HTMLElement{constructor(...e){super(...e),r(this,`Component`,void 0),r(this,`hydrator`,void 0),r(this,`hydrate`,async()=>{var e;if(!this.hydrator||!this.isConnected)return;let t=(e=this.parentElement)==null?void 0:e.closest(`astro-island[ssr]`);if(t){t.addEventListener(`astro:hydrate`,this.hydrate,{once:!0});return}let n=this.querySelectorAll(`astro-slot`),r={},i=this.querySelectorAll(`template[data-astro-template]`);for(let e of i){let t=e.closest(this.tagName);t!=null&&t.isSameNode(this)&&(r[e.getAttribute(`data-astro-template`)||`default`]=e.innerHTML,e.remove())}for(let e of n){let t=e.closest(this.tagName);t!=null&&t.isSameNode(this)&&(r[e.getAttribute(`name`)||`default`]=e.innerHTML)}let o;try{o=this.hasAttribute(`props`)?a(JSON.parse(this.getAttribute(`props`))):{}}catch(e){let t=this.getAttribute(`component-url`)||`<unknown>`,n=this.getAttribute(`component-export`);throw n&&(t+=` (export ${n})`),console.error(`[hydrate] Error parsing props for component ${t}`,this.getAttribute(`props`),e),e}await this.hydrator(this)(this.Component,o,r,{client:this.getAttribute(`client`)}),this.removeAttribute(`ssr`),this.dispatchEvent(new CustomEvent(`astro:hydrate`))}),r(this,`unmount`,()=>{this.isConnected||this.dispatchEvent(new CustomEvent(`astro:unmount`))})}disconnectedCallback(){document.removeEventListener(`astro:after-swap`,this.unmount),document.addEventListener(`astro:after-swap`,this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute(`await-children`)||document.readyState===`interactive`||document.readyState===`complete`)this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener(`DOMContentLoaded`,e),t.disconnect(),this.childrenConnectedCallback()},t=new MutationObserver(()=>{var t;((t=this.lastChild)==null?void 0:t.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue===`astro:end`&&(this.lastChild.remove(),e())});t.observe(this,{childList:!0}),document.addEventListener(`DOMContentLoaded`,e)}}async childrenConnectedCallback(){let e=this.getAttribute(`before-hydration-url`);e&&await import(e),this.start()}getRetryImportUrl(e){let t=new URL(e,document.baseURI);return t.searchParams.set(`astro-retry`,Date.now().toString()),t.toString()}async importWithRetry(e){try{return await import(e)}catch(t){return await new Promise(e=>setTimeout(e,1e3)),import(this.getRetryImportUrl(e))}}handleHydrationError(e){let t=this.getAttribute(`component-url`),n=new CustomEvent(`astro:hydration-error`,{cancelable:!0,bubbles:!0,composed:!0,detail:{error:e,componentUrl:t}});this.dispatchEvent(n)&&console.error(`[astro-island] Error hydrating ${t}`,e)}async start(){let e=JSON.parse(this.getAttribute(`opts`)),t=this.getAttribute(`client`);if(Astro[t]===void 0)window.addEventListener(`astro:${t}`,()=>this.start(),{once:!0});else try{await Astro[t](async()=>{let e=this.getAttribute(`renderer-url`);try{let[t,{default:n}]=await Promise.all([this.importWithRetry(this.getAttribute(`component-url`)),e?this.importWithRetry(e):Promise.resolve({default:()=>()=>{}})]),r=this.getAttribute(`component-export`)||`default`;if(r.includes(`.`)){this.Component=t;for(let e of r.split(`.`)){if(i.has(e)||!this.Component||typeof this.Component!=`object`&&typeof this.Component!=`function`||!Object.hasOwn(this.Component,e))throw Error(`Invalid component export path: ${r}`);this.Component=this.Component[e]}}else{if(i.has(r))throw Error(`Invalid component export path: ${r}`);this.Component=t[r]}return this.hydrator=n,this.hydrate}catch(e){return this.handleHydrationError(e),()=>{}}},e,this)}catch(e){this.handleHydrationError(e)}}attributeChangedCallback(){this.hydrate()}}r(o,`observedAttributes`,[`props`]),customElements.get(`astro-island`)||customElements.define(`astro-island`,o)}})();</script><astro-island uid="Z1WhKaL" prefix="r1" component-url="/_astro/AccountControls.DacMhJXd.js" component-export="default" renderer-url="/_astro/client.mserVdRu.js" props="{&quot;compact&quot;:[0,true]}" ssr client="load" opts="{&quot;name&quot;:&quot;AccountControls&quot;,&quot;value&quot;:true}" await-children><div class="student-account"><button class="account-avatar" type="button" aria-label="Open account options" aria-haspopup="dialog" aria-expanded="false" aria-controls="_r1R_0_-panel"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 22v-3a8 8 0 0 1 16 0v3"></path></svg></button><dialog class="account-invitation" aria-labelledby="_r1R_0_-invitation-title"><button type="button" class="account-close" aria-label="Close sign-in popup">×</button><h2 id="_r1R_0_-invitation-title" lang="my">ကိုယ်ပိုင်အကောင့်နဲ့<br/> <!-- -->ဒေတာတွေကို Save ပါ</h2><p lang="my">Google Acc နဲ့ Sign in ဝင်လိုက်တာနှင့်<br/>ကိုယ်စာလုပ်ထားတဲ့ Progress တွေ Bookmarks တွေ<br/>Saved ထားတဲ့ Old Questions တွေကို<br/>ကိုယ့် ဖုန်း ၊ tablet ၊ PC မှာ<br/>အချိန်မရွေးပြန်ကြည့်လို့ရပါတယ်</p><button type="button" class="button button-primary">Sign in With Google</button><button type="button" class="text-button">Continue as guest</button><p role="status"></p></dialog></div><!--astro:end--></astro-island></div></header><div class="app-layout without-companion catalog-layout"><main id="main" tabindex="-1"><div class="notes-article-page announcement-article"><nav class="notes-back" aria-label="Notes navigation"><a href="/notes/">← Back to Notes</a></nav><article class="notes-article" data-editorial="true" aria-labelledby="note-heading"><header class="notes-article-heading"><span class="notes-article-category">Announcements</span><h1 id="note-heading">ITPEC FE Full Course အတွက် သင်တန်းသားလက်ခံနေပါပြီ</h1><div class="notes-article-byline"><span>Haru</span><span aria-hidden="true">·</span><time datetime="2026-11-04">November 4, 2026</time></div></header><div class="notes-prose course-page" lang="my" data-note-body><div class="note-section note-section--introduction" data-note-treatment="introduction"><div class="note-stanza" data-note-stanza="0"><p>ITPEC အခုမှ စလေ့လာချင်တယ်
+IP / IT လည်းမသိသေးဘူးဆိုတဲ့သူတွေအတွင်
+အခြေခံက ZERO ကနေ စတင်သင်ကြားပေးမဲ့</p>
+
+<p>ITPEC FE Full Course အတွက်
+သင်တန်းသားလက်ခံနေပါပြီခင်ဗျာ</p>
+
+</div></div><section class="course-section course-approach" aria-labelledby="note-course-heading-0"><h2 id="note-course-heading-0">🧑🏻‍🏫သင်ကြားမည့်ပုံစံ</h2><div class="course-section-body"><div class="note-stanza" data-note-stanza="1">
+
+<p class="note-literal-rule">----------------------------</p>
+
+<p>Telegram Video Class ဖြစ်ပါတယ်</p>
+
+<p>ဒါကြောင့်မို့ တစ်နေ့တာ
+ကိုယ်အားလပ်တဲ့အချိန်မှာ
+လေ့လာလို့ရပါတယ်</p>
+
+<p>မရှင်းတာရှိရင် မေးချင်တာရှိရင်
+ညဘက်တွေမှာ စာပြန်ရှင်းပြပေးပါတယ်</p>
+
+<p>လိုအပ်ရင် Zoom နဲ့ပါသင်ပေးပါတယ်</p>
+
+<p>လုံးဝ အခြေခံကျကျ သင်ပေးထားတမို့
+နှစ်ခါပြန်ရှင်းပေးရတာမျိုး
+အခုထိ မရှိသေးပါဘူးခင်ဗျာ</p>
+
+</div></div></section><section class="course-section course-approach" aria-labelledby="note-course-heading-1"><h2 id="note-course-heading-1">🧑🏻‍🏫 လုံးဝ အခြေခံကနေစပြီး
+သင်‌ပေးတာဖြစ်ပါတယ်</h2><div class="course-section-body"><div class="note-stanza" data-note-stanza="2">
+
+<p class="note-literal-rule">------------------------</p>
+
+<p>ဒါကြောင့် အိုင်တီကို ခုမစသင်မယ်/
+IP သိလဲ မသိဘူး တက်လည်းမတက်ဖူးဘူး
+ဆိုလဲ FE ကို တက်လို့ရပါတယ်</p>
+
+<p>အင်တာနက်လောက်သုံးတတ်တယ်ဆိုရင်ကို
+ပြေပါတယ်</p>
+
+<p>လုံးဝ အခြေခံ သုညက စပြီး
+မကျော်မခွဘဲ အကုန်သင်ပေးတာမို့
+စိတ်ပူစရာမလိုပါဘူး</p>
+
+</div></div></section><section class="course-section course-approach" aria-labelledby="note-course-heading-2"><h2 id="note-course-heading-2">🧑🏻‍🏫 သင်တန်းကာလ</h2><div class="course-section-body"><div class="note-stanza" data-note-stanza="3">
+
+<p class="note-literal-rule">--------------------</p>
+
+<p>study guide line ချပေးထားမှာ
+ဖြစ်ပါတယ်</p>
+
+<p>တစ်ပတ် ၅ရက်
+တစ်ရက် ၃နာရီကြာ
+အချိန်ပေး လေ့လာပေးရပါမယ်</p>
+
+<p>အကယ်၍ကိုယ်က
+IP လေ့လာထားပြီးပြီ (သို့)
+အ‌ ‌ေခြခံရှိတယ်ဆိုရင်တော့
+၆လကနေ၈လထိကြာနိုင်ပြီး</p>
+
+<p>လုံးဝ အခြေခံကနေ
+စပြီးသင်မယ်ဆိုရင်တော့
+၈လကနေ ၁၀လ ထိကြာနိုင်ပါတယ်</p>
+
+<p>2027 April အတွက်အပ်ချင်တာဆိုရင်
+DM မှာ သီးသန့်လာမေးလို့ရပါတယ်</p>
+
+</div></div></section><section class="course-section course-approach" aria-labelledby="note-course-heading-3"><h2 id="note-course-heading-3">သင်ရိုးကတော့</h2><div class="course-section-body"><div class="note-stanza" data-note-stanza="4">
+
+<p class="note-literal-rule">----------------</p>
+
+<ul class="note-literal-list"><li>- Vol 1 Vol 2 နှစ်အုပ်ရဲ့ အခန်း၁၄ခန်း</li>
+<li>- Subject B Course နှင့်</li>
+<li>- Subject A မေးခွန်းဟောင်းတွေကို</li></ul>
+
+<p>လေ့လာရမှာဖြစ်ပါတယ်</p>
+
+<p>အပြီးအစီးအကုန်ပါပြီးတာဖြစ်လို့
+တခြားအတန်းတွေ ထပ်အပ်စရာမလိုပါဘူး</p>
+
+</div></div></section><section class="course-section course-approach" aria-labelledby="note-course-heading-4"><h2 id="note-course-heading-4">သင်တန်းကြေး</h2><div class="course-section-body"><div class="note-stanza" data-note-stanza="5">
+
+<p class="note-literal-rule">---------------</p>
+
+</div><div class="note-stanza note-stanza--price" data-note-stanza="6"><p>9 သိန်းဖြစ်ပါတယ်</p>
+
+</div><div class="note-stanza" data-note-stanza="7"><p>ခွဲသွင်းချင်တယ်ဆိုရင်</p>
+
+</div><div class="note-stanza note-stanza--price" data-note-stanza="8"><p>3သိန်း +3သိန်း+ 3သိန်း</p>
+
+</div><div class="note-stanza" data-note-stanza="9"><p>၃ခါ ခွဲသွင်းလို့ရပါတယ်</p>
+
+<p>အပ်ချင်တယ်ဆိုတော့
+ကျနော့် telegram
+<a href="https://t.me/haru99998">https://t.me/haru99998</a> မှာ
+လာအပ်လို့ရပါတယ်</p>
+</div></div></section></div><div class="notes-enrollment-action course-approach course-page"><a class="button button-primary" href="https://t.me/haru99998" target="_blank" rel="noopener" lang="my">Telegram မှာ သင်တန်းအပ်ရန်</a></div></article><section class="notes-feedback" aria-label="သင်တန်းသားတွေရဲ့ စကားသံများ" lang="my"><div class="notes-feedback-photos"><div class="notes-feedback-paper"><button type="button" class="notes-feedback-photo" data-feedback-photo aria-haspopup="dialog" aria-controls="notes-feedback-viewer" aria-label="သင်တန်းသားတွေရဲ့ စကားသံများ"><img src="/notes-assets/fe-fullcourse-feedback/Pasted%202026-11-04%20at%207.28.38%20PM.png" width="952" height="586" loading="lazy" decoding="async" alt="သင်တန်းသားတွေရဲ့ စကားသံများ"></button></div><div class="notes-feedback-paper"><button type="button" class="notes-feedback-photo" data-feedback-photo aria-haspopup="dialog" aria-controls="notes-feedback-viewer" aria-label="သင်တန်းသားတွေရဲ့ စကားသံများ"><img src="/notes-assets/fe-fullcourse-feedback/Pasted%202026-11-04%20at%207.29.41%20PM.png" width="974" height="382" loading="lazy" decoding="async" alt="သင်တန်းသားတွေရဲ့ စကားသံများ"></button></div><div class="notes-feedback-paper"><button type="button" class="notes-feedback-photo" data-feedback-photo aria-haspopup="dialog" aria-controls="notes-feedback-viewer" aria-label="သင်တန်းသားတွေရဲ့ စကားသံများ"><img src="/notes-assets/fe-fullcourse-feedback/Pasted%202026-11-04%20at%207.30.08%20PM.png" width="952" height="210" loading="lazy" decoding="async" alt="သင်တန်းသားတွေရဲ့ စကားသံများ"></button></div><div class="notes-feedback-paper"><button type="button" class="notes-feedback-photo" data-feedback-photo aria-haspopup="dialog" aria-controls="notes-feedback-viewer" aria-label="သင်တန်းသားတွေရဲ့ စကားသံများ"><img src="/notes-assets/fe-fullcourse-feedback/Pasted%202026-11-04%20at%207.30.17%20PM.png" width="946" height="308" loading="lazy" decoding="async" alt="သင်တန်းသားတွေရဲ့ စကားသံများ"></button></div><div class="notes-feedback-paper"><button type="button" class="notes-feedback-photo" data-feedback-photo aria-haspopup="dialog" aria-controls="notes-feedback-viewer" aria-label="သင်တန်းသားတွေရဲ့ စကားသံများ"><img src="/notes-assets/fe-fullcourse-feedback/Pasted%202026-11-04%20at%207.30.50%20PM.png" width="946" height="308" loading="lazy" decoding="async" alt="သင်တန်းသားတွေရဲ့ စကားသံများ"></button></div><div class="notes-feedback-paper"><button type="button" class="notes-feedback-photo" data-feedback-photo aria-haspopup="dialog" aria-controls="notes-feedback-viewer" aria-label="သင်တန်းသားတွေရဲ့ စကားသံများ"><img src="/notes-assets/fe-fullcourse-feedback/telegram-cloud-photo-size-5-6071312821728775418-y.jpg" width="1269" height="995" loading="lazy" decoding="async" alt="သင်တန်းသားတွေရဲ့ စကားသံများ"></button></div><div class="notes-feedback-paper"><button type="button" class="notes-feedback-photo" data-feedback-photo aria-haspopup="dialog" aria-controls="notes-feedback-viewer" aria-label="သင်တန်းသားတွေရဲ့ စကားသံများ"><img src="/notes-assets/fe-fullcourse-feedback/telegram-cloud-photo-size-5-6294220932901442866-y.jpg" width="972" height="510" loading="lazy" decoding="async" alt="သင်တန်းသားတွေရဲ့ စကားသံများ"></button></div></div><dialog id="notes-feedback-viewer" class="notes-feedback-viewer" data-feedback-lightbox aria-labelledby="notes-feedback-viewer-heading"><div class="notes-feedback-viewer-heading"><h2 id="notes-feedback-viewer-heading">သင်တန်းသားတွေရဲ့ စကားသံများ</h2><button type="button" class="icon-control" data-feedback-close aria-label="Close photo" autofocus>×</button></div><img data-feedback-image alt="သင်တန်းသားတွေရဲ့ စကားသံများ"></dialog></section><script type="module" src="/_astro/ArticleFeedbackGallery.astro_astro_type_script_index_0_lang.Dja2l2l0.js"></script><div class="notes-feedback-link"><a class="button button-secondary" href="/feedback/" lang="my">သင်တန်းသားတွေရဲ့ စကားသံများ</a></div><nav class="notes-back notes-back-bottom" aria-label="After the article"><a href="/notes/">← Back to Notes</a></nav></div></main></div><footer lang="en" class="site-footer"><span>ITPEC FE Textbook</span><nav aria-label="Learning resources"><a href="/video/dsa/">Learn with Haru</a><a href="/progress/#about-progress">Your reading &amp; progress</a></nav></footer><dialog class="figure-lightbox" data-figure-lightbox aria-labelledby="figure-lightbox-title"><div class="lightbox-heading"><h2 id="figure-lightbox-title">Figure</h2><button type="button" class="icon-control" data-lightbox-close aria-label="Close figure">×</button></div><div class="figure-lightbox-scroll" tabindex="0" role="region" aria-label="Enlarged figure; scroll to explore"><img data-lightbox-image alt=""></div><p class="lightbox-caption" data-lightbox-caption></p><div class="lightbox-actions"><button type="button" class="button button-secondary" data-lightbox-previous aria-label="Previous figure">←</button><span data-lightbox-position></span><button type="button" class="button button-secondary" data-lightbox-next aria-label="Next figure">→</button><button type="button" class="button button-secondary" data-lightbox-size aria-pressed="false">Actual size</button><a class="button button-primary" data-lightbox-original target="_blank" rel="noopener">Open original ↗</a></div></dialog><script type="module" src="/_astro/SiteLayout.astro_astro_type_script_index_0_lang.CEPRm-Ni.js"></script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"68d816fb2f1144828281bbc9d258ba27","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body></html>

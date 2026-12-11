@@ -1,0 +1,2682 @@
+{
+ "page_counts_by_kind": {
+  "course": 4,
+  "exam_paper": 14,
+  "note": 4,
+  "other": 5,
+  "practice_chapter": 194,
+  "practice_concept_index": 15,
+  "practice_item": 1571,
+  "public_chapter": 22,
+  "textbook_section": 227,
+  "video": 3,
+  "volume_chapter": 30
+ },
+ "total_pages_crawled": 2089,
+ "crawl_errors": [],
+ "exam_papers": [
+  {
+   "path": "/practice/exams/",
+   "title": "Examinations · ITPEC FE Textbook",
+   "questions": 60
+  },
+  {
+   "path": "/practice/exams/2022-autumn-subject-a/",
+   "title": "2022 Autumn Subject A · ITPEC FE Textbook",
+   "questions": 80
+  },
+  {
+   "path": "/practice/exams/2023-autumn-subject-a/",
+   "title": "2023 Autumn Subject A · ITPEC FE Textbook",
+   "questions": 80
+  },
+  {
+   "path": "/practice/exams/2023-spring-subject-a/",
+   "title": "2023 Spring Subject A · ITPEC FE Textbook",
+   "questions": 80
+  },
+  {
+   "path": "/practice/exams/2024-autumn-subject-a/",
+   "title": "2024 Autumn Subject A · ITPEC FE Textbook",
+   "questions": 60
+  },
+  {
+   "path": "/practice/exams/2024-autumn-subject-b/",
+   "title": "2024 Autumn Subject B · ITPEC FE Textbook",
+   "questions": 20
+  },
+  {
+   "path": "/practice/exams/2024-spring-subject-a/",
+   "title": "2024 Spring Subject A · ITPEC FE Textbook",
+   "questions": 60
+  },
+  {
+   "path": "/practice/exams/2024-spring-subject-b/",
+   "title": "2024 Spring Subject B · ITPEC FE Textbook",
+   "questions": 20
+  },
+  {
+   "path": "/practice/exams/2025-autumn-subject-a/",
+   "title": "2025 Autumn Subject A · ITPEC FE Textbook",
+   "questions": 60
+  },
+  {
+   "path": "/practice/exams/2025-autumn-subject-b/",
+   "title": "2025 Autumn Subject B · ITPEC FE Textbook",
+   "questions": 20
+  },
+  {
+   "path": "/practice/exams/2025-spring-subject-a/",
+   "title": "2025 Spring Subject A · ITPEC FE Textbook",
+   "questions": 60
+  },
+  {
+   "path": "/practice/exams/2025-spring-subject-b/",
+   "title": "2025 Spring Subject B · ITPEC FE Textbook",
+   "questions": 20
+  },
+  {
+   "path": "/practice/exams/2026-spring-subject-a/",
+   "title": "2026 Spring Subject A · ITPEC FE Textbook",
+   "questions": 60
+  },
+  {
+   "path": "/practice/exams/2026-spring-subject-b/",
+   "title": "2026 Spring Subject B · ITPEC FE Textbook",
+   "questions": 20
+  }
+ ],
+ "practice_concept_indexes": [
+  {
+   "path": "/practice/concepts/",
+   "title": "By Concept · ITPEC FE Textbook",
+   "sections": []
+  },
+  {
+   "path": "/practice/concepts/fe-v1-ch01/",
+   "title": "Hardware · By Concept · ITPEC FE Textbook",
+   "sections": []
+  },
+  {
+   "path": "/practice/concepts/fe-v1-ch02/",
+   "title": "Information Processing System · By Concept · ITPEC FE Textbook",
+   "sections": []
+  },
+  {
+   "path": "/practice/concepts/fe-v1-ch03/",
+   "title": "Software · By Concept · ITPEC FE Textbook",
+   "sections": []
+  },
+  {
+   "path": "/practice/concepts/fe-v1-ch04/",
+   "title": "Database · By Concept · ITPEC FE Textbook",
+   "sections": []
+  },
+  {
+   "path": "/practice/concepts/fe-v1-ch05/",
+   "title": "Network · By Concept · ITPEC FE Textbook",
+   "sections": []
+  },
+  {
+   "path": "/practice/concepts/fe-v1-ch06/",
+   "title": "Security · By Concept · ITPEC FE Textbook",
+   "sections": []
+  },
+  {
+   "path": "/practice/concepts/fe-v1-ch07/",
+   "title": "Data Structure and Algorithm · By Concept · ITPEC FE Textbook",
+   "sections": []
+  },
+  {
+   "path": "/practice/concepts/fe-v2-ch01/",
+   "title": "Corporate and Legal Affairs · By Concept · ITPEC FE Textbook",
+   "sections": []
+  },
+  {
+   "path": "/practice/concepts/fe-v2-ch02/",
+   "title": "Business Strategy · By Concept · ITPEC FE Textbook",
+   "sections": []
+  },
+  {
+   "path": "/practice/concepts/fe-v2-ch03/",
+   "title": "Information Systems Strategy · By Concept · ITPEC FE Textbook",
+   "sections": []
+  },
+  {
+   "path": "/practice/concepts/fe-v2-ch04/",
+   "title": "Development Technology · By Concept · ITPEC FE Textbook",
+   "sections": []
+  },
+  {
+   "path": "/practice/concepts/fe-v2-ch05/",
+   "title": "Project Management · By Concept · ITPEC FE Textbook",
+   "sections": []
+  },
+  {
+   "path": "/practice/concepts/fe-v2-ch06/",
+   "title": "Service Management · By Concept · ITPEC FE Textbook",
+   "sections": []
+  },
+  {
+   "path": "/practice/concepts/fe-v2-ch07/",
+   "title": "System Audit and Internal Control · By Concept · ITPEC FE Textbook",
+   "sections": []
+  }
+ ],
+ "practice_item_count": 539,
+ "practice_items": [
+  {
+   "slug": "2022a-q001",
+   "title": "Bitwise OR and least significant bit practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q002",
+   "title": "Loss of significance in floating-point subtraction practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q005",
+   "title": "Hamming distance practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q009",
+   "title": "Hash table search practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q010",
+   "title": "Ajax asynchronous web interfaces practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q014",
+   "title": "Mask ROM practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q015",
+   "title": "System throughput and CPU utilization practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q016",
+   "title": "Availability of parallel redundant devices practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q019",
+   "title": "JDBC database access practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q020",
+   "title": "Half-adder truth table and logic circuits practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q022",
+   "title": "SRAM flip-flop memory cells practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q023",
+   "title": "Weighted check-digit calculation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q030",
+   "title": "Ethernet and IP packet addressing practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q034",
+   "title": "Global and private IPv4 addresses practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q035",
+   "title": "Information integrity and website defacement practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q036",
+   "title": "Symmetric encryption with AES practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q038",
+   "title": "PDCA security risk management practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q040",
+   "title": "Spoofing practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q042",
+   "title": "Biometric false acceptance and rejection practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q058",
+   "title": "Business impact analysis and allowable downtime practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q059",
+   "title": "Audit-report factual confirmation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q066",
+   "title": "Ansoff market penetration practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q067",
+   "title": "PEST external-environment analysis practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q071",
+   "title": "Kanban and just-in-time production practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q075",
+   "title": "Matrix organization practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q076",
+   "title": "Data mining practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q077",
+   "title": "Z charts practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q078",
+   "title": "Straight-line depreciation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q079",
+   "title": "Expected profit with disposal losses practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "2022a-q080",
+   "title": "TRIPS protection of software practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "addressing-modes",
+   "title": "Instruction addressing modes practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "affiliate-result-reward-advertising",
+   "title": "Affiliate advertising practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "air-conditioner-feedback-diagram",
+   "title": "Air-conditioner feedback diagram practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "arithmetic-circuits",
+   "title": "Half and full adders practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "audit-acquirer-design-review",
+   "title": "Joint review of system design practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "audit-classification",
+   "title": "Audit classification practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "bit-masks",
+   "title": "Bit masks practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "bluetooth-interface",
+   "title": "Bluetooth interfaces practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "bnf-grammar-derivation",
+   "title": "Original BNF rules and derivation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "boolean-algebra-laws",
+   "title": "Original logical operation laws practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "bus-transfer",
+   "title": "Bus transfer rate practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "business-benchmarking",
+   "title": "Comparing with advanced businesses practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "business-e-marketplace",
+   "title": "Online marketplace participants practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "business-erp-integrated-resources",
+   "title": "ERP and company-wide resources practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "business-improvement-scoring-model",
+   "title": "Business-improvement scoring model practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "business-process-innovation",
+   "title": "Innovation of business processes practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "business-process-outsourcing",
+   "title": "Business process outsourcing practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "business-relationship-marketing",
+   "title": "Long-term customer relationships practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "business-rfid-contactless-reading",
+   "title": "RFID through packaging practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "business-sensor-data-collection",
+   "title": "Sensors acquire measured data practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "cache-memory",
+   "title": "Cache memory practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "cache-weighted-access-example",
+   "title": "Original weighted cache access-time example practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "cache-write-back",
+   "title": "Write-back cache update timing practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "cache-write-policies",
+   "title": "Cache write policies practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "cell-production-all-processes",
+   "title": "Cell production practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "cloud-paas-platform",
+   "title": "Platform as a service practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "cloud-saas-application",
+   "title": "Software as a service practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "cold-standby-recovery",
+   "title": "Cold standby activation after failure practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "combination-counting",
+   "title": "Original combinations and factorials practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "computer-aided-design",
+   "title": "Computer aided design practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "computer-assisted-audit",
+   "title": "Computer assisted audit techniques practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "computerization-initiative-overall-image",
+   "title": "Computerization initiative overall image practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "computerization-investment-estimate",
+   "title": "Computerization investment-effect estimate practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "computerization-return-on-investment",
+   "title": "Return on investment practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "computerization-saas",
+   "title": "SaaS functions via the Internet practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "configuration-item-identification",
+   "title": "Configuration item identification practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "core-competence-resources",
+   "title": "Core competence practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "corporate-governance-monitoring",
+   "title": "Corporate governance and management monitoring practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "cpu-clock",
+   "title": "CPU clock timing practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "cpu-internal-interrupt",
+   "title": "Internal interrupt caused by the executing process practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "cpu-registers",
+   "title": "CPU registers practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "critical-success-factor-objectives",
+   "title": "Critical success factor practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "crm-customer-retention",
+   "title": "Customer relationship management practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "daisy-chain",
+   "title": "Daisy-chain connections practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "data-representation",
+   "title": "Bits and distinct values practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-aggregate-ordering",
+   "title": "Ordering grouped SQL results practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-conceptual-data-analysis",
+   "title": "Conceptual database design and E-R models practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-correlated-exists",
+   "title": "Original correlated EXISTS definition practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-count-aggregation",
+   "title": "COUNT and aggregate functions: original table continuation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-distributed-sites",
+   "title": "Distributed database locations practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-embedded-cursor",
+   "title": "DECLARE CURSOR in the original cursor list practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-equijoin",
+   "title": "Equijoin conditions in WHERE practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-er-arrow-example",
+   "title": "Original one-to-many E-R example practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-er-cardinality",
+   "title": "E-R arrowhead multiplicity practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-exclusive-control",
+   "title": "Exclusive control preserves data integrity practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-group-by-average",
+   "title": "Grouping rows and averaging scores practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-having-groups",
+   "title": "Filtering aggregate groups with HAVING practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-in-subquery",
+   "title": "Original independent IN subquery practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-lock-granularity",
+   "title": "Database locking: deadlock and granularity practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-projection",
+   "title": "Original relational-operation definitions practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-redundancy",
+   "title": "Database duplication and integrity practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-relational-model",
+   "title": "Relational tables and attributes practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-rollback",
+   "title": "Original rollback and rollforward definitions practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-schema-definition",
+   "title": "Database schema definition practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-search-index",
+   "title": "Index for improving database search access practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-second-normal-form",
+   "title": "Original normalization procedure practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-transitive-normalization",
+   "title": "Transitive functional dependencies practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-two-phase-commit",
+   "title": "Original two-phase commitment: start and next-page continuation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-user-access-rights",
+   "title": "Database confidentiality and per-user access rights practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "database-warehouse-decision-support",
+   "title": "Data analysis for business decisions practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "declining-metered-rate",
+   "title": "Declining metered-rate billing practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "defragmentation",
+   "title": "Disk defragmentation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-acquirer-acceptance",
+   "title": "Acceptance against user requirements practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-adaptive-maintenance",
+   "title": "Adaptive maintenance practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-boundary-value-analysis",
+   "title": "Boundary-value analysis practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-boundary-value-example",
+   "title": "Boundary-value test example practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-branch-coverage",
+   "title": "Decision condition coverage practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-class-inheritance",
+   "title": "Class inheritance practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-code-auditor",
+   "title": "Code auditor practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-configuration-versions",
+   "title": "Configuration status and versions practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-coupling-order",
+   "title": "Module coupling order practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-data-flow-diagram",
+   "title": "Business processes and data flows practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-external-design-output",
+   "title": "External-design deliverables practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-extreme-programming",
+   "title": "XP and agile development practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-hipo-components",
+   "title": "HIPO diagram components practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-inspector-and-tracer",
+   "title": "Inspector and tracer practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-integration-specification",
+   "title": "Software integration test specifications practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-module-independence",
+   "title": "Module independence and weak coupling practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-refactoring-behavior",
+   "title": "Refactoring with unchanged external behavior practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-software-components",
+   "title": "Software architecture and components practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-software-reliability",
+   "title": "Software quality and reliability practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-sts-diagrams",
+   "title": "Original STS partitioning diagrams practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-sts-partitioning",
+   "title": "STS module partitioning practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-system-architecture",
+   "title": "System architectural design practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-test-progress-curves",
+   "title": "Bug curves and test progress practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-top-down-testing",
+   "title": "Top-down integration and stubs practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-uml-sequence",
+   "title": "UML sequence diagrams practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "development-waterfall-model",
+   "title": "Waterfall development model practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "device-drivers",
+   "title": "Device drivers practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "dfd-process-symbols",
+   "title": "Original DFD symbols and meanings practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "digitizer-tablet",
+   "title": "Digitizers and tablets practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "disk-access",
+   "title": "Disk access time practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "disk-capacity",
+   "title": "Disk geometry and capacity practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "disk-recording",
+   "title": "Disk blocks and records practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "display-memory",
+   "title": "Display memory capacity practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "display-types",
+   "title": "Display technologies practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "dlna-home-lan",
+   "title": "DLNA home LAN practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "dns-cache-poisoning",
+   "title": "DNS cache poisoning practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "edi-information-representation",
+   "title": "EDI information representation protocol practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "embedded-actuator",
+   "title": "Actuator movement from electrical signals practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "enterprise-architecture-technology",
+   "title": "Enterprise technology architecture practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "feedback-control-deviation",
+   "title": "Feedback control practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "five-major-units",
+   "title": "Five major computer units practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "flash-storage",
+   "title": "Flash storage practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "flip-flops",
+   "title": "Flip-flops and sequential circuits practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "floating-point",
+   "title": "Floating-point representation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "graph-depth-first-backtracking",
+   "title": "Depth-first graph search and backtracking practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "green-procurement-environment",
+   "title": "Environmental criteria in green procurement practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "hardware-ascii",
+   "title": "ASCII character code practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "hardware-decimal-prefixes",
+   "title": "Decimal magnitude prefixes practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "hardware-packed-decimal",
+   "title": "Packed decimal and sign nibble practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "hardware-printer-performance",
+   "title": "Laser-printer dpi and ppm practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "hardware-program-counter",
+   "title": "Program counter practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "hardware-simd",
+   "title": "Single instruction with multiple data practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "hash-division-remainder",
+   "title": "Hash division remainder calculation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "hash-sequential-collision-handling",
+   "title": "Sequential collision handling practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "hosting-housing-asset-ownership",
+   "title": "Hosting and housing asset ownership practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "housing-service-ownership",
+   "title": "Housing service practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "image-pixels-gradation",
+   "title": "Original image pixels and gradation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "incident-service-request-management",
+   "title": "Incident and service request management practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "incremental-backup-definition",
+   "title": "Original differential and incremental backup definitions practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "independent-probability-product",
+   "title": "Multiplication of independent probabilities practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "information-strategy-alignment",
+   "title": "Business-strategy alignment practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "information-strategy-pdca-cycle",
+   "title": "Information-strategy process practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "input-logical-validity-check",
+   "title": "Logical validity checking practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "internal-control-limitations",
+   "title": "Limitations of internal control practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "internal-control-response-it",
+   "title": "Response to IT in internal control practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "interrupts",
+   "title": "Interrupt priority practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "io-completion-interrupt",
+   "title": "Input/output completion interrupt practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "io-control",
+   "title": "Input/output control practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "it-governance-cobit",
+   "title": "COBIT IT governance practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "it-investment-portfolio",
+   "title": "IT portfolio investment allocation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "itsms-establishment",
+   "title": "Establishment of the IT service management system practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "logic-gates",
+   "title": "Logic gates and equivalent circuits practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "logical-product-and",
+   "title": "Logical product and bit selection practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "logical-right-shift-diagram",
+   "title": "Logical right shift with inserted zeros practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "malware-bot-remote-control",
+   "title": "Original malware types including bots practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "management-of-technology-innovation",
+   "title": "Management of technology practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "marketing-cost-plus-pricing",
+   "title": "Cost plus price setting methods practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "marketing-mix-four-ps",
+   "title": "Marketing mix four Ps practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "marketing-mix-target-market",
+   "title": "Marketing mix practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "mass-marketing-media",
+   "title": "Mass marketing practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "material-requirements-planning",
+   "title": "Production plans and material requirements practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "memory-addressing",
+   "title": "Memory addresses and bus lines practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "memory-devices",
+   "title": "RAM, ROM and flash memory practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "memory-hierarchy",
+   "title": "Memory hierarchy practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "memory-interleaving",
+   "title": "Memory interleaving practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-10base5-properties",
+   "title": "10BASE5 notation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-adsl-asymmetric-service",
+   "title": "ADSL service practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-arp-address-resolution",
+   "title": "ARP resolves IP addresses to MAC addresses practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-ccu-serial-parallel",
+   "title": "Communication Control Unit practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-collision-stop-retransmit",
+   "title": "CSMA/CD collision diagram practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-contention-data-link",
+   "title": "Contention and polling practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-crc-polynomial",
+   "title": "CRC polynomial division practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-csma-cd-collision",
+   "title": "CSMA/CD collision detection practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-dhcp-dynamic-address",
+   "title": "DHCP dynamic IP assignment practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-ethernet-header-mac",
+   "title": "Ethernet header and MAC address practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-even-parity-character",
+   "title": "Even and vertical parity practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-frame-relay-error-control",
+   "title": "Frame relay characteristics practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-hamming-ecc",
+   "title": "ECC and memory error correction practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-hdlc-fcs-crc",
+   "title": "HDLC Frame Check Sequence practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-huffman-source-coding",
+   "title": "Huffman source coding practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-intranet-internet-technologies",
+   "title": "Intranet practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-ipv4-host-reserved-addresses",
+   "title": "IPv4 network and broadcast addresses practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-ntp-mime-protocols",
+   "title": "Original NTP and MIME protocol table practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-osi-network-layer",
+   "title": "OSI network layer practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-ping-connection-status",
+   "title": "Ping command practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-qos-priority-control",
+   "title": "Network traffic priority and QoS practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-radius-authentication",
+   "title": "RADIUS server practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-repeater-bridge-router",
+   "title": "LAN interconnection devices practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-smtp-mail-routing-diagram",
+   "title": "Original mail-routing diagram practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-smtp-mail-transfer",
+   "title": "SMTP mail transfer practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-start-stop-character-bits",
+   "title": "Start-stop synchronization practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-subnet-cidr",
+   "title": "Subnet mask and CIDR prefix length practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-tcp-ip-osi-layer-map",
+   "title": "TCP/IP and OSI layers practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-tdm-time-slots",
+   "title": "Time Division Multiplexing practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-transfer-time-utilization",
+   "title": "Line speed and effective transfer time practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-transport-layer-gateway",
+   "title": "Gateway protocol conversion practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "network-voip-packet-audio",
+   "title": "IP telephone and VoIP practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "non-functional-requirements",
+   "title": "Non-functional requirements practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "numerical-errors",
+   "title": "Numerical errors practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "oem-production-tie-up",
+   "title": "OEM production tie-up practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "on-job-training",
+   "title": "On the Job Training during actual work practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "online-mall-b-to-c",
+   "title": "Online mall B to C practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "optical-storage",
+   "title": "Optical recording media practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "outline-font-scaling",
+   "title": "Outline font enlargement practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "overall-optimization-to-be-model",
+   "title": "Overall optimization to-be model practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-007",
+   "title": "Recursive calls and terminating cases practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-012",
+   "title": "RAID 1 mirroring practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-013",
+   "title": "Capacity-planning workload collection practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-015",
+   "title": "Round-robin scheduling practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-022",
+   "title": "SQL LIKE wildcards practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-023",
+   "title": "Database recovery logs practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-024",
+   "title": "Network address translation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-025",
+   "title": "Flow control practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-026",
+   "title": "DNS name resolution practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-027",
+   "title": "LTE mobile communication practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-030",
+   "title": "Trojan horse disguise practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-032",
+   "title": "Risk avoidance practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-035",
+   "title": "Use-case actors and services practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-037",
+   "title": "Encapsulation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-040",
+   "title": "CMMI maturity levels practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-041",
+   "title": "Project scope management practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-043",
+   "title": "Mission-critical business systems practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-044",
+   "title": "Forecasting from past trends practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-046",
+   "title": "Business process reengineering practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-047",
+   "title": "In-basket training practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-049",
+   "title": "Synergy effects practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-050",
+   "title": "Franchising practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-051",
+   "title": "Balanced scorecard perspectives practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-052",
+   "title": "Procurement alternatives practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-053",
+   "title": "Smart grid practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-054",
+   "title": "Artificial intelligence: learning and inference practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-056",
+   "title": "Total quality management practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-057",
+   "title": "Work sharing practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-058",
+   "title": "Monte Carlo simulation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-060",
+   "title": "International standards bodies practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-2026s-operator-tree-grouping",
+   "title": "Operator-tree grouping rules practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-semantic-automaton-diagram",
+   "title": "Finite automaton transition diagram practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-semantic-bit-position-shift",
+   "title": "Shifting bit positions practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-semantic-finite-automaton",
+   "title": "Finite automata: input and internal state practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-w2-2024a-004",
+   "title": "Graph adjacency representation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-w2-2024a-011",
+   "title": "Fail-safe design practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-w2-2024a-013",
+   "title": "Page faults and page-in practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-w2-2024a-015",
+   "title": "First-come first-served scheduling practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-w2-2024a-017",
+   "title": "Digitized sound data quantity practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-w2-2024a-022",
+   "title": "ACID transaction characteristics practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-w2-2024a-025",
+   "title": "SNMP management and MIB practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-w2-2024a-026",
+   "title": "Tethering practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-w2-2024a-027",
+   "title": "Phishing practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-w2-2024a-034",
+   "title": "State-machine diagrams practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-w2-2024a-035",
+   "title": "Information hiding and simplified interfaces practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-w2-2024a-036",
+   "title": "Delegation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-w2-2024a-038",
+   "title": "Test drivers and stubs practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-w2-2024a-040",
+   "title": "Pair programming practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-w2-2024a-042",
+   "title": "Scope creep practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-w2-2024a-044",
+   "title": "Mean time between failures practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-w2-2024a-046",
+   "title": "Application architecture practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-w2-2024a-050",
+   "title": "Early adopters practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-w2-2024a-052",
+   "title": "Concurrent engineering practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-w2-2024a-056",
+   "title": "Data mining practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-w2-2024a-057",
+   "title": "Correlation analysis practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-w2-2024a-060",
+   "title": "Volume licensing practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "p3-w2-2024a-adjacency-example",
+   "title": "Graph adjacency matrix example practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "packet-filter-address-ports",
+   "title": "Packet filtering by addresses and ports practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "parallel-processing",
+   "title": "Instruction and data streams practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "phase3d-2024s-brute-force-key-search",
+   "title": "Brute-force decryption-key search practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "phase3d-2024s-bubble-sort-exchanges",
+   "title": "Adjacent exchanges in bubble sort practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "phase3d-2024s-capacity-evaluation",
+   "title": "Capacity planning: evaluation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "phase3d-2024s-capacity-planning",
+   "title": "Capacity planning targets and configuration practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "phase3d-2024s-capacity-requirements",
+   "title": "Capacity planning: requirements practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "phase3d-2024s-capacity-sizing",
+   "title": "Capacity planning: sizing practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "phase3d-2024s-class-instance",
+   "title": "Classes and instances practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "phase3d-2024s-consumer-generated-media",
+   "title": "Consumer generated media practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "phase3d-2024s-cost-performance-index",
+   "title": "EVM cost performance index practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "phase3d-2024s-gpl-copyleft",
+   "title": "GPL as a copyleft license practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "phase3d-2024s-hash-addressing",
+   "title": "Hash functions and record addresses practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "phase3d-2024s-integration-test",
+   "title": "Integration testing of combined modules practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "phase3d-2024s-knowledge-resource",
+   "title": "Company knowledge as a problem-solving resource practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "phase3d-2024s-knowledge-sharing",
+   "title": "Knowledge management and sharing practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "phase3d-2024s-known-incident-check",
+   "title": "Checking known incidents and resolutions practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "phase3d-2024s-linear-demand-model",
+   "title": "Linear equations for estimating demand practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "phase3d-2024s-marginal-profit",
+   "title": "Contribution, fixed cost and target profit practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "phase3d-2024s-niche-strategy",
+   "title": "Specialization through a niche strategy practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "phase3d-2024s-pattern-learning",
+   "title": "Learning pattern recognition practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "phase3d-2024s-polymorphism",
+   "title": "Polymorphic behavior practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "phase3d-2024s-relational-table-keys",
+   "title": "Attributes and keys in table design practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "phase3d-2024s-uml-state-machine",
+   "title": "States and transitions in UML practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "point-of-sale-information",
+   "title": "Point of sale information practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "ppm-star-investment",
+   "title": "PPM Star investment practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "ppm-star-matrix",
+   "title": "PPM Star matrix practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "preventive-detective-controls",
+   "title": "Preventive and detective controls practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "printer",
+   "title": "Printers and process colors practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "processor-pipeline",
+   "title": "Instruction pipelining practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "procurement-evaluation-weighting",
+   "title": "Weighted vendor proposal evaluation standards practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "procurement-request-for-proposal",
+   "title": "Request for proposal practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "procurement-vendor-procedure",
+   "title": "Procurement procedure practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "product-life-cycle-growth",
+   "title": "Product life cycle growth stage practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "product-life-cycle-maturity",
+   "title": "Original product life cycle maturity stage practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "program-static-analysis",
+   "title": "Program analysis without execution practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "project-charter-purpose",
+   "title": "Purpose and contents of a project charter practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "project-cocomo-size-estimation",
+   "title": "COCOMO software size estimation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "project-delphi-risk-identification",
+   "title": "Delphi risk identification practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "project-earned-value-definition",
+   "title": "Earned value of completed work practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "project-evm-schedule-variance",
+   "title": "EVM schedule variance practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "project-function-point-types",
+   "title": "Function-point function types practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "project-function-points",
+   "title": "Function-point estimation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "project-life-cycle-staffing",
+   "title": "Project life cycle and staffing practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "project-push-communication",
+   "title": "Push communication practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "project-quality-assurance",
+   "title": "Project quality assurance practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "project-resource-duration-estimate",
+   "title": "Resource and duration estimation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "project-scope-control",
+   "title": "Scope monitoring and change control practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "project-spi-formula",
+   "title": "SPI equals EV divided by PV practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "project-stakeholder-definition",
+   "title": "Original project stakeholder definition practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "project-three-point-estimate",
+   "title": "Three-point duration estimation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "project-wbs-decomposition",
+   "title": "Work Breakdown Structure practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "public-digital-divide",
+   "title": "Digital divide in public information systems practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "qc-fishbone-cause-effect",
+   "title": "Cause and effect in the original QC tools panel practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "qc-scatter-diagram",
+   "title": "Scatter diagram with paired plotted data practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "queue-fifo",
+   "title": "Queue first-in first-out order practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "radix-conversion",
+   "title": "Radix conversion practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "raid-zero-striping",
+   "title": "RAID0 speed without spare redundancy practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "relational-foreign-key",
+   "title": "Foreign key referential constraint practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "relational-functional-dependency",
+   "title": "Functional dependency in relational design practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "relational-primary-key",
+   "title": "Primary key uniqueness and non-NULL constraints practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "request-for-change",
+   "title": "Recording requests for change practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "residual-risk-treatment",
+   "title": "Risk remaining after treatment practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "risc-cisc",
+   "title": "RISC and CISC practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "serial-interface",
+   "title": "Serial modem interfaces practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "service-availability-downtime",
+   "title": "Allowed downtime from availability practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "service-continuity-availability",
+   "title": "Service continuity and availability management practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "service-desk-response",
+   "title": "Service-desk response procedure practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "service-level-agreement",
+   "title": "Service level agreement practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "service-life-cycle",
+   "title": "Service life cycle practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "service-oriented-architecture",
+   "title": "Service oriented architecture practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "service-problem-prevention",
+   "title": "Problem prevention and root causes practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "service-sla-monitor-improve",
+   "title": "Agreed service targets and improvement practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "set-operators-venn",
+   "title": "Set operators in original Venn regions practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "signed-integers",
+   "title": "Two’s-complement integers practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "signed-shifts",
+   "title": "Signed integers and shifts practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "smtp-auth-sender",
+   "title": "SMTP-AUTH user authentication during sending practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "software-error-embedding",
+   "title": "Error embedding detection ratios practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "software-integration-interface-test",
+   "title": "Testing the combined interfaces of software units practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "software-reverse-engineering",
+   "title": "Reverse engineering from existing programs practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "spf-sender-domain-authentication",
+   "title": "SPF sender domain authentication practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "sql-data-types-constraints",
+   "title": "Original SQL data types and constraints practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "sql-insert-values",
+   "title": "Original INSERT statement syntax practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "stack-top-pointer",
+   "title": "Stack pointer and topmost element practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "state-transition-event-model",
+   "title": "State transition modeling practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "stored-program",
+   "title": "Stored-program operation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "superscalar",
+   "title": "Superscalar execution practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "supply-chain-manufacturing-diagram",
+   "title": "Original manufacturing supply chain practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "supply-chain-total-optimization",
+   "title": "Supply chain information and total optimization practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "switch-chattering",
+   "title": "Switch chattering practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "swot-internal-external-factors",
+   "title": "SWOT analysis practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "system-audit-evidence",
+   "title": "System audit evidence and working papers practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "system-audit-report-requester",
+   "title": "Reporting audit results to the requester practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "system-audit-risk-control",
+   "title": "System audit of risk controls practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "system-auditor-independence",
+   "title": "System auditor independence practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "system-fail-soft",
+   "title": "Fail-soft operation with restricted functions practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "system-transition-methods",
+   "title": "System transition methods practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "task-preemptive-priority-scheduling",
+   "title": "Preemption and task priority scheduling practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "technology-product-innovation",
+   "title": "Product innovation and differentiation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "testing-coverage-criteria-table",
+   "title": "Original test coverage criteria comparison practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "testing-multiple-condition-coverage",
+   "title": "All condition truth-value combinations practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "three-dimensional-printing",
+   "title": "3D printing practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "touch-panels",
+   "title": "Touch panels practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "tree-preorder-rule-start",
+   "title": "Pre-order traversal rule, original first line practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "tree-traversal-order-rules",
+   "title": "Original tree traversal order rules practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "uml-class-notation",
+   "title": "UML class multiplicity and generalization notation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "uml-standardized-modeling",
+   "title": "UML standardized modeling across development practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "uninterruptible-power-supply",
+   "title": "Uninterruptible power supply practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "usb-interface",
+   "title": "USB interfaces practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c2-anti-aliasing",
+   "title": "Smoothing jagged screen edges practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c2-client-server",
+   "title": "Client/server processing roles practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c2-code-checking",
+   "title": "Code checking and check digits practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c2-duplex-standby",
+   "title": "Duplex standby systems practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c2-fault-tolerance",
+   "title": "Fault-tolerant component redundancy practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c2-foolproof",
+   "title": "Foolproof design practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c2-grid-computing",
+   "title": "Grid computing practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c2-gui-single-selection",
+   "title": "Mutually exclusive GUI selection practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c2-instruction-mix",
+   "title": "Weighted instruction execution time practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c2-jpeg-full-color",
+   "title": "Full-color still-image compression practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c2-mips-conversion",
+   "title": "Instruction-time and MIPS conversion practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c2-mixed-availability",
+   "title": "Series and parallel system availability practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c2-motion-capture",
+   "title": "Motion capture practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c2-pcm-sampling",
+   "title": "Sampling in PCM practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c2-raid6-dual-parity",
+   "title": "RAID6 dual parity practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c2-rasis-availability",
+   "title": "RASIS availability practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c2-system-throughput",
+   "title": "System throughput practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c2-transaction-isolation",
+   "title": "Transactions without mutual interference practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c2-turnaround-time-definition",
+   "title": "Turnaround time to completion practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c2-virtual-reality",
+   "title": "Virtual reality practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c3-backup-recovery",
+   "title": "Backups for recovery from faults practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c3-compiler-optimization",
+   "title": "Compiler optimization practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c3-control-program",
+   "title": "Control-program resource allocation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c3-directory-path",
+   "title": "Absolute and relative file paths practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c3-dynamic-linking",
+   "title": "DLL runtime linking practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c3-fcfs-arrival-order",
+   "title": "First-come first-served scheduling practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c3-folding-hash-address",
+   "title": "Folding and adding record keys practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c3-fragmentation",
+   "title": "Fragmented free memory practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c3-java-servlet",
+   "title": "Java servlet server execution practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c3-language-processor",
+   "title": "Language-processor translation role practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c3-oss-nondiscrimination",
+   "title": "OSD nondiscrimination practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c3-oss-redistribution",
+   "title": "OSD free redistribution practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c3-page-replacement",
+   "title": "FIFO and LRU page replacement practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c3-paging",
+   "title": "Fixed-size paging and segments practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c3-partitioned-library",
+   "title": "Partitioned program libraries practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c3-reentrant-program",
+   "title": "Reentrant procedure and task data practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c3-sgml",
+   "title": "SGML document structure practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c3-shareware",
+   "title": "Shareware trial and paid continuation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c3-spooling",
+   "title": "Spooling and throughput practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c3-task-ready-state",
+   "title": "Task states and CPU allocation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c3-utility-program",
+   "title": "Service and utility programs practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c3-xml-user-tags",
+   "title": "XML user-defined structure practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-antivirus-signatures",
+   "title": "Antivirus pattern matching practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-availability",
+   "title": "Availability definition practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-certificate-contents",
+   "title": "Digital certificate contents practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-certification-authority",
+   "title": "Certification authority and public keys practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-ciso-responsibility",
+   "title": "CISO information-security responsibility practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-digital-signature-procedure",
+   "title": "Original digital signature procedure practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-digital-signature",
+   "title": "Digital signature authentication practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-email-confidentiality",
+   "title": "Encryption against information leakage practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-hybrid-cryptography-procedure",
+   "title": "Original session key procedure practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-hybrid-cryptography",
+   "title": "Session key cryptography practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-intrusion-detection",
+   "title": "Intrusion detection and monitoring practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-iris-authentication",
+   "title": "Iris biometric authentication practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-isms-plan",
+   "title": "Risk assessment in the Plan stage practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-jpcert-coordination",
+   "title": "JPCERT/CC coordination role practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-keylogger",
+   "title": "Keyboard capture by a keylogger practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-message-digest-procedure",
+   "title": "Original message digest procedure practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-message-digest",
+   "title": "Message authentication against falsification practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-op25b",
+   "title": "Outbound Port 25 Blocking practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-password-reset",
+   "title": "Forgotten password handling practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-port-scan-reconnaissance",
+   "title": "Finding exposed services by port scanning practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-recipient-public-key-procedure",
+   "title": "Original public-key procedure practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-recipient-public-key",
+   "title": "Recipient public-key encryption practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-reverse-proxy",
+   "title": "Reverse proxy server role practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-risk-assessment",
+   "title": "Risk frequency and impact analysis practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-security-policy",
+   "title": "Policy and unified decision criteria practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-social-engineering",
+   "title": "Social engineering and impersonation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-ssl-protocol",
+   "title": "SSL authentication and encryption practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-timestamp-authentication",
+   "title": "Timestamp authentication practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-timestamp-procedure",
+   "title": "Timestamp verification procedure practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-vpn-secure-network",
+   "title": "VPN and network security techniques practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-wpa-wireless",
+   "title": "WPA wireless LAN encryption practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c6-xss",
+   "title": "Cross Site Scripting practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c7-decision-table",
+   "title": "Decision-table conditions and actions practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c7-doubly-linked-list",
+   "title": "Bidirectional list pointers practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1-c7-list-insertion-links",
+   "title": "Inserting a linked-list element practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1c7-review-binary-search-sorted",
+   "title": "Binary search and sorted data practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1c7-review-binary-search-tree-order",
+   "title": "Binary search tree ordering practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1c7-review-boyer-moore-shift",
+   "title": "Boyer-Moore substring shifting practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1c7-review-heap-sort-root-extraction",
+   "title": "Heap sort by root extraction practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1c7-review-iteration-test-position",
+   "title": "Pre-test and post-test iteration practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1c7-review-list-insertion",
+   "title": "Singly-linked list insertion practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1c7-review-reverse-polish-postorder",
+   "title": "Reverse Polish notation from post-order traversal practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1c7-review-search-time-orders",
+   "title": "Time orders of three search methods practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1c7-review-selection-sort-comparisons",
+   "title": "Selection sort comparison range practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1c7-review-stack-lifo",
+   "title": "Stack LIFO order practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1c7-review-structured-programming",
+   "title": "Structured programming with three basic structures practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v1c7-review-terminating-condition",
+   "title": "Terminating conditions in iteration flowcharts practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-abc-analysis",
+   "title": "ABC analysis practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-acceptance-sampling",
+   "title": "Sampling acceptance thresholds practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-balance-sheet-structure",
+   "title": "Balance-sheet structure practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-balance-sheet",
+   "title": "Balance sheet practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-brainstorming-rules",
+   "title": "Brainstorming rules practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-break-even-sales",
+   "title": "Break-even sales practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-cio-information-strategy",
+   "title": "CIO and company information strategy practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-control-chart",
+   "title": "Control chart practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-critical-path-zero-slack",
+   "title": "Critical paths and zero slack practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-discretionary-labor",
+   "title": "Discretionary labor system practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-dispatch-contract",
+   "title": "Dispatch agreement practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-divisional-organization",
+   "title": "Divisional organization practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-earliest-node-time",
+   "title": "Earliest node time practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-economic-order-quantity",
+   "title": "Economic order quantity practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-electronic-consumer-contract",
+   "title": "Electronic consumer contracts practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-equally-likely-probability",
+   "title": "Probability from equally likely cases practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-expected-monetary-value",
+   "title": "Expected monetary cost practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-fixed-rate-depreciation",
+   "title": "Fixed-rate depreciation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-going-concern",
+   "title": "Going concern practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-green-it-resources",
+   "title": "Green IT and conserving resources practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-industrial-property",
+   "title": "Industrial property rights practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-inventory-fifo",
+   "title": "Inventory valuation methods practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-jan-code",
+   "title": "JAN code practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-jis-environmental",
+   "title": "JIS environmental standard practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-kj-grouping",
+   "title": "KJ grouping process practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-kj-method",
+   "title": "KJ method practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-latest-node-time",
+   "title": "Latest node time practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-linear-programming-example",
+   "title": "Linear-programming constraints practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-linear-programming",
+   "title": "Linear programming practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-maxi-min",
+   "title": "Maxi-min principle practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-oc-curve-probability",
+   "title": "OC curve probability practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-oc-curve",
+   "title": "Operating characteristic curve practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-operating-profit-example",
+   "title": "Operating-profit calculation practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-operating-profit",
+   "title": "Operating profit practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-overlapping-event-addition",
+   "title": "Adding overlapping events practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-patent-cross-licensing",
+   "title": "Mutual patent licensing practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-payback-period",
+   "title": "Payback period decisions practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-permutation-counting",
+   "title": "Counting ordered arrangements practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-private-use-copyright",
+   "title": "Private-use reproduction practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-product-liability",
+   "title": "Product liability practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-program-backup-limits",
+   "title": "Limited program backup copies practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-propositional-logic",
+   "title": "Propositional logic practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-queueing-theory",
+   "title": "Queueing theory practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-radar-chart",
+   "title": "Radar chart practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-roe",
+   "title": "Return on equity practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-securities-reporting",
+   "title": "Financial instruments disclosure practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-set-difference",
+   "title": "Difference from a union practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-shrink-wrap-consent",
+   "title": "Opening a shrink-wrap package practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-site-license",
+   "title": "Site license practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-standard-normal",
+   "title": "Standard normal distribution practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-trade-secrets",
+   "title": "Trade secrets practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-unauthorized-access",
+   "title": "Unauthorized computer access practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-without-replacement",
+   "title": "Probability without replacement practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "v2-c1-work-sampling",
+   "title": "Work sampling practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "video-frame-rate",
+   "title": "Moving image frame rate practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "web-application-firewall",
+   "title": "Web application firewall and application attacks practice · ITPEC FE Textbook"
+  },
+  {
+   "slug": "xor-truth-table-symbol",
+   "title": "Exclusive OR original truth table and symbol practice · ITPEC FE Textbook"
+  }
+ ],
+ "textbook_sections_by_chapter": {
+  "fe-v1/ch03": [
+   "assembly",
+   "backup",
+   "file-access",
+   "file-organization",
+   "files-records",
+   "job-management",
+   "language-classification",
+   "language-processors",
+   "licenses",
+   "markup",
+   "memory-management",
+   "object-oriented",
+   "os-functions",
+   "other-management",
+   "procedural",
+   "program-attributes",
+   "scripts",
+   "service-programs",
+   "small-computer-files",
+   "systematic",
+   "task-management"
+  ],
+  "fe-v1/ch04": [
+   "conceptual-design",
+   "data-model",
+   "dbms-control",
+   "dbms-definition",
+   "dbms-manipulation",
+   "difference",
+   "distributed",
+   "logical-design",
+   "physical-design",
+   "related",
+   "relational-model",
+   "sql-access",
+   "sql-conditions",
+   "sql-definition",
+   "sql-grouping",
+   "sql-joins",
+   "sql-other",
+   "sql-projection",
+   "sql-sorting",
+   "sql-storage",
+   "sql-subqueries",
+   "sql-tables",
+   "sql-view",
+   "warehouse"
+  ],
+  "fe-v1/ch05": [
+   "architecture",
+   "basic-procedure",
+   "communication",
+   "configuration",
+   "connected-devices",
+   "control-procedures",
+   "data-link-layer",
+   "error-control",
+   "hdlc",
+   "interconnection",
+   "internet-configuration",
+   "internet-layer",
+   "internet-protocol",
+   "internet-services",
+   "lan-basics",
+   "mac",
+   "management",
+   "modulation",
+   "network-types",
+   "operations",
+   "osi",
+   "other-lan",
+   "services",
+   "switching",
+   "synchronization",
+   "tcp-ip",
+   "topology",
+   "transport-layer"
+  ],
+  "fe-v1/ch06": [
+   "agencies",
+   "application",
+   "assets",
+   "authentication",
+   "concept",
+   "cryptography",
+   "database",
+   "evaluation",
+   "human",
+   "management",
+   "network",
+   "physical",
+   "pki",
+   "protocols",
+   "risk",
+   "secure-os",
+   "technical",
+   "threats",
+   "vulnerabilities"
+  ],
+  "fe-v1/ch07": [
+   "arrays",
+   "balanced-tree",
+   "basic-structures",
+   "binary-search",
+   "binary-tree",
+   "bubble-sort",
+   "complexity",
+   "design",
+   "files",
+   "flowchart-symbols",
+   "graphs",
+   "hash-search",
+   "insertion-sort",
+   "linear-search",
+   "lists",
+   "numerical",
+   "queue",
+   "quick-sort",
+   "selection-sort",
+   "sorting",
+   "stack",
+   "strings",
+   "trees"
+  ],
+  "fe-v2/ch01": [
+   "business-analysis",
+   "compliance",
+   "financial",
+   "industrial-engineering",
+   "intellectual-property",
+   "labor-transactions",
+   "management-accounting",
+   "management",
+   "operations-research",
+   "organization",
+   "other-laws",
+   "purpose",
+   "quality-control",
+   "security-laws",
+   "standardization"
+  ],
+  "fe-v2/ch02": [
+   "business",
+   "consumer",
+   "corporate",
+   "e-commerce",
+   "edi",
+   "embedded",
+   "enterprise",
+   "goals",
+   "in-house",
+   "industrial",
+   "management-systems",
+   "marketing-strategy",
+   "marketing-techniques",
+   "marketing-theory",
+   "mission-critical",
+   "production-management",
+   "production-process",
+   "production-system",
+   "public-systems",
+   "social-media",
+   "technology-creation",
+   "technology-techniques"
+  ],
+  "fe-v2/ch03": [
+   "computerization",
+   "implementation",
+   "initiative",
+   "investment",
+   "optimization-planning",
+   "optimization-policy",
+   "overview",
+   "planning",
+   "process-improvement",
+   "procurement",
+   "requirements",
+   "solutions",
+   "vendor-selection"
+  ],
+  "fe-v2/ch04": [
+   "agile",
+   "change-management",
+   "configuration-management",
+   "development-models",
+   "development-process",
+   "disposal",
+   "environment-management",
+   "implementation",
+   "intellectual-property",
+   "maintenance",
+   "object-oriented-design",
+   "overview",
+   "reuse",
+   "software-architecture",
+   "software-construction",
+   "software-detailed-design",
+   "software-installation",
+   "software-integration",
+   "software-process",
+   "software-qualification",
+   "software-requirements",
+   "structured-design",
+   "system-acceptance",
+   "system-architecture",
+   "system-installation",
+   "system-integration",
+   "system-process",
+   "system-qualification",
+   "system-requirements",
+   "web-applications",
+   "web-development"
+  ],
+  "fe-v2/ch05": [
+   "cost-management",
+   "other-subject-groups",
+   "quality-management",
+   "risk-management",
+   "time-management"
+  ],
+  "fe-v2/ch06": [
+   "control",
+   "delivery",
+   "design",
+   "facility",
+   "itil",
+   "operations",
+   "overview",
+   "relationship",
+   "resolution",
+   "system"
+  ],
+  "fe-v2/ch07": [
+   "control",
+   "evaluation",
+   "governance",
+   "implementation",
+   "overview",
+   "planning",
+   "purpose",
+   "reporting"
+  ]
+ },
+ "public_chapters": [
+  {
+   "path": "/chapters/hardware/",
+   "title": "Chapter 1: Hardware · ITPEC FE Textbook",
+   "h1": "Hardware"
+  },
+  {
+   "path": "/chapters/hardware/auxiliary-storage/",
+   "title": "Auxiliary Storage · ITPEC FE Textbook",
+   "h1": "4  Auxiliary Storage"
+  },
+  {
+   "path": "/chapters/hardware/basic-configuration/",
+   "title": "Basic Configuration of Computers · ITPEC FE Textbook",
+   "h1": "1  Basic Configuration of Computers"
+  },
+  {
+   "path": "/chapters/hardware/cpu-and-main-memory/",
+   "title": "Central Processing Unit and Main Memory Unit · ITPEC FE Textbook",
+   "h1": "3  Central Processing Unit and Main Memory Unit"
+  },
+  {
+   "path": "/chapters/hardware/data-representation/",
+   "title": "Data Representation in Computers · ITPEC FE Textbook",
+   "h1": "2  Data Representation in Computers"
+  },
+  {
+   "path": "/chapters/hardware/input-output/",
+   "title": "Input/Output Unit · ITPEC FE Textbook",
+   "h1": "5  Input/Output Unit"
+  },
+  {
+   "path": "/chapters/information-processing-system/code-design/",
+   "title": "4-2-2 Code Design · ITPEC FE Textbook",
+   "h1": ""
+  },
+  {
+   "path": "/chapters/information-processing-system/compression-and-decompression/",
+   "title": "5-1-5 Compression and Decompression of Information · ITPEC FE Textbook",
+   "h1": ""
+  },
+  {
+   "path": "/chapters/information-processing-system/evaluation-of-cost-efficiency/",
+   "title": "3-3 Evaluation of Cost Efficiency · ITPEC FE Textbook",
+   "h1": ""
+  },
+  {
+   "path": "/chapters/information-processing-system/evaluation-of-processing-power/",
+   "title": "3-1 Evaluation of the Processing Power · ITPEC FE Textbook",
+   "h1": "3  Evaluation of Information Processing System"
+  },
+  {
+   "path": "/chapters/information-processing-system/evaluation-of-reliability/",
+   "title": "3-2 Evaluation of Reliability · ITPEC FE Textbook",
+   "h1": ""
+  },
+  {
+   "path": "/chapters/information-processing-system/high-reliability-system/",
+   "title": "Configuration of High-reliability System · ITPEC FE Textbook",
+   "h1": "2  Configuration of High-reliability System"
+  },
+  {
+   "path": "/chapters/information-processing-system/human-interface-techniques/",
+   "title": "4-2-3 Human Interface Techniques · ITPEC FE Textbook",
+   "h1": ""
+  },
+  {
+   "path": "/chapters/information-processing-system/human-interface-technology/",
+   "title": "4–4-1 Human Interface Technology · ITPEC FE Textbook",
+   "h1": "4  Human Interface"
+  },
+  {
+   "path": "/chapters/information-processing-system/moving-image-processing/",
+   "title": "5-1-4 Moving Image Processing · ITPEC FE Textbook",
+   "h1": ""
+  },
+  {
+   "path": "/chapters/information-processing-system/multimedia-application/",
+   "title": "5-2 Multimedia Application · ITPEC FE Textbook",
+   "h1": ""
+  },
+  {
+   "path": "/chapters/information-processing-system/multimedia/",
+   "title": "5-1-1 Multimedia · ITPEC FE Textbook",
+   "h1": "5  Multimedia"
+  },
+  {
+   "path": "/chapters/information-processing-system/processing-types/",
+   "title": "Processing Type of Information Processing System · ITPEC FE Textbook",
+   "h1": "1  Processing Type of Information Processing System"
+  },
+  {
+   "path": "/chapters/information-processing-system/screen-and-form-design/",
+   "title": "4-2–4-2-1 Screen Design and Form Design · ITPEC FE Textbook",
+   "h1": ""
+  },
+  {
+   "path": "/chapters/information-processing-system/sound-processing/",
+   "title": "5-1-2 Sound Processing · ITPEC FE Textbook",
+   "h1": ""
+  },
+  {
+   "path": "/chapters/information-processing-system/still-image-processing/",
+   "title": "5-1-3 Still Image Processing · ITPEC FE Textbook",
+   "h1": ""
+  },
+  {
+   "path": "/chapters/information-processing-system/usability-evaluation/",
+   "title": "4-2-4 Usability Evaluation · ITPEC FE Textbook",
+   "h1": ""
+  }
+ ]
+}

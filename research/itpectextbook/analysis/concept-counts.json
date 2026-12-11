@@ -1,0 +1,235 @@
+{
+ "fe-v1-ch01": [
+  {
+   "n": 1,
+   "name": "Data Representation in Computers",
+   "concepts": 13
+  },
+  {
+   "n": 2,
+   "name": "Central Processing Unit and Main Memory Unit",
+   "concepts": 31
+  },
+  {
+   "n": 3,
+   "name": "Auxiliary Storage",
+   "concepts": 6
+  },
+  {
+   "n": 4,
+   "name": "Input/Output Unit",
+   "concepts": 15
+  }
+ ],
+ "fe-v1-ch02": [
+  {
+   "n": 1,
+   "name": "Processing Type of Information Processing System",
+   "concepts": 5
+  },
+  {
+   "n": 2,
+   "name": "Configuration of High-reliability System",
+   "concepts": 6
+  },
+  {
+   "n": 3,
+   "name": "Evaluation of Information Processing System",
+   "concepts": 18
+  },
+  {
+   "n": 4,
+   "name": "Human Interface",
+   "concepts": 4
+  },
+  {
+   "n": 5,
+   "name": "Multimedia",
+   "concepts": 8
+  }
+ ],
+ "fe-v1-ch03": [
+  {
+   "n": 1,
+   "name": "Classification of Software",
+   "concepts": 7
+  },
+  {
+   "n": 2,
+   "name": "Programming Languages and Language Processors",
+   "concepts": 9
+  },
+  {
+   "n": 3,
+   "name": "Files",
+   "concepts": 8
+  }
+ ],
+ "fe-v1-ch04": [
+  {
+   "n": 1,
+   "name": "Outline of Database",
+   "concepts": 20
+  },
+  {
+   "n": 2,
+   "name": "SQL",
+   "concepts": 11
+  },
+  {
+   "n": 3,
+   "name": "Various Databases",
+   "concepts": 5
+  }
+ ],
+ "fe-v1-ch05": [
+  {
+   "n": 1,
+   "name": "Network Mechanism",
+   "concepts": 18
+  },
+  {
+   "n": 2,
+   "name": "Network Architecture",
+   "concepts": 3
+  },
+  {
+   "n": 3,
+   "name": "LAN",
+   "concepts": 5
+  },
+  {
+   "n": 4,
+   "name": "The Internet",
+   "concepts": 13
+  },
+  {
+   "n": 5,
+   "name": "Network Management",
+   "concepts": 2
+  }
+ ],
+ "fe-v1-ch06": [
+  {
+   "n": 1,
+   "name": "Overview of Information Security",
+   "concepts": 35
+  },
+  {
+   "n": 2,
+   "name": "Information Security Measures",
+   "concepts": 13
+  }
+ ],
+ "fe-v1-ch07": [
+  {
+   "n": 1,
+   "name": "Data Structure",
+   "concepts": 12
+  },
+  {
+   "n": 2,
+   "name": "Basic Algorithm",
+   "concepts": 12
+  }
+ ],
+ "fe-v2-ch01": [
+  {
+   "n": 1,
+   "name": "Corporate Activities",
+   "concepts": 10
+  },
+  {
+   "n": 2,
+   "name": "Corporate Accounting",
+   "concepts": 11
+  },
+  {
+   "n": 3,
+   "name": "Management Science",
+   "concepts": 40
+  },
+  {
+   "n": 4,
+   "name": "Legal Affairs and Standardization",
+   "concepts": 8
+  }
+ ],
+ "fe-v2-ch02": [
+  {
+   "n": 1,
+   "name": "Business Strategy Management",
+   "concepts": 30
+  },
+  {
+   "n": 2,
+   "name": "Technological Strategy Management",
+   "concepts": 4
+  },
+  {
+   "n": 3,
+   "name": "Business Industry",
+   "concepts": 19
+  }
+ ],
+ "fe-v2-ch03": [
+  {
+   "n": 1,
+   "name": "Overview of Information Systems Strategy",
+   "concepts": 14
+  },
+  {
+   "n": 2,
+   "name": "Information Systems Planning",
+   "concepts": 9
+  }
+ ],
+ "fe-v2-ch04": [
+  {
+   "n": 1,
+   "name": "Software Development Technology",
+   "concepts": 24
+  },
+  {
+   "n": 2,
+   "name": "System Development Environment",
+   "concepts": 2
+  }
+ ],
+ "fe-v2-ch05": [
+  {
+   "n": 1,
+   "name": "Project Management Overview",
+   "concepts": 2
+  },
+  {
+   "n": 2,
+   "name": "Subject Group Management",
+   "concepts": 17
+  }
+ ],
+ "fe-v2-ch06": [
+  {
+   "n": 1,
+   "name": "Overview of Service Management",
+   "concepts": 3
+  },
+  {
+   "n": 2,
+   "name": "Method of Service Management",
+   "concepts": 11
+  }
+ ],
+ "fe-v2-ch07": [
+  {
+   "n": 1,
+   "name": "System Audit",
+   "concepts": 7
+  },
+  {
+   "n": 2,
+   "name": "Internal Control",
+   "concepts": 3
+  }
+ ]
+}

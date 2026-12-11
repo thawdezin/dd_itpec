@@ -1,0 +1,54 @@
+[
+ {
+  "slug": "2022-autumn-subject-a",
+  "questions": 80
+ },
+ {
+  "slug": "2023-autumn-subject-a",
+  "questions": 80
+ },
+ {
+  "slug": "2023-spring-subject-a",
+  "questions": 80
+ },
+ {
+  "slug": "2024-autumn-subject-a",
+  "questions": 60
+ },
+ {
+  "slug": "2024-autumn-subject-b",
+  "questions": 20
+ },
+ {
+  "slug": "2024-spring-subject-a",
+  "questions": 60
+ },
+ {
+  "slug": "2024-spring-subject-b",
+  "questions": 20
+ },
+ {
+  "slug": "2025-autumn-subject-a",
+  "questions": 60
+ },
+ {
+  "slug": "2025-autumn-subject-b",
+  "questions": 20
+ },
+ {
+  "slug": "2025-spring-subject-a",
+  "questions": 60
+ },
+ {
+  "slug": "2025-spring-subject-b",
+  "questions": 20
+ },
+ {
+  "slug": "2026-spring-subject-a",
+  "questions": 60
+ },
+ {
+  "slug": "2026-spring-subject-b",
+  "questions": 20
+ }
+]

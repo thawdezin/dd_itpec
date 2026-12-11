@@ -1,0 +1,1013 @@
+Progress · ITPEC FE Textbook
+Skip to content
+ITPEC
+Textbook
+Aa
+Reading settings
+×
+Text size
+20 px
+A
+−
+A
++
+Line spacing
+1.75
+≡
+☰
+Theme
+Light
+Sepia
+Dark
+Guest settings stay on this device. Sign in to sync reader settings.
+×
+ကိုယ်ပိုင်အကောင့်နဲ့
+ဒေတာတွေကို Save ပါ
+Google Acc နဲ့ Sign in ဝင်လိုက်တာနှင့်
+ကိုယ်စာလုပ်ထားတဲ့ Progress တွေ Bookmarks တွေ
+Saved ထားတဲ့ Old Questions တွေကို
+ကိုယ့် ဖုန်း ၊ tablet ၊ PC မှာ
+အချိန်မရွေးပြန်ကြည့်လို့ရပါတယ်
+Sign in With Google
+☰
+Contents
+⌄
+Volumes and chapters
+IT Fundamentals
+1
+Hardware
+1
+Basic Configuration of Computers
+p. 13
+⌄
+1-1
+History of Computers
+p. 13
+1-2
+Five Major Units of Computers
+p. 16
+2
+Data Representation in Computers
+p. 20
+⌄
+2-1
+Data Representation
+p. 20
+2-2
+Radix and Radix Conversion
+p. 23
+2-3
+Representation Form of Data
+p. 28
+⌄
+2-3-1
+Character Data
+p. 29
+2-3-2
+Numeric Data
+p. 31
+2-3-3
+Error
+p. 41
+2-3-4
+Shift Operation
+p. 43
+3
+Central Processing Unit and Main Memory Unit
+p. 46
+⌄
+3-1
+Configuration of CPU
+p. 46
+3-2
+Main Memory Configuration
+p. 49
+⌄
+3-2-1
+Memory Devices
+p. 49
+3-2-2
+Components of Main Memory
+p. 51
+3-2-3
+Capacity Expansion of Main Memory
+p. 52
+3-3
+Instruction and Addressing
+p. 52
+⌄
+3-3-1
+Types and Configuration of Instructions
+p. 52
+3-3-2
+Execution Sequence of Instructions
+p. 54
+3-3-3
+Addressing Mode
+p. 57
+3-3-4
+Interrupt
+p. 59
+3-4
+Circuit Configuration of ALU
+p. 61
+⌄
+3-4-1
+Logic Circuit
+p. 61
+3-4-2
+Arithmetic Operation Circuit
+p. 66
+3-5
+High Speed Technologies
+p. 70
+⌄
+3-5-1
+High Speed Memory Access
+p. 70
+3-5-2
+Speeding-up of Processor
+p. 74
+4
+Auxiliary Storage
+p. 78
+⌄
+4-1
+Magnetic Disk
+p. 78
+⌄
+4-1-1
+Storage Capacity of Magnetic Disk Drive
+p. 80
+4-1-2
+Recording Area in Magnetic Disk Drive
+p. 81
+4-1-3
+Average Access Time of Magnetic Disk Drive
+p. 83
+4-2
+Optical Disc
+p. 86
+4-3
+Semiconductor Memory
+p. 89
+4-4
+Other Auxiliary Storage Media and Drives
+p. 90
+5
+Input/Output Unit
+p. 92
+⌄
+5-1
+Input Unit
+p. 92
+⌄
+5-1-1
+Devices for Entering Characters and Numbers by Using Signals
+p. 92
+5-1-2
+Device for Reading Data Written on Paper
+p. 93
+5-1-3
+Pointing Device
+p. 95
+5-1-4
+Other Input Devices
+p. 96
+5-2
+Output Unit
+p. 97
+⌄
+5-2-1
+Display
+p. 97
+5-2-2
+Printer
+p. 100
+5-2-3
+Other Output Devices
+p. 102
+5-3
+Other Input/Output Units
+p. 103
+5-4
+Input/Output Control Methods
+p. 104
+5-5
+Input/Output Interfaces
+p. 105
+⌄
+5-5-1
+Classification of Input/Output Interfaces
+p. 105
+5-5-2
+Types of Input/Output Interfaces and their Characteristics
+p. 106
+5-5-3
+Device Driver
+p. 110
+Exercises
+p. 112
+Progress
+Progress
+Volumes and chapters
+IT Fundamentals
+1
+Hardware
+1
+Basic Configuration of Computers
+p. 13
+⌄
+1-1
+History of Computers
+p. 13
+1-2
+Five Major Units of Computers
+p. 16
+2
+Data Representation in Computers
+p. 20
+⌄
+2-1
+Data Representation
+p. 20
+2-2
+Radix and Radix Conversion
+p. 23
+2-3
+Representation Form of Data
+p. 28
+⌄
+2-3-1
+Character Data
+p. 29
+2-3-2
+Numeric Data
+p. 31
+2-3-3
+Error
+p. 41
+2-3-4
+Shift Operation
+p. 43
+3
+Central Processing Unit and Main Memory Unit
+p. 46
+⌄
+3-1
+Configuration of CPU
+p. 46
+3-2
+Main Memory Configuration
+p. 49
+⌄
+3-2-1
+Memory Devices
+p. 49
+3-2-2
+Components of Main Memory
+p. 51
+3-2-3
+Capacity Expansion of Main Memory
+p. 52
+3-3
+Instruction and Addressing
+p. 52
+⌄
+3-3-1
+Types and Configuration of Instructions
+p. 52
+3-3-2
+Execution Sequence of Instructions
+p. 54
+3-3-3
+Addressing Mode
+p. 57
+3-3-4
+Interrupt
+p. 59
+3-4
+Circuit Configuration of ALU
+p. 61
+⌄
+3-4-1
+Logic Circuit
+p. 61
+3-4-2
+Arithmetic Operation Circuit
+p. 66
+3-5
+High Speed Technologies
+p. 70
+⌄
+3-5-1
+High Speed Memory Access
+p. 70
+3-5-2
+Speeding-up of Processor
+p. 74
+4
+Auxiliary Storage
+p. 78
+⌄
+4-1
+Magnetic Disk
+p. 78
+⌄
+4-1-1
+Storage Capacity of Magnetic Disk Drive
+p. 80
+4-1-2
+Recording Area in Magnetic Disk Drive
+p. 81
+4-1-3
+Average Access Time of Magnetic Disk Drive
+p. 83
+4-2
+Optical Disc
+p. 86
+4-3
+Semiconductor Memory
+p. 89
+4-4
+Other Auxiliary Storage Media and Drives
+p. 90
+5
+Input/Output Unit
+p. 92
+⌄
+5-1
+Input Unit
+p. 92
+⌄
+5-1-1
+Devices for Entering Characters and Numbers by Using Signals
+p. 92
+5-1-2
+Device for Reading Data Written on Paper
+p. 93
+5-1-3
+Pointing Device
+p. 95
+5-1-4
+Other Input Devices
+p. 96
+5-2
+Output Unit
+p. 97
+⌄
+5-2-1
+Display
+p. 97
+5-2-2
+Printer
+p. 100
+5-2-3
+Other Output Devices
+p. 102
+5-3
+Other Input/Output Units
+p. 103
+5-4
+Input/Output Control Methods
+p. 104
+5-5
+Input/Output Interfaces
+p. 105
+⌄
+5-5-1
+Classification of Input/Output Interfaces
+p. 105
+5-5-2
+Types of Input/Output Interfaces and their Characteristics
+p. 106
+5-5-3
+Device Driver
+p. 110
+Exercises
+p. 112
+Progress
+Learning Progress
+Guest practice is temporary. Sign in to save your learning.
+Learning activity
+Year
+2026
+Lesson completions and submitted practice answers · Asia/Yangon (UTC+06:30)
+Less
+More
+Current streak
+0
+days
+Longest streak
+0
+days
+Total active days
+0
+Sign in to save meaningful study activity. Browsing alone does not count.
+Questions tried
+0
+Correct on latest try
+0
+Still practising
+0
+Total attempts
+0
+Practice by source
+ITPEC Practice
+0
+/
+525
+answered
+Historical FE
+0
+/
+271
+answered
+Textbook Exercises
+0
+/
+226
+answered
+Answered counts submitted questions once per source. Correctness and reading completion are shown separately.
+Reading
+Open Chapter 1
+Chapter 1 completion
+0
+of 5 main sections completed
+Basic Configuration of Computers
+In progress
+Data Representation in Computers
+In progress
+Central Processing Unit and Main Memory Unit
+In progress
+Auxiliary Storage
+In progress
+Input/Output Unit
+In progress
+IT Fundamentals
+· Chapter
+2
+completion
+Processing Type of Information Processing System
+In progress
+Configuration of High-reliability System
+In progress
+3-1 Evaluation of the Processing Power
+In progress
+3-2 Evaluation of Reliability
+In progress
+3-3 Evaluation of Cost Efficiency
+In progress
+4–4-1 Human Interface Technology
+In progress
+4-2–4-2-1 Screen Design and Form Design
+In progress
+4-2-2 Code Design
+In progress
+4-2-3 Human Interface Techniques
+In progress
+4-2-4 Usability Evaluation
+In progress
+5-1-1 Multimedia
+In progress
+5-1-2 Sound Processing
+In progress
+5-1-3 Still Image Processing
+In progress
+5-1-4 Moving Image Processing
+In progress
+5-1-5 Compression and Decompression of Information
+In progress
+5-2 Multimedia Application
+In progress
+IT Strategy & Management
+· Chapter
+5
+completion
+Overview through Scope Management
+In progress
+2-3 Project Time Management
+In progress
+2-4 Project Cost Management
+In progress
+2-5 Project Quality Management
+In progress
+2-6 Project Risk Management
+In progress
+2-7 Management of Other Subject Groups
+In progress
+IT Strategy & Management
+· Chapter
+6
+completion
+Overview of Service Management
+In progress
+Establishment and Improvement of Service Management System
+In progress
+ITIL
+In progress
+Method of Service Management
+In progress
+Service Management Processes
+In progress
+Relationship Process
+In progress
+Resolution Process
+In progress
+Control Process
+In progress
+Operation of Service
+In progress
+Facility Management
+In progress
+IT Strategy & Management
+· Chapter
+7
+completion
+System Audit
+In progress
+Purpose and Implementation Procedure of System Audits
+In progress
+Implementation Procedure of System Audits
+In progress
+System audit implementation (preliminary audit, main audit, evaluation, and conclusion)
+In progress
+System audit reporting
+In progress
+System audit evaluation
+In progress
+Internal Control
+In progress
+IT Governance
+In progress
+IT Strategy & Management
+· Chapter
+1
+completion
+Corporate Activities
+In progress
+Corporate Organizational Structure
+In progress
+Business Management
+In progress
+Corporate Accounting
+In progress
+Management Accounting
+In progress
+Set
+In progress
+Proposition
+In progress
+Probability
+In progress
+Statistics
+In progress
+Numerical Analysis
+In progress
+Queueing Theory
+In progress
+Graph Theory
+In progress
+OR (Operations Research)
+In progress
+IE (Industrial Engineering) Analysis Techniques
+In progress
+QC (Quality Control) Techniques
+In progress
+Business Analysis
+In progress
+Legal Affairs and Standardization
+In progress
+Security-related Laws and Regulations
+In progress
+Laws on Labor and Transactions
+In progress
+Other Related Laws and Regulations
+In progress
+Compliance
+In progress
+Standardization and Certification Systems
+In progress
+IT Fundamentals
+· Chapter
+3
+completion
+1-1 Systematic Classification of Software
+In progress
+1-2 Classification by Software License
+In progress
+2-1 Functions and Configurations of OS
+In progress
+2-2-1 Job Management
+In progress
+2-2-2 Task Management
+In progress
+2-2-3 Memory Management
+In progress
+2-2-4 Other Management Functions
+In progress
+3-1 Classification of Programming Languages
+In progress
+3-1-1 Assembly Language
+In progress
+3-1-2 Procedural Language
+In progress
+3-1-3 Object-oriented Language
+In progress
+3-1-4 Script Language
+In progress
+3-1-5 Markup Language
+In progress
+3-2 Language Processor
+In progress
+3-2-2 Service Programs
+In progress
+3-3 Program Attributes
+In progress
+4-1 Files and Records
+In progress
+4-2 File Access Methods
+In progress
+4-3 File Organization Formats
+In progress
+4-4 File Management in Small Computers
+In progress
+4-5 Backup
+In progress
+IT Fundamentals
+· Chapter
+4
+completion
+1-1 Difference Between Database and File
+In progress
+1-2-1 Data Model
+In progress
+1-2-2 Relational Model
+In progress
+1-2-3 Conceptual Design of Databases
+In progress
+1-2-4 Logical Design of Databases
+In progress
+1-2-5 Physical Design of Databases
+In progress
+1-3-1 Database Definition Function
+In progress
+1-3-2 Database Manipulation Function
+In progress
+1-3-3 Database Control Function
+In progress
+2-1-1 Definition of Database
+In progress
+2-1-2 Definition of Tables
+In progress
+2-1-3 Definition of View
+In progress
+2-1-4 Definition of Access Right
+In progress
+2-1-5 Data Storage
+In progress
+2-2-1 Reference Without Specifying Conditions
+In progress
+2-2-2 Reference With Specifying Conditions
+In progress
+2-2-3 Grouping of Data
+In progress
+2-2-4 Sorting of Data
+In progress
+2-2-5 Joining the Tables
+In progress
+2-2-6 Sub Reference (Subquery)
+In progress
+2-2-7 Other Methods of Using SQL
+In progress
+3-1 Distributed Database
+In progress
+3-2 Data Warehouse
+In progress
+3-3 Other Related Techniques
+In progress
+IT Strategy & Management
+· Chapter
+2
+completion
+Business Strategy Management
+In progress
+Corporate Strategy
+In progress
+Enterprise Strategy
+In progress
+Marketing
+In progress
+Marketing Strategy
+In progress
+Marketing Techniques
+In progress
+Business Strategy and Goals and Evaluations
+In progress
+Business Management System
+In progress
+Technological Strategy Management
+In progress
+Technological Strategy Management Techniques
+In progress
+Business Industry
+In progress
+Mission-critical Business Support System
+In progress
+Administration System and Public Information System
+In progress
+Engineering System
+In progress
+Production Process
+In progress
+Production System
+In progress
+e-business
+In progress
+EDI
+In progress
+Social Media
+In progress
+Consumer Appliances and Industrial Devices
+In progress
+Consumer Appliances
+In progress
+Industrial Devices
+In progress
+IT Fundamentals
+· Chapter
+5
+completion
+1-1 Types and Characteristics of Networks
+In progress
+1-2 Basic Configuration of a Network
+In progress
+1-3-1 Modulation Method
+In progress
+1-3-2 Synchronization Method
+In progress
+1-3-3 Error Control Method
+In progress
+1-3-4 Switching Method
+In progress
+1-3-5 Other Communication Techniques
+In progress
+1-4-1 Non-Procedure (TTY Procedure)
+In progress
+1-4-2 Basic Procedure (Basic Mode Data Transmission Control Procedure)
+In progress
+1-4-3 HDLC (High-Level Data Link Control)
+In progress
+1-5 Communication Services
+In progress
+2-1 What is Network Architecture?
+In progress
+2-2 OSI (Open Systems Interconnection)
+In progress
+2-3 TCP/IP
+In progress
+3-1 Basic Techniques of a LAN
+In progress
+3-1-1 Topology (Connection Form)
+In progress
+3-1-2 MAC (Media Access Control)
+In progress
+3-1-3 Relationship Between Connected Devices
+In progress
+3-1-4 LAN-to-LAN Connection Device
+In progress
+3-2 Other LAN Techniques
+In progress
+4-1 TCP/IP Protocol
+In progress
+4-1-1 Role of the Transport Layer
+In progress
+4-1-2 Role of the Internet Layer
+In progress
+4-1-3 Role of the Data Link Layer
+In progress
+4-2 Basic Configuration of the Internet
+In progress
+4-3 Internet Services
+In progress
+5-1 Network Operations Management
+In progress
+5-2 Network Management Techniques
+In progress
+IT Strategy & Management
+· Chapter
+3
+completion
+Overview of Information Systems Strategy
+In progress
+Total Computerization Planning
+In progress
+Total optimization planning
+In progress
+Computerization Investment Planning
+In progress
+Implementation of Information Systems Strategy
+In progress
+Business Process and Solution Business
+In progress
+Solution Business
+In progress
+Information Systems Planning
+In progress
+Planning of computerization initiative
+In progress
+Planning of computerization
+In progress
+Requirements Definition Process / Analysis
+In progress
+Procurement
+In progress
+Decision of procurement method
+In progress
+IT Strategy & Management
+· Chapter
+4
+completion
+System Development Technology (SLCP)
+In progress
+System Development Process
+In progress
+System Requirements Definition Process
+In progress
+System Architectural Design Process
+In progress
+Implementation Process
+In progress
+System Integration Process
+In progress
+System Qualification Testing Process
+In progress
+System Installation Process
+In progress
+System Acceptance Support Process
+In progress
+Software Implementation Process
+In progress
+Software Requirements Definition Process
+In progress
+Software Architectural Design Process
+In progress
+Software Detailed Design Process
+In progress
+Software Construction Process
+In progress
+Software Integration Process
+In progress
+Software Qualification Testing Process
+In progress
+Software Installation / Acceptance Support Process
+In progress
+Maintenance Process
+In progress
+Disposal Process
+In progress
+Software Development Model
+In progress
+Agile
+In progress
+Software Reuse
+In progress
+Structured Design
+In progress
+Object-Oriented Design
+In progress
+Development Process
+In progress
+Intellectual Property Application Management
+In progress
+Development Environment Management
+In progress
+Configuration Management
+In progress
+Change Management
+In progress
+Web Applications
+In progress
+Web Application Development
+In progress
+IT Fundamentals
+· Chapter
+6
+completion
+1-1 Concept of Information Security
+In progress
+1-1-1 Assets
+In progress
+1-1-2 Threats (or Perils)
+In progress
+1-1-3 Vulnerabilities (or Hazards)
+In progress
+1-2-1 Cryptography
+In progress
+1-2-2 Authentication Technique
+In progress
+1-2-3 PKI (Public Key Infrastructure)
+In progress
+1-3-1 Information Security Management
+In progress
+1-3-2 Risk Management
+In progress
+1-4-1 Information Security Agencies
+In progress
+1-4-2 Information Security Evaluation Criteria
+In progress
+2-1 Human Security Measures
+In progress
+2-2 Technical Security Measures
+In progress
+2-3 Physical Security Measures
+In progress
+2-4-1 Secure Protocols
+In progress
+2-4-2 Network Security
+In progress
+2-4-3 Database Security
+In progress
+2-4-4 Application Security
+In progress
+2-4-5 Secure OS
+In progress
+IT Fundamentals
+· Chapter
+7
+completion
+Data Structure
+In progress
+List
+In progress
+Stack and Queue
+In progress
+Queue
+In progress
+Tree Structure
+In progress
+Practical Use of Binary Tree
+In progress
+Balanced Tree
+In progress
+Basic Algorithm
+In progress
+Three Basic Structures
+In progress
+Data Search Process
+In progress
+Binary Search
+In progress
+Hash Search Algorithm
+In progress
+Computational Complexity
+In progress
+Data Sorting Process
+In progress
+Selection Sort
+In progress
+Bubble Sort
+In progress
+Insertion Sort
+In progress
+Quick Sort
+In progress
+Other Algorithms
+In progress
+Graph Processing
+In progress
+Numerical Processing
+In progress
+File Processing
+In progress
+Algorithm Design
+In progress
+Question history
+No answers yet.
+Bookmarked questions
+(
+0
+)
+Save a question during practice to find it here.
+Bookmarked lessons
+Your highlights
+Select text in a lesson and choose “Save highlight”.
+Sign in with Google to save your learning across devices.
+Continue with Google
+Your progress belongs to you
+Learning is always available without registration. Guest answers are kept in memory for this visit and are never saved to localStorage.
+Google sign-in saves submitted attempts, bookmarks, highlights, lesson completions, reader settings and periodic reading checkpoints. Offline changes stay in memory and retry when the connection returns. Wait for “Synced” before closing or navigating away; unsynced changes are lost on reload or sign-out.
+Download my progress
+Keep the downloaded file private: it contains your learning history. Restore from a file is not available in this pilot.
+Saved progress requires JavaScript.
+Chapter 1
+.
+ITPEC FE Textbook
+Learn with Haru
+Your reading & progress
+Figure
+×
+←
+→
+Actual size
+Open original ↗

@@ -1,0 +1,2526 @@
+{
+  "schemaVersion": 1,
+  "domainId": "db",
+  "items": [
+    {
+      "id": "db.sql.q01",
+      "topicId": "db.sql",
+      "paper": "A",
+      "difficulty": 1,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "မှတ်တမ်းတွေကို ဖတ်ရှုချင်ရင် ဘယ် SQL စာကြောင်း သုံးမလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "SELECT"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "INSERT"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "UPDATE"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "DELETE"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "SELECT က ဇယားကနေ မှတ်တမ်းတွေကို ဖတ်ရှုပြတယ်။ INSERT က အသစ်ထည့်၊ UPDATE က ပြင်ဆင်၊ DELETE က ဖျက်တာဖြစ်တယ်။ ဖတ်ရှုမှုအတွက် SELECT ပဲ သုံးရပါတယ်။"
+      },
+      "trapTag": "wrong-clause",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.sql.q02",
+      "topicId": "db.sql",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "အုပ်စုမခွဲခင် မှတ်တမ်းတွေကို စစ်ထုတ်ချင်ရင် ဘယ်အပိုင်း သုံးမလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "WHERE"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "HAVING"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "GROUP BY"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "ORDER BY"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "WHERE က အုပ်စုခွဲမယ့် မှတ်တမ်းတွေကို အရင်စစ်ထုတ်တယ်။ HAVING က အုပ်စုခွဲပြီးမှ အုပ်စုတွေကို စစ်ထုတ်တာမို့ အစဉ်ကို မှတ်ထားရမယ်။"
+      },
+      "trapTag": "where-vs-having",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.sql.q03",
+      "topicId": "db.sql",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "အုပ်စုခွဲပြီးနောက် အုပ်စုတွေကို စစ်ထုတ်ဖို့ ဘယ်အပိုင်း သုံးရမလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "WHERE"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "HAVING"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "SELECT"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "FROM"
+          }
+        }
+      ],
+      "answerId": "B",
+      "explain": {
+        "my": "HAVING က GROUP BY ပြီးနောက် ထွက်လာတဲ့ အုပ်စုတွေကို စစ်ထုတ်တယ်။ COUNT လို ရေတွက်ချက်က အုပ်စုဖြစ်ပြီးမှ ရှိတာမို့ HAVING မှာပဲ ရေးနိုင်ပါတယ်။"
+      },
+      "trapTag": "where-vs-having",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.sql.q04",
+      "topicId": "db.sql",
+      "paper": "A",
+      "difficulty": 3,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "COUNT(*) > 3 ဆိုတဲ့ ရေတွက်ချက်အခြေချက် ဘယ်နေရာမှာ ရေးသင့်လဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "WHERE ထဲ"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "HAVING ထဲ"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "FROM ထဲ"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "SELECT ထဲ"
+          }
+        }
+      ],
+      "answerId": "B",
+      "explain": {
+        "my": "ရေတွက်ချက်က အုပ်စုခွဲပြီးမှ ထွက်လာတယ်။ ဒါကြောင့် အုပ်စုကို စစ်ထုတ်တဲ့ HAVING ထဲမှာပဲ ရေးရတယ်။ WHERE ထဲမှာ ရေးရင် မှတ်တမ်းမခွဲခင် ဖြစ်နေလို့ မမှန်ပါဘူး။"
+      },
+      "trapTag": "aggregate-in-where",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.sql.q05",
+      "topicId": "db.sql",
+      "paper": "A",
+      "difficulty": 3,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ဇယားနှစ်ခုကို တွဲဖက်ရာမှာ အခြေချချက် မပါရင် ဘာဖြစ်မလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "မှတ်တမ်းတိုင်း တွဲသွားမယ်"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "ရလဒ် ဗလာဖြစ်မယ်"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "error တက်မယ်"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "ပထမဇယားပဲ ပြမယ်"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "တွဲဖက်ရမယ့် အခြေချချက်မပါရင် ပထမဇယားက မှတ်တမ်းတိုင်းကို ဒုတိယဇယားက မှတ်တမ်းတိုင်းနဲ့ တွဲသွားတယ်။ ဒါကို Cartesian product လို့ ခေါ်ပြီး ရလဒ် အရေအတွက် အများကြီး ပွတ်သွားတယ်။"
+      },
+      "trapTag": "missing-join-condition",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.sql.q06",
+      "topicId": "db.sql",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "မှတ်တမ်းအရေအတွက် လျှော့ချပြီး ထပ်နေတဲ့ တန်ဖိုးတွေ ဖယ်ချင်ရင် ဘာသုံးမလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "DISTINCT"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "INSERT"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "WHERE"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "JOIN"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "DISTINCT က ရလဒ်ထဲမှာ ထပ်နေတဲ့ တန်ဖိုးတွေကို တစ်ကြိမ်စီပဲ ထားပေးတယ်။ မှတ်တမ်းအရေအတွက် လျော့သွားပေမယ့် မူရင်းဇယားကတော့ မပြောင်းပါဘူး။"
+      },
+      "trapTag": "wrong-clause",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.sql.q07",
+      "topicId": "db.sql",
+      "paper": "A",
+      "difficulty": 1,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ရလဒ်ကို အသေးစဉ်ကနေ အကြီးဆုံးအထိ စီချင်ရင် ဘာထည့်ရမလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "ORDER BY ASC"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "ORDER BY DESC"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "GROUP BY ASC"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "SORT BY ASC"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "ORDER BY က ရလဒ်ကို စီပေးတယ်။ ASC က အသေးကနေ အကြီးဆုံးအထိ ဖြစ်ပြီး DESC က အပြန်ဖြစ်တယ်။ စီမယ့် ကော်လံအမည်ကို ရေးပြီးမှ ASC ထည့်ရပါတယ်။"
+      },
+      "trapTag": "sort-direction",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.sql.q08",
+      "topicId": "db.sql",
+      "paper": "A",
+      "difficulty": 1,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ဇယားထဲ အသစ်တစ်ကြောင်း ထည့်ချင်ရင် ဘယ်စာကြောင်း သုံးမလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "INSERT"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "UPDATE"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "SELECT"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "DELETE"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "INSERT က ဇယားထဲ အသစ်တစ်ကြောင်း ထည့်တယ်။ UPDATE က ရှိပြီးသားကို ပြင်ဆင်တာဖြစ်လို့ မှတ်တမ်းအသစ်မဖြစ်ဘူး။ နှစ်ခုကို ရောမှတ်တတ်တာက အမှားအများဆုံးပါ။"
+      },
+      "trapTag": "insert-vs-update",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.sql.q09",
+      "topicId": "db.sql",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ရှိပြီးသား မှတ်တမ်းရဲ့ တန်ဖိုးကို ပြောင်းချင်ရင် ဘယ်စာကြောင်း သုံးမလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "UPDATE"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "INSERT"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "SELECT"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "CREATE"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "UPDATE က ရှိပြီးသား မှတ်တမ်းရဲ့ တန်ဖိုးတွေကို ပြောင်းလဲပေးတယ်။ မှတ်တမ်းအသစ်မထည့်ဘူး။ ဘယ်မှတ်တမ်းကို ပြင်မလဲဆိုတာ WHERE နဲ့ သတ်မှတ်ရတာကို မမေ့ပါနဲ့။"
+      },
+      "trapTag": "insert-vs-update",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.sql.q10",
+      "topicId": "db.sql",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "INNER JOIN က ဘယ်မှတ်တမ်းတွေကို ပြန်ပေးသလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "ကီးတူတာပဲ"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "ဇယားနှစ်ခုလုံး"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "ဘယာကီးတာပဲ"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "ပထမဇယားပဲ"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "INNER JOIN က နှစ်ခုလုံးမှာ တူညီတဲ့ကီးရှိတဲ့ မှတ်တမ်းတွေကိုပဲ ပြန်ပေးတယ်။ တစ်ဘက်မှာပဲ ရှိတာကို ထည့်ချင်ရင် OUTER JOIN သုံးရမယ်။"
+      },
+      "trapTag": "join-type",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.norm.q01",
+      "topicId": "db.norm",
+      "paper": "A",
+      "difficulty": 1,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ကော်လံတစ်ခုထဲမှာ ဖုန်းနံပါတ်နှစ်ခု ထည့်ထားရင် ဘယ် normal form ချိုးဖောက်လဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "1NF"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "2NF"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "3NF"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "BCNF"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "1NF က ဆဲလ်တိုင်းမှာ ခွဲလို့မရတဲ့ တန်ဖိုးတစ်ခုတည်း ရှိရမယ်လို့ ဆိုတယ်။ ဖုန်းနံပါတ်နှစ်ခုကို တစ်ဆဲလ်တည်းထားရင် အရင်ဆုံး 1NF ချိုးဖောက်ဖြစ်တယ်။"
+      },
+      "trapTag": "list-in-one-cell",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.norm.q02",
+      "topicId": "db.norm",
+      "paper": "A",
+      "difficulty": 3,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ကီးနှစ်ခုပေါင်းထားရင် တစ်ခုတည်းကနေ အခြားကော်လံကို ဆုံးဖြတ်နေတာ ဘာချိုးဖောက်လဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "1NF"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "2NF"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "3NF"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "4NF"
+          }
+        }
+      ],
+      "answerId": "B",
+      "explain": {
+        "my": "2NF က composite key ရဲ့ တစ်စိတ်တစ်ပိုင်းပေါ် ကီးမဟုတ်တဲ့ ကော်လံ မမူတည်ရဘူးလို့ ဆိုတယ်။ တစ်စိတ်တစ်ပိုင်းပေါ် မူတည်နေရင် partial dependency ဖြစ်ပြီး 2NF ချိုးဖောက်တယ်။"
+      },
+      "trapTag": "partial-dependency",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.norm.q03",
+      "topicId": "db.norm",
+      "paper": "A",
+      "difficulty": 3,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ကီးမဟုတ်တဲ့ A က B ကို၊ B က C ကို ဆုံးဖြတ်နေရင် ဘာချိုးဖောက်လဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "1NF"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "2NF"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "3NF"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "DOM"
+          }
+        }
+      ],
+      "answerId": "C",
+      "explain": {
+        "my": "ကီးမဟုတ်တာတွေကြား ဆင့်ပွားမူတည်မှု ရှိနေရင် 3NF ချိုးဖောက်တယ်။ C က ကီးပေါ် တိုက်ရိုက်မဟုတ်ဘဲ B ကနေ ဆင့်ပွား မူတည်နေတာဖြစ်တယ်။"
+      },
+      "trapTag": "transitive-dependency",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.norm.q04",
+      "topicId": "db.norm",
+      "paper": "A",
+      "difficulty": 1,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ပုံမှန်ဖြစ်စေခြင်းရဲ့ အဓိက ရည်ရွယ်ချက်က ဘာလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "ထပ်နေမှု လျှော့ချ"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "မှတ်တမ်း ပိုထည့်"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "ကော်လံ ပိုများ"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "မှတ်တမ်း ဖျက်ပစ်"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "ပုံမှန်ဖြစ်စေခြင်းက ထပ်နေတဲ့ အချက်အလက်တွေကို လျှော့ချဖို့ ဖြစ်တယ်။ ဒါကြောင့် update anomaly လို ပြဿနာတွေ လျော့ပြီး ဒေတာ ညီညွတ်မှု ပိုကောင်းတယ်။"
+      },
+      "trapTag": "normalization-goal",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.norm.q05",
+      "topicId": "db.norm",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ပထမဆုံး ချိုးဖောက်နေတာ 1NF ဖြစ်နေရင် ဘာလုပ်ရမလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "မှတ်တမ်း ခွဲပါ"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "ဇယား ဖျက်ပါ"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "ကီး ပြောင်းပါ"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "3NF ကနေ စပါ"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "1NF မပြည့်ရင် မှတ်တမ်းကို ခွဲပြီး တန်ဖိုးတစ်ခုစီ သီးသန့်ဆဲလ်ထဲ ထည့်ရမယ်။ အောက်အဆင့်ကို မကျော်ဘဲ အစကနေ တဆင့်ချင်း ပြင်ရပါတယ်။"
+      },
+      "trapTag": "normalization-order",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.norm.q06",
+      "topicId": "db.norm",
+      "paper": "A",
+      "difficulty": 4,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ဆုံးဖြတ်သူတိုင်းက ကီးဖြစ်ရမယ်လို့ ဆိုတဲ့ အဆင့်က ဘာလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "2NF"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "3NF"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "BCNF"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "1NF"
+          }
+        }
+      ],
+      "answerId": "C",
+      "explain": {
+        "my": "BCNF က 3NF ထက် တင်းကျပ်ပြီး မူတည်မှုတိုင်းရဲ့ ဆုံးဖြတ်သူက ကီး သို့မဟုတ် superkey ဖြစ်ရမယ်လို့ ဆိုတယ်။ ကီးမဟုတ်တဲ့ ဆုံးဖြတ်သူ ရှိနေရင် BCNF မပြည့်ဘူး။"
+      },
+      "trapTag": "bcnf-rule",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.norm.q07",
+      "topicId": "db.norm",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "A က B ကို၊ B က C ကို ဆုံးဖြတ်ရင် A က C ကို ဆုံးဖြတ်တာ ဘာလို့ခေါ်လဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "ဆင့်ပွားမူတည်မှု"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "တစ်စိတ်တစ်ပိုင်း မူတည်မှု"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "ပြန်လည်မူတည်မှု"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "အပြန်အလှန် မူတည်မှု"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "ကီးမဟုတ်တာတွေကြား ဆင့်ပွားဖြစ်နေတဲ့ မူတည်မှုကို transitive dependency လို့ ခေါ်တယ်။ 3NF က ဒီလို ဆင့်ပွားမှုကို ဖယ်ရှားတာဖြစ်တယ်။"
+      },
+      "trapTag": "transitive-dependency",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.norm.q08",
+      "topicId": "db.norm",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "composite key ရဲ့ တစ်စိတ်တစ်ပိုင်းပေါ် မူတည်နေတာ ဘာလို့ခေါ်လဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "တစ်စိတ်တစ်ပိုင်း မူတည်မှု"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "ဆင့်ပွား မူတည်မှု"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "အပြည့် မူတည်မှု"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "ထပ်နေ မူတည်မှု"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "ကီးတစ်ခုလုံးပေါ် မဟုတ်ဘဲ တစ်စိတ်တစ်ပိုင်းပေါ်ပဲ မူတည်နေရင် partial dependency ခေါ်တယ်။ ဒါက 2NF ကို ချိုးဖောက်တဲ့ အဓိက အကြောင်းဖြစ်တယ်။"
+      },
+      "trapTag": "partial-dependency",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.norm.q09",
+      "topicId": "db.norm",
+      "paper": "A",
+      "difficulty": 1,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ခွဲလို့မရတဲ့ တန်ဖိုးတစ်ခုတည်းကို ဘာလို့ခေါ်လဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "atomic value"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "composite value"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "null value"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "derived value"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "ခွဲလို့မရတဲ့ တန်ဖိုးတစ်ခုတည်းကို atomic value လို့ ခေါ်တယ်။ 1NF က ဆဲလ်တိုင်းမှာ ဒီလို တန်ဖိုးမျိုးပဲ ရှိရမယ်လို့ တောင်းဆိုတယ်။"
+      },
+      "trapTag": "atomic-value",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.norm.q10",
+      "topicId": "db.norm",
+      "paper": "A",
+      "difficulty": 3,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "အချက်အလက် တစ်နေရာမှာပဲ ပြင်ရမယ့်အစား နေရာများစွာ ပြင်ရတာ ဘာပြဿနာလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "update anomaly"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "insert anomaly"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "delete anomaly"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "join anomaly"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "ထပ်နေတဲ့ အချက်အလက်ကြောင့် တစ်နေရာပြင်ရင် တခြားနေရာ ကျန်နေတတ်တယ်။ ဒါကို update anomaly လို့ ခေါ်ပြီး ပုံမှန်ဖြစ်စေခြင်းက ဒီပြဿနာကို ကာကွယ်ပေးတယ်။"
+      },
+      "trapTag": "update-anomaly",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.key.q01",
+      "topicId": "db.key",
+      "paper": "A",
+      "difficulty": 1,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "မူလကီးရဲ့ ဂုဏ်သတ္တိက ဘာလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "ထပ်မရ၊ null မရ"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "ထပ်လို့ရ၊ null ရ"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "ထပ်မရ၊ null ရ"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "ထပ်လို့ရ၊ null မရ"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "primary key က မှတ်တမ်းတစ်ခုကို ထူးခြားစွာ ဖော်ထုတ်ရတာမို့ တန်ဖိုးထပ်လို့မရဘူး။ မသိသေးတဲ့ တန်ဖိုးလည်း မဖြစ်ရလို့ null လည်း မခွင့်ပြုပါဘူး။"
+      },
+      "trapTag": "primary-key-null",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.key.q02",
+      "topicId": "db.key",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ပြင်ပကီးက ဘာကို ညွှန်းသလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "အခြားဇယားရဲ့ ကီး"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "ကိုယ့်ဇယားရဲ့ ကီး"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "မည်သည့်ကီးမဆို"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "ဇယားအမည်ကိုပဲ"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "foreign key က အခြားဇယားရဲ့ primary key ကို ကိုးကားတယ်။ ရည်ညွှန်းရာဇယားမှာ မရှိတဲ့တန်ဖိုးကို ထည့်လို့မရဘူး။ ဒီနည်းနဲ့ ဇယားနှစ်ခု ဆက်စပ်မှု ဖြစ်တယ်။"
+      },
+      "trapTag": "foreign-key-target",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.key.q03",
+      "topicId": "db.key",
+      "paper": "A",
+      "difficulty": 3,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "A က B ကို၊ B က C ကို ဆုံးဖြတ်ရင် A က C ကိုပါ ဆုံးဖြတ်တာ ဘာ့ကြောင့်လဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "ဆင့်ပွားမှုကြောင့်"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "ထပ်နေမှုကြောင့်"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "null ကြောင့်"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "join ကြောင့်"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "မူတည်မှုက ဆင့်ပွားဖြစ်တတ်တယ်။ A က B ကို ဆုံးဖြတ်ပြီး B က C ကို ဆုံးဖြတ်ရင် A က C ကိုပါ ဆုံးဖြတ်သလို ဖြစ်တယ်။ closure ရှာတဲ့အခါ ဒီဆင့်ပွားကို ထည့်ရမယ်။"
+      },
+      "trapTag": "closure-transitivity",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.key.q04",
+      "topicId": "db.key",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "A က B ကို ဆုံးဖြတ်တဲ့အခါ A ကို ဘာလို့ခေါ်လဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "ဆုံးဖြတ်သူ"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "ဆုံးဖြတ်ခံရသူ"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "ဖောက်သည်"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "အုပ်စု"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "မူတည်မှုတစ်ခုမှာ ဘယ်ကော်လံက ဆုံးဖြတ်သလဲဆိုတာ သိဖို့ လိုတယ်။ A က B ကို ဆုံးဖြတ်ရင် ဆိုရင် A က determinant ဖြစ်ပြီး B က dependent ဖြစ်တယ်။"
+      },
+      "trapTag": "determinant-role",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.key.q05",
+      "topicId": "db.key",
+      "paper": "A",
+      "difficulty": 1,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ကော်လံနှစ်ခု ပေါင်းပြီး ဖွဲ့ထားတဲ့ ကီးကို ဘာခေါ်လဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "composite key"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "single key"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "null key"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "foreign key"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "ကော်လံနှစ်ခု သို့မဟုတ် နှစ်ခုထက်ပိုပြီး ပေါင်းဖွဲ့ထားတဲ့ ကီးကို composite key လို့ ခေါ်တယ်။ 2NF စစ်တဲ့အခါ ဒီကီးရဲ့ တစ်စိတ်တစ်ပိုင်းကို စစ်ရတယ်။"
+      },
+      "trapTag": "composite-key",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.key.q06",
+      "topicId": "db.key",
+      "paper": "A",
+      "difficulty": 3,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "primary key အဖြစ် ရွေးနိုင်တဲ့ အနည်းဆုံး ကော်လံအစုံကို ဘာခေါ်လဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "candidate key"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "superkey"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "foreign key"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "alternate key"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "မှတ်တမ်းကို ထူးခြားစွာ ဖော်ထုတ်နိုင်ပြီး အပိုကော်လံမပါတဲ့ အနည်းဆုံးအစုံကို candidate key လို့ ခေါ်တယ်။ superkey က အပိုကော်လံပါနိုင်တာကြောင့် အနည်းဆုံး မဟုတ်ဘူး။"
+      },
+      "trapTag": "candidate-vs-superkey",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.key.q07",
+      "topicId": "db.key",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "တန်ဖိုးတူတဲ့ မှတ်တမ်းတိုင်းမှာ အခြားတန်ဖိုးလည်း တူနေရင် ဘာရှိတယ်လို့ ဆိုလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "မူတည်မှု"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "ထပ်နေမှု"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "ကွဲလွဲမှု"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "အစီအစဉ်"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "ဒါက functional dependency ရဲ့ အဓိပ္ပာယ်ပါ။ တစ်ကြိမ်တူရုံနဲ့ မပြီးဘူး၊ တူညီတဲ့ တန်ဖိုးရှိတဲ့ မှတ်တမ်းအားလုံးမှာ နောက်တန်ဖိုးလည်း တူရမယ်။"
+      },
+      "trapTag": "functional-dependency-def",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.key.q08",
+      "topicId": "db.key",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "foreign key ထဲ ရည်ညွှန်းရာဇယားမှာ မရှိတဲ့ တန်ဖိုးထည့်ရင် ဘာဖြစ်မလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "ငြင်းပယ်ခံရမယ်"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "အလိုလို ဖန်တီးသွားမယ်"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "null ဖြစ်သွားမယ်"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "ဘာမှ မဖြစ်ဘူး"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "foreign key က ရည်ညွှန်းရာဇယားက အချက်အလက်ပေါ် မူတည်တယ်။ မရှိတဲ့တန်ဖိုးထည့်ရင် database က ငြင်းပယ်တယ်။ ဒါကြောင့် မှတ်တမ်း ဖျက်ရာမှာလည်း စဉ်းစားရတယ်။"
+      },
+      "trapTag": "foreign-key-reject",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.key.q09",
+      "topicId": "db.key",
+      "paper": "A",
+      "difficulty": 3,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "အပိုကော်လံပါတဲ့ကီးနဲ့ အနည်းဆုံးကီး ကွာခြားချက်က ဘာလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "အပိုကော်လံ ပါမပါ"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "null ခွင့်ပြုမပြု"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "ဇယားကို တွဲမတွဲ"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "ကီး ထပ်မထပ်"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "superkey က ထူးခြားစွာ ဖော်ထုတ်နိုင်ပေမယ့် အပိုကော်လံ ပါနိုင်တယ်။ candidate key က အပိုမပါတဲ့ အနည်းဆုံးအစုံဖြစ်တယ်။ ဒီကွာခြားချက်ကို မှတ်ထားရင် မေးခွန်းတွေ လွယ်တယ်။"
+      },
+      "trapTag": "candidate-vs-superkey",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.key.q10",
+      "topicId": "db.key",
+      "paper": "A",
+      "difficulty": 3,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "မူတည်မှုအားလုံး ရှာရာမှာ ဘာလုပ်ရမလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "ဆင့်ပွား ထပ်ထည့်"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "ကော်လံ ဖျက်ပစ်"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "ဇယား ပြန်ဖန်တီး"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "ကီးကို ဖျက်ပစ်"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "ပေးထားတဲ့ မူတည်မှုတွေကနေ တိုက်ရိုက်မပါတဲ့ ဆက်ဆံရေးတွေကို ဆင့်ပွား ထပ်ထည့်ရမယ်။ အစုံ မပြောင်းတော့မချင်း ထပ်လုပ်နေရတယ်။ ဒါမှ ကီးကို မှန်စွာ သတ်မှတ်နိုင်တယ်။"
+      },
+      "trapTag": "closure-transitivity",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.txn.q01",
+      "topicId": "db.txn",
+      "paper": "A",
+      "difficulty": 1,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ACID ထဲက A က ဘာကို ဆိုလိုသလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "အားလုံး သို့မဟုတ် ဘာမှ"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "အမြဲ တူညီ"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "ခွဲခြား လုပ်ဆောင်"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "အမြဲ ကျန်ရှိ"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "A က Atomicity ဖြစ်ပြီး အားလုံးပြီးမှသာ အတည်ဖြစ်တယ်လို့ ဆိုလိုတယ်။ တစ်ခုခု မပြီးရင် အကုန်ပြန်ဖျက်တယ်။ all-or-nothing လို့ မှတ်လို့ရပါတယ်။"
+      },
+      "trapTag": "acid-letter",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.txn.q02",
+      "topicId": "db.txn",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ငွေလွှဲရာမှာ တစ်ဘက်ပဲ ပြင်သွားရင် ဘာလုပ်ရမလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "အကုန် ပြန်ဖျက်"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "တစ်ဘက်ကို ဆက်ပြင်"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "ထားလိုက်ပါ"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "အသစ် ထပ်ထည့်"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "ငွေလွှဲက နှစ်ဘက်လုံး ပြင်ရမယ့် လုပ်ဆောင်ချက်ပါ။ တစ်ဘက်ပဲ ပြီးရင် atomicity ချိုးဖောက်ဖြစ်တယ်။ ဒါကြောင့် အကုန်ပြန်ဖျက်ပြီး အစကနေ ပြန်လုပ်ရတယ်။"
+      },
+      "trapTag": "atomicity-violation",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.txn.q03",
+      "topicId": "db.txn",
+      "paper": "A",
+      "difficulty": 1,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ပြင်ဆင်မှုကို အပြီးအပိုင် သိမ်းချင်ရင် ဘာလုပ်ရမလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "commit လုပ်"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "rollback လုပ်"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "select လုပ်"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "join လုပ်"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "commit လုပ်လိုက်ရင် အပြောင်းအလဲ အတည်ဖြစ်ပြီး အမြဲတမ်း ကျန်တယ်။ rollback ကတော့ မပြီးခင် ပြန်ဖျက်တာဖြစ်လို့ နှစ်ခုကို မရောမှတ်ပါနဲ့။"
+      },
+      "trapTag": "commit-vs-rollback",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.txn.q04",
+      "topicId": "db.txn",
+      "paper": "A",
+      "difficulty": 1,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "လုပ်ဆောင်ချက် မှားသွားရင် အရင်အခြေအနေကို ပြန်ယူချင်ရင် ဘာလုပ်ရမလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "rollback လုပ်"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "commit လုပ်"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "insert လုပ်"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "update လုပ်"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "rollback က လုပ်ဆောင်ချက်ကို ပြန်ဖျက်ပြီး အရင်အခြေအနေကို ပြန်ယူပေးတယ်။ commit လုပ်ပြီးရင်တော့ ပြန်ဖျက်လို့ မရတော့ဘူး။ မှားရင် အစကနေ ပြန်လုပ်ရတယ်။"
+      },
+      "trapTag": "commit-vs-rollback",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.txn.q05",
+      "topicId": "db.txn",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ပါဝါပျက်သွားပေမယ့် commit ထားတဲ့ ရလဒ် ကျန်နေတာ ဘယ်ဂုဏ်သတ္တိလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "durability"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "isolation"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "consistency"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "atomicity"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "Durability က အတည်ပြုပြီးသား အပြောင်းအလဲ ပါဝါပျက်လည်း မပျောက်ကြောင်း အာမခံတယ်။ မှတ်တမ်းကနေ ပြန်ဖတ်ပြီး ရလဒ်ကို ပြန်တည်ဆောက်တယ်။"
+      },
+      "trapTag": "acid-letter",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.txn.q06",
+      "topicId": "db.txn",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "တခြား လုပ်ဆောင်ချက်က အလယ်အလတ် အခြေအနေ မမြင်စေချင်ရင် ဘယ်ဂုဏ်သတ္တိ လိုသလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "isolation"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "durability"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "atomicity"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "consistency"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "Isolation က တပြိုင်နက် လုပ်နေတဲ့ လုပ်ဆောင်ချက်တွေ အချင်းချင်း မရောစေဘူး။ တစ်ခု မပြီးခင် တခြားက မမြင်ရဘူး။ ဒါကြောင့် အလယ်အလတ်ရလဒ် မမြင်ရဘူး။"
+      },
+      "trapTag": "isolation-def",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.txn.q07",
+      "topicId": "db.txn",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "လုပ်ဆောင်ချက် မတိုင်ခင်နဲ့ ပြီးနောက် စည်းမျဉ်းတွေ မပျက်ရဘူးဆိုတာ ဘယ်ဂုဏ်သတ္တိလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "consistency"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "isolation"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "durability"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "atomicity"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "Consistency က ဒေတာစည်းမျဉ်းတွေကို မပျက်စေဘူး။ လက်ကျန်မလုံလောက်ရင် ငွေလွှဲ မအောင်မြင်ရဘူးဆိုတာ ဒီဂုဏ်သတ္တိရဲ့ ဥပမာပါ။ စည်းမျဉ်းချိုးဖောက်ရင် ငြင်းပယ်တယ်။"
+      },
+      "trapTag": "consistency-def",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.txn.q08",
+      "topicId": "db.txn",
+      "paper": "A",
+      "difficulty": 3,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ငွေထုတ်ပြီး မှတ်တမ်းမတင်မိရင် ဘာဖြစ်သင့်လဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "နှစ်ခုလုံး ပြန်ဖျက်"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "ငွေထုတ်တာ ထားပါ"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "မှတ်တမ်းပဲ ထည့်"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "နောက်တစ်ကြိမ် လုပ်"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "နှစ်ခုလုံးက တစ်ခုတည်းသော လုပ်ဆောင်ချက်ထဲပါတယ်။ တစ်ခု မပြီးရင် atomicity အရ အကုန်ပြန်ဖျက်ရမယ်။ တစ်ခုကိုပဲ ထားလိုက်ရင် ဒေတာ မမှန်တော့ဘူး။"
+      },
+      "trapTag": "atomicity-violation",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.txn.q09",
+      "topicId": "db.txn",
+      "paper": "A",
+      "difficulty": 1,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ACID ထဲက D က ဘာကို ဆိုလိုသလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "အမြဲ ကျန်ရှိ"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "အားလုံး သို့မဟုတ် ဘာမှ"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "ခွဲခြား လုပ်ဆောင်"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "စည်းမျဉ်း စောင့်"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "D က Durability ဖြစ်ပြီး အတည်ပြုပြီးသား ရလဒ် အမြဲကျန်ရှိတယ်လို့ ဆိုလိုတယ်။ ဆာဗာ ပျက်လည်း မှတ်တမ်းကနေ ပြန်ရနိုင်တယ်။ ဒီဂုဏ်သတ္တိကို တိုတိုနဲ့ D လို့ ခေါ်တယ်။"
+      },
+      "trapTag": "acid-letter",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.txn.q10",
+      "topicId": "db.txn",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "လုပ်ဆောင်ချက် အောင်မြင်ပြီးရင် ဘာလုပ်ရမလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "commit လုပ်"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "rollback လုပ်"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "ဖျက်ပစ်"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "ထားလိုက်ပါ"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "အောင်မြင်ပြီးရင် commit လုပ်ပြီး အပြောင်းအလဲကို အတည်ဖြစ်စေရမယ်။ commit မလုပ်ရင် အခြားသူ မမြင်ရသလို ပါဝါပျက်ရင် ပျောက်နိုင်တယ်။"
+      },
+      "trapTag": "commit-vs-rollback",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.lock.q01",
+      "topicId": "db.lock",
+      "paper": "A",
+      "difficulty": 1,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ဇယားကို ဖတ်ရုံဆိုရင် ဘယ်လော့ချ ယူရမလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "shared lock"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "exclusive lock"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "dead lock"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "row lock"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "ဖတ်ရုံဆိုရင် shared lock ယူရပါတယ်။ ဒီလော့ချကို အခြားဖတ်သူတွေလည်း အတူယူနိုင်တယ်။ ရေးမယ်ဆိုမှ exclusive lock လိုအပ်တယ်။ ဖတ်ရုံနဲ့ တခြားသူကို မပိတ်ဘူး။"
+      },
+      "trapTag": "shared-vs-exclusive",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.lock.q02",
+      "topicId": "db.lock",
+      "paper": "A",
+      "difficulty": 1,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ဒေတာကို ပြင်ဆင်ရေးလုပ်မယ်ဆိုရင် ဘယ်လော့ချ လိုအပ်လဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "exclusive lock"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "shared lock"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "read lock"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "no lock"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "ရေးရေးလုပ်ဆောင်ချက်က exclusive lock ယူရတယ်။ ဒီလော့ချကိုင်ထားရင် အခြားသူ ဖတ်လို့ရော ရေးလို့ရော မရတော့ဘူး။ ဒါကြောင့် တစ်ဦးတည်းပဲ ပြင်နိုင်တယ်။"
+      },
+      "trapTag": "shared-vs-exclusive",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.lock.q03",
+      "topicId": "db.lock",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ဖတ်နေသူ နှစ်ယောက်က shared lock ကို အတူယူလို့ရသလား။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "ရပါတယ်"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "မရပါဘူး"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "တစ်ယောက်ပဲ"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "အခြေအနေပေါ် မူတည်"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "ရပါတယ်။ shared lock က ဖတ်သူအချင်းချင်း မပဋိပက္ခဖြစ်ဘူး။ ဒါပေမယ့် ရေးမယ့်သူကတော့ စောင့်ရတယ်။ ဒီအချက်က concurrency ကို နားလည်ဖို့ အရေးကြီးတယ်။"
+      },
+      "trapTag": "shared-lock-compat",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.lock.q04",
+      "topicId": "db.lock",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "တစ်ယောက်က တစ်ဦးတည်းသုံးလော့ချ ကိုင်ထားရင် အခြားသူ ဘာလုပ်နိုင်လဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "စောင့်ရမယ်"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "ဖတ်လို့ရတယ်"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "ရေးလို့ရတယ်"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "လော့ချ ပြောင်းလို့ရ"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "exclusive lock က တစ်ဦးတည်းသုံးတာမို့ အခြားသူ ဖတ်ရေးလုပ်လို့ မရဘူး။ လော့ချ လွှတ်ပေးမှသာ ဆက်လုပ်နိုင်တယ်။ ဒါကြောင့် စောင့်ရတာဖြစ်တယ်။"
+      },
+      "trapTag": "exclusive-lock-block",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.lock.q05",
+      "topicId": "db.lock",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "မှတ်တမ်းတစ်ကြောင်းချင်း လော့ချချရင် ဘာကောင်းလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "တပြိုင်နက် ပိုလုပ်နိုင်"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "စီမံခန့်ခွဲမှု ပိုများ"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "မှတ်တမ်း ပိုဖျက်"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "ဘာမှ မပြောင်း"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "လော့ချအရွယ်ငယ်လေ တခြားသူတွေ စောင့်ရတာ နည်းလေဖြစ်တယ်။ ဒါကြောင့် တပြိုင်နက်လုပ်ဆောင်နိုင်မှု ပိုကောင်းတယ်။ ဒါပေမယ့် စီမံခန့်ခွဲစရိတ် တက်တယ်ဆိုတာလည်း မမေ့ပါနဲ့။"
+      },
+      "trapTag": "lock-granularity",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.lock.q06",
+      "topicId": "db.lock",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ဇယားတစ်ခုလုံး လော့ချချရင် ဘာဖြစ်မလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "အခြားသူတွေ စောင့်ရတယ်"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "တပြိုင်နက် ပိုများတယ်"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "လော့ချ ပျောက်သွားတယ်"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "မှတ်တမ်း ပျက်တယ်"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "ဇယားလုံးကို လော့ချချလိုက်ရင် အခြားသူတွေ ထိုဇယားကို မသုံးနိုင်ဘဲ စောင့်နေရတယ်။ ရိုးရှင်းပေမယ့် တပြိုင်နက်လုပ်ဆောင်မှု နည်းတယ်။"
+      },
+      "trapTag": "lock-granularity",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.lock.q07",
+      "topicId": "db.lock",
+      "paper": "A",
+      "difficulty": 3,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "နှစ်ယောက်လုံး ကိုင်ထားတာကို အပြန်အလှန် စောင့်နေရင် ဘာဖြစ်လဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "deadlock"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "shared lock"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "rollback"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "commit"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "တစ်ယောက်က A ကိုင်ပြီး B ကိုစောင့်၊ နောက်တစ်ယောက်က B ကိုင်ပြီး A ကိုစောင့်နေရင် နှစ်ယောက်လုံး မဆက်နိုင်ဘူး။ ဒါကို deadlock လို့ ခေါ်တယ်။"
+      },
+      "trapTag": "deadlock-def",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.lock.q08",
+      "topicId": "db.lock",
+      "paper": "A",
+      "difficulty": 3,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "အပြန်အလှန်စောင့်ဆိုင်းမှု ဖြစ်ရင် database က ဘယ်လို ဖြေရှင်းသလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "တစ်ခုကို ပြန်ဖျက်"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "နှစ်ခုလုံး commit"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "လော့ချ ထပ်ထည့်"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "ဘာမှ မလုပ်"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "database က အနည်းဆုံး ကုန်ကျတဲ့ လုပ်ဆောင်ချက်တစ်ခုကို ရွေးပြီး ပြန်ဖျက်လိုက်တယ်။ လော့ချ ပြန်ရလာတော့ နောက်တစ်ခု ဆက်လုပ်နိုင်တယ်။"
+      },
+      "trapTag": "deadlock-resolution",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.lock.q09",
+      "topicId": "db.lock",
+      "paper": "A",
+      "difficulty": 3,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "လော့ချအရွယ် ငယ်လွန်းရင် ဘာစရိတ် တက်လဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "စီမံခန့်ခွဲမှု"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "ဖတ်ရှုချိန်"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "ဇယားအရွယ်"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "ကော်လံအရေအတွက်"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "လော့ချအရွယ်ငယ်ရင် လော့ချအရေအတွက် များလာပြီး စီမံခန့်ခွဲမှုစရိတ် တက်တယ်။ ဒါကြောင့် concurrency နဲ့ စရိတ်ကြား မျှတအောင် ရွေးရတယ်။"
+      },
+      "trapTag": "lock-granularity",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.lock.q10",
+      "topicId": "db.lock",
+      "paper": "A",
+      "difficulty": 3,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "အပြန်အလှန်စောင့်ဆိုင်းမှုကို ကာကွယ်ဖို့ ဘာလုပ်သင့်လဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "အစီအစဉ် တူညီစေ"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "လော့ချ ပိုယူ"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "ဇယား ဖျက်ပါ"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "commit နှောင့်နှေး"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "လုပ်ဆောင်ချက်အားလုံးက လော့ချကို အတူတူ အစီအစဉ်နဲ့ ယူရင် အပြန်အလှန်စောင့်ဆိုင်းမှု မဖြစ်တော့ဘူး။ timeout ထားပေးခြင်းကလည်း ကာကွယ်ရေး တစ်နည်းဖြစ်တယ်။"
+      },
+      "trapTag": "deadlock-prevention",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.log.q01",
+      "topicId": "db.log",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ဒေတာမပြင်ခင် မှတ်တမ်းထဲ အရင်ရေးတဲ့ နည်းကို ဘာခေါ်လဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "write-ahead log"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "read-ahead log"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "checkpoint"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "rollback log"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "write-ahead logging မှာ အပြောင်းအလဲကို ဒေတာဖိုင်ထဲ မရေးခင် မှတ်တမ်းထဲ အရင်မှတ်တယ်။ ပါဝါပျက်ရင် ဒီမှတ်တမ်းကနေ ဘာဖြစ်ခဲ့လဲ ပြန်သိနိုင်တယ်။"
+      },
+      "trapTag": "wal-def",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.log.q02",
+      "topicId": "db.log",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ပါဝါပျက်ပြီး commit ဖြစ်ပြီးသား အပြောင်းအလဲကို ဘာလုပ်ရမလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "redo လုပ်"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "undo လုပ်"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "ဖျက်ပစ်"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "ထားလိုက်ပါ"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "commit ဖြစ်ပြီးပေမယ့် ဒေတာဖိုင်ထဲ မရောက်ရသေးတာကို redo လုပ်ပြီး ပြန်ထည့်ရတယ်။ အတည်ပြုပြီးသားကို ပြန်ဖျက်မိရင် ရလဒ် မမှန်တော့ဘူး။"
+      },
+      "trapTag": "redo-vs-undo",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.log.q03",
+      "topicId": "db.log",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ပါဝါပျက်ချိန်မှာ commit မဖြစ်ရသေးတဲ့ လုပ်ဆောင်ချက်ကို ဘာလုပ်ရမလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "undo လုပ်"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "redo လုပ်"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "commit လုပ်"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "ထားလိုက်ပါ"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "မပြီးဆုံးခင် ပျက်သွားတဲ့ လုပ်ဆောင်ချက်ကို undo လုပ်ပြီး အရင်အခြေအနေ ပြန်ယူရတယ်။ commit ဖြစ်ပြီးသားကိုတော့ redo လုပ်ရတယ်။"
+      },
+      "trapTag": "redo-vs-undo",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.log.q04",
+      "topicId": "db.log",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "အတည်ရေးအမှတ်တင်ထားခြင်းရဲ့ အကျိုးကျေးဇူးက ဘာလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "ပြန်ဖတ်ရမယ့် အတိုင်းအတာ တို"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "မှတ်တမ်း ပိုကြီး"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "လော့ချ ပိုများ"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "မှတ်တမ်း ပျောက်"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "checkpoint အထိ အပြောင်းအလဲတွေကို ဒေတာဖိုင်ထဲ အတည်ရေးပြီးဖြစ်တယ်။ ပြန်ဖွင့်တဲ့အခါ အဲဒီနေရာကနေပဲ မှတ်တမ်းဖတ်ရတော့ recovery အချိန် တိုတောင်းတယ်။"
+      },
+      "trapTag": "checkpoint-benefit",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.log.q05",
+      "topicId": "db.log",
+      "paper": "A",
+      "difficulty": 2,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "မှတ်တမ်း မရှိရင် ပါဝါပျက်ပြီးနောက် ဘာမဖြစ်နိုင်လဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "ပြန်လည်ရယ်ရေး"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "ဖတ်ရှုခြင်း"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "စီးဆင်းမှု ထိန်းခြင်း"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "လော့ချခြင်း"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "မှတ်တမ်းမပါရင် ဘယ်အပြောင်းအလဲက အတည်ဖြစ်မှန်း မသိနိုင်ဘူး။ ဒါကြောင့် ပါဝါပျက်ပြီးနောက် မှန်ကန်စွာ ပြန်လည်ရယ်ရေး မလုပ်နိုင်တော့ဘူး။"
+      },
+      "trapTag": "log-necessity",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.log.q06",
+      "topicId": "db.log",
+      "paper": "A",
+      "difficulty": 1,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "red လုပ်တာဆိုတာ ဘာလုပ်တာလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "အတည်ပြုပြီးသား ပြန်လုပ်"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "မပြီးတာ ပြန်ဖျက်"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "ဇယား အသစ်ဖန်တီး"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "မှတ်တမ်း ဖျက်ပစ်"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "redo ဆိုတာ commit ဖြစ်ပြီးသားပေမယ့် ဒေတာဖိုင်ထဲ မရောက်ရသေးတဲ့ အပြောင်းအလဲကို ပြန်လုပ်တာဖြစ်တယ်။ ရလဒ်ကို အတည်အခြေအနေအထိ ပြန်ပို့ပေးတယ်။"
+      },
+      "trapTag": "redo-vs-undo",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.log.q07",
+      "topicId": "db.log",
+      "paper": "A",
+      "difficulty": 1,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "undo လုပ်တာဆိုတာ ဘာလုပ်တာလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "မပြီးတာ ပြန်ဖျက်"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "အတည်ပြုပြီးသား ပြန်လုပ်"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "မှတ်တမ်း အသစ်ရေး"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "လော့ချ လွှတ်ပေး"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "undo ဆိုတာ commit မဖြစ်ရသေးတဲ့ လုပ်ဆောင်ချက်ရဲ့ အပြောင်းအလဲကို ပြန်ဖျက်တာဖြစ်တယ်။ အရင်အခြေအနေကို ပြန်ယူပေးတယ်။ commit ဖြစ်ပြီးသားကိုတော့ redo လုပ်ရတယ်။"
+      },
+      "trapTag": "redo-vs-undo",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.log.q08",
+      "topicId": "db.log",
+      "paper": "A",
+      "difficulty": 3,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "ငွေလွှဲကို commit လုပ်ပြီး ပါဝါပျက်သွားရင် ဘာလုပ်ရမလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "redo လုပ်ပါ"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "undo လုပ်ပါ"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "ထပ်လွှဲပါ"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "ဖျက်ပစ်ပါ"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "commit ဖြစ်ပြီးရင် ရလဒ်က အတည်ဖြစ်ပြီးသား။ ဒေတာဖိုင်ထဲ မရောက်ရသေးရင် မှတ်တမ်းကနေ redo လုပ်ပြီး ပြန်ထည့်ရတယ်။ undo လုပ်ရင် မှားသွားမယ်။"
+      },
+      "trapTag": "redo-vs-undo",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.log.q09",
+      "topicId": "db.log",
+      "paper": "A",
+      "difficulty": 3,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "လုပ်ဆောင်ချက် မပြီးခင် ပါဝါပျက်သွားရင် ဘာလုပ်ရမလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "undo လုပ်ပါ"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "redo လုပ်ပါ"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "commit လုပ်ပါ"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "ထားလိုက်ပါ"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "မပြီးဆုံးခင် ပျက်သွားတာကို အတည်မယူရဘူး။ undo လုပ်ပြီး အရင်အခြေအနေကို ပြန်ယူရတယ်။ commit ဖြစ်ပြီးသားကိုသာ redo လုပ်ရတယ်။ ဒါကြောင့် အရင်အခြေအနေ ပြန်ယူတာပါ။"
+      },
+      "trapTag": "redo-vs-undo",
+      "errorTag": "K"
+    },
+    {
+      "id": "db.log.q10",
+      "topicId": "db.log",
+      "paper": "A",
+      "difficulty": 3,
+      "targetSeconds": 60,
+      "stem": {
+        "my": "checkpoint မတင်ထားရင် ပြန်ဖွင့်တဲ့အခါ ဘာဖြစ်မလဲ။"
+      },
+      "choices": [
+        {
+          "id": "A",
+          "text": {
+            "my": "မှတ်တမ်း အကုန်ဖတ်ရတယ်"
+          }
+        },
+        {
+          "id": "B",
+          "text": {
+            "my": "ဘာမှ ဖတ်စရာမလို"
+          }
+        },
+        {
+          "id": "C",
+          "text": {
+            "my": "ဒေတာ အကုန်ပျောက်"
+          }
+        },
+        {
+          "id": "D",
+          "text": {
+            "my": "လော့ချ အကုန်ကျန်"
+          }
+        }
+      ],
+      "answerId": "A",
+      "explain": {
+        "my": "checkpoint မရှိရင် အစကနေ မှတ်တမ်းအကုန်ကို ပြန်ဖတ်ရတယ်။ ဒါကြောင့် recovery အချိန် ပိုကြာတယ်။ checkpoint က အဲဒီအချိန်ကို လျှော့ပေးတာဖြစ်တယ်။"
+      },
+      "trapTag": "checkpoint-benefit",
+      "errorTag": "K"
+    }
+  ]
+}
